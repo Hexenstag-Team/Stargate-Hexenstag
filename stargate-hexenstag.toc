@@ -1,0 +1,732 @@
+\contentsline {chapter}{Table of Contents}{2}{chapter*.2}%
+\contentsline {chapter}{\chapternumberline {1}Character Creation}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Building a Character}{5}{section.1.1}%
+\contentsline {subsection}{What Characters Do}{5}{section*.3}%
+\contentsline {subsection}{d20 Character Options}{8}{section*.16}%
+\contentsline {subsection}{Stargate Character Options}{11}{section*.27}%
+\contentsline {subsection}{Fleshing Out Your Character}{12}{section*.38}%
+\contentsline {subsection}{Specialty and Species}{15}{section*.48}%
+\contentsline {section}{\numberline {1.2}Classes and Levels}{16}{section.1.2}%
+\contentsline {subsection}{Prestige Class Rules}{20}{section*.72}%
+\contentsline {chapter}{\chapternumberline {2}Specialty/Species}{22}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Human}{24}{section.2.1}%
+\contentsline {subsection}{U.S. Air Force}{26}{section*.85}%
+\contentsline {subsubsection}{Air Force Officer}{26}{section*.86}%
+\contentsline {subsubsection}{Air Force Technician}{26}{section*.87}%
+\contentsline {subsubsection}{Enlisted Air Force Recruit}{26}{section*.88}%
+\contentsline {subsubsection}{Pararescue}{27}{section*.89}%
+\contentsline {subsection}{U.S. Army}{27}{section*.90}%
+\contentsline {subsubsection}{Army Corps of Engineers}{27}{section*.91}%
+\contentsline {subsubsection}{Army Medical Corps}{27}{section*.92}%
+\contentsline {subsubsection}{Army Officer}{28}{section*.93}%
+\contentsline {subsubsection}{Army Ranger}{28}{section*.94}%
+\contentsline {subsubsection}{Army Technician}{28}{section*.95}%
+\contentsline {subsubsection}{Enlisted Army Recruit}{29}{section*.96}%
+\contentsline {subsection}{U.S. Marines}{29}{section*.97}%
+\contentsline {subsubsection}{Enlisted Marines Recruit}{29}{section*.98}%
+\contentsline {subsubsection}{Force Reconnaissance}{29}{section*.99}%
+\contentsline {subsubsection}{Marines Combat Engineer}{30}{section*.100}%
+\contentsline {subsubsection}{Marine Officer}{30}{section*.101}%
+\contentsline {subsubsection}{Marine Technician}{30}{section*.102}%
+\contentsline {subsection}{U.S. Navy}{30}{section*.103}%
+\contentsline {subsubsection}{Enlisted Navy Recruit}{31}{section*.104}%
+\contentsline {subsubsection}{Navy Seabees}{31}{section*.105}%
+\contentsline {subsubsection}{Navy Officer}{31}{section*.106}%
+\contentsline {subsubsection}{Navy SEAL}{32}{section*.107}%
+\contentsline {subsubsection}{Navy Technician}{32}{section*.108}%
+\contentsline {subsection}{National Intelligence Department (NID)}{32}{section*.109}%
+\contentsline {subsubsection}{Area 51 Infiltrator}{33}{section*.110}%
+\contentsline {subsubsection}{NID Interrogator}{33}{section*.111}%
+\contentsline {subsubsection}{NID Officer}{33}{section*.112}%
+\contentsline {subsubsection}{Rogue Stargate Team Member}{34}{section*.113}%
+\contentsline {subsection}{The Fourth Estate}{34}{section*.114}%
+\contentsline {subsubsection}{Photojournalist}{34}{section*.115}%
+\contentsline {subsubsection}{Print Reporter}{35}{section*.116}%
+\contentsline {subsubsection}{Radio/Television Reporter}{35}{section*.117}%
+\contentsline {subsection}{Astronaut/Cosmonaut}{35}{section*.118}%
+\contentsline {subsection}{Civilian Specialist}{35}{section*.119}%
+\contentsline {subsection}{Diplomatic Corp}{36}{section*.120}%
+\contentsline {subsection}{Engineering Corp}{36}{section*.121}%
+\contentsline {subsection}{Russian Unit}{37}{section*.122}%
+\contentsline {subsection}{Heer}{38}{section*.123}%
+\contentsline {subsubsection}{Enlisted Heer Recruit}{38}{section*.124}%
+\contentsline {subsubsection}{Heer Führer}{38}{section*.125}%
+\contentsline {subsubsection}{Heer Schütze}{39}{section*.126}%
+\contentsline {subsection}{Luftwaffe}{39}{section*.127}%
+\contentsline {subsubsection}{Enlisted Luftwaffe Recruit}{39}{section*.128}%
+\contentsline {subsubsection}{Luftwaffe Führer}{40}{section*.129}%
+\contentsline {subsubsection}{Luftwaffe Researcher}{40}{section*.130}%
+\contentsline {subsection}{Schutzstaffel}{40}{section*.131}%
+\contentsline {subsubsection}{Allgemeine SS}{41}{section*.132}%
+\contentsline {subsubsection}{Totenkopfverbände SS}{41}{section*.133}%
+\contentsline {subsubsection}{Waffen SS}{41}{section*.134}%
+\contentsline {subsection}{Nazi Party Official}{42}{section*.135}%
+\contentsline {subsection}{Sturmabteilungen}{42}{section*.136}%
+\contentsline {section}{\numberline {2.2}Near-Human}{43}{section.2.2}%
+\contentsline {subsection}{Near-Human}{44}{section*.138}%
+\contentsline {subsection}{Primitive Near-Human}{50}{section*.143}%
+\contentsline {subsubsection}{Abydonians}{50}{section*.144}%
+\contentsline {subsubsection}{Argosians}{50}{section*.145}%
+\contentsline {subsubsection}{Byrsa}{51}{section*.146}%
+\contentsline {subsubsection}{Ceradorians}{52}{section*.147}%
+\contentsline {subsubsection}{Cimmerian}{52}{section*.148}%
+\contentsline {subsubsection}{Custom Primitive Society}{53}{section*.149}%
+\contentsline {subsubsection}{Denderrans}{53}{section*.150}%
+\contentsline {subsubsection}{Gallicians}{54}{section*.151}%
+\contentsline {subsubsection}{Himmelites}{54}{section*.152}%
+\contentsline {subsubsection}{Hou Kaingans}{55}{section*.153}%
+\contentsline {subsubsection}{Jardians}{55}{section*.154}%
+\contentsline {subsubsection}{Kandarans}{56}{section*.155}%
+\contentsline {subsubsection}{Kreshnor}{57}{section*.156}%
+\contentsline {subsubsection}{Madronan}{57}{section*.157}%
+\contentsline {subsubsection}{Poligrans}{58}{section*.158}%
+\contentsline {subsubsection}{Rillaanians}{58}{section*.159}%
+\contentsline {subsubsection}{Salish}{59}{section*.160}%
+\contentsline {subsubsection}{Stennossians}{59}{section*.161}%
+\contentsline {subsubsection}{Terellan}{60}{section*.163}%
+\contentsline {subsubsection}{The Untouched}{61}{section*.164}%
+\contentsline {subsection}{Mature Primitive Near-Human}{62}{section*.165}%
+\contentsline {subsubsection}{Custom Mature Primitive Society}{62}{section*.166}%
+\contentsline {subsubsection}{Gemmondian}{63}{section*.167}%
+\contentsline {subsubsection}{Nasyan}{64}{section*.168}%
+\contentsline {subsection}{Modern Near-Human}{65}{section*.169}%
+\contentsline {subsubsection}{Cultist of Sokar}{65}{section*.170}%
+\contentsline {subsubsection}{Custom Modern Society}{65}{section*.171}%
+\contentsline {subsubsection}{Displaced Near-Human}{66}{section*.173}%
+\contentsline {subsubsection}{Hidomans}{66}{section*.174}%
+\contentsline {subsubsection}{Jaffs}{67}{section*.175}%
+\contentsline {subsubsection}{Kettle-Dwellers}{68}{section*.176}%
+\contentsline {subsubsection}{Lira-Keans}{68}{section*.177}%
+\contentsline {subsubsection}{Svoriin}{69}{section*.178}%
+\contentsline {subsection}{Advanced Near-Human}{70}{section*.179}%
+\contentsline {subsubsection}{Custom Advanced Society}{70}{section*.180}%
+\contentsline {subsubsection}{Eldeorans}{70}{section*.181}%
+\contentsline {subsubsection}{Seketins}{71}{section*.182}%
+\contentsline {subsubsection}{Taldor}{71}{section*.183}%
+\contentsline {subsubsection}{Volsinii}{72}{section*.184}%
+\contentsline {section}{\numberline {2.3}Asgard}{73}{section.2.3}%
+\contentsline {subsection}{Asgard}{74}{section*.186}%
+\contentsline {subsubsection}{Asgard Fleet Officer}{74}{section*.187}%
+\contentsline {subsubsection}{Asgard Geneticist}{74}{section*.188}%
+\contentsline {subsubsection}{Protected Planets Enforcer}{75}{section*.189}%
+\contentsline {section}{\numberline {2.4}Jaffa}{76}{section.2.4}%
+\contentsline {subsection}{Jaffa}{77}{section*.191}%
+\contentsline {subsubsection}{Bast Guard}{77}{section*.192}%
+\contentsline {subsubsection}{Brahma Guard}{77}{section*.193}%
+\contentsline {subsubsection}{Dragon Guard}{78}{section*.194}%
+\contentsline {subsubsection}{Emperor's Hand Guard}{78}{section*.195}%
+\contentsline {subsubsection}{Fianna Warrior}{78}{section*.196}%
+\contentsline {subsubsection}{Guard of Ages}{78}{section*.197}%
+\contentsline {subsubsection}{Horus Guard}{79}{section*.198}%
+\contentsline {subsubsection}{Jackal Guard}{79}{section*.199}%
+\contentsline {subsubsection}{Jaffa Clergy}{79}{section*.200}%
+\contentsline {subsubsection}{Kresh'taa}{80}{section*.201}%
+\contentsline {subsubsection}{Magi-Uchawi}{80}{section*.202}%
+\contentsline {subsubsection}{Necropolis Guard}{80}{section*.203}%
+\contentsline {subsubsection}{Olympian Guard}{81}{section*.204}%
+\contentsline {subsubsection}{Raven Guard}{81}{section*.205}%
+\contentsline {subsubsection}{Serpent Guard}{81}{section*.206}%
+\contentsline {subsubsection}{Setesh Guard}{82}{section*.207}%
+\contentsline {subsubsection}{Shol'va Rebel}{82}{section*.208}%
+\contentsline {subsubsection}{Spartan Guard}{83}{section*.209}%
+\contentsline {subsubsection}{Ta-tanen}{83}{section*.210}%
+\contentsline {section}{\numberline {2.5}Goa'uld}{84}{section.2.5}%
+\contentsline {subsection}{Goa'uld}{85}{section*.212}%
+\contentsline {subsubsection}{Goa'uld Assassin}{85}{section*.213}%
+\contentsline {subsubsection}{Goa'uld Noble}{86}{section*.214}%
+\contentsline {subsubsection}{Goa'uld Queen}{86}{section*.215}%
+\contentsline {subsubsection}{Goa'uld Schemer}{86}{section*.216}%
+\contentsline {subsubsection}{Goa'uld Spy}{87}{section*.217}%
+\contentsline {subsubsection}{Goa'uld Strongman}{87}{section*.218}%
+\contentsline {subsubsection}{Goa'uld Warmaster}{87}{section*.219}%
+\contentsline {subsubsection}{Super Soldier}{87}{section*.220}%
+\contentsline {subsection}{Goa'uld Larva}{89}{section*.221}%
+\contentsline {subsection}{Possession}{89}{section*.222}%
+\contentsline {section}{\numberline {2.6}Tok'ra}{91}{section.2.6}%
+\contentsline {subsection}{Tok'ra}{92}{section*.224}%
+\contentsline {subsubsection}{Tok'ra Courier}{93}{section*.225}%
+\contentsline {subsubsection}{Tok'ra High Commander}{93}{section*.226}%
+\contentsline {subsubsection}{Tok'ra Sentry}{93}{section*.227}%
+\contentsline {subsubsection}{Tok'ra Technician}{94}{section*.228}%
+\contentsline {subsubsection}{Tok'ra Undercover Operative}{94}{section*.229}%
+\contentsline {subsubsection}{Tok'ra Warrior}{94}{section*.230}%
+\contentsline {subsection}{New Tok'ra Rules}{95}{section*.231}%
+\contentsline {section}{\numberline {2.7}Reol}{97}{section.2.7}%
+\contentsline {subsection}{Reol}{98}{section*.236}%
+\contentsline {subsubsection}{Alien Observer}{98}{section*.238}%
+\contentsline {subsubsection}{Fugitive Reol}{99}{section*.239}%
+\contentsline {subsubsection}{Reol Mole}{99}{section*.240}%
+\contentsline {section}{\numberline {2.8}Unas}{100}{section.2.8}%
+\contentsline {subsection}{Unas}{101}{section*.242}%
+\contentsline {subsection}{K'kaan, Near-Unas}{101}{section*.243}%
+\contentsline {subsubsection}{K'kaan Defenseman}{102}{section*.244}%
+\contentsline {subsubsection}{K'kaan Investigator}{102}{section*.245}%
+\contentsline {subsubsection}{K'kaan Scholar}{102}{section*.246}%
+\contentsline {subsubsection}{Unas as Goa'uld Hosts}{103}{section*.247}%
+\contentsline {section}{\numberline {2.9}Netjerian}{104}{section.2.9}%
+\contentsline {subsection}{Netjerian}{105}{section*.249}%
+\contentsline {subsubsection}{Netjerian Pilot}{105}{section*.250}%
+\contentsline {subsubsection}{Netjerian Provocateur}{105}{section*.251}%
+\contentsline {subsubsection}{Netjerian Soldier}{106}{section*.252}%
+\contentsline {section}{\numberline {2.10}Nox}{107}{section.2.10}%
+\contentsline {subsection}{Nox}{107}{section*.253}%
+\contentsline {section}{\numberline {2.11}Ohnes}{108}{section.2.11}%
+\contentsline {subsection}{Ohnes}{109}{section*.255}%
+\contentsline {subsubsection}{Ohnes Laborer}{109}{section*.256}%
+\contentsline {subsubsection}{Ohnes Scholar}{110}{section*.257}%
+\contentsline {subsubsection}{Ohnes Warrior}{110}{section*.258}%
+\contentsline {section}{\numberline {2.12}Unity}{111}{section.2.12}%
+\contentsline {subsection}{The Unity}{112}{section*.260}%
+\contentsline {subsubsection}{Unity Explorer}{112}{section*.261}%
+\contentsline {subsubsection}{Unity Pacifist}{113}{section*.262}%
+\contentsline {subsubsection}{Unity Vengeance Seeker}{113}{section*.263}%
+\contentsline {subsubsection}{Unity Crystal}{113}{section*.264}%
+\contentsline {section}{\numberline {2.13}Reetou}{114}{section.2.13}%
+\contentsline {subsection}{Reetou}{115}{section*.266}%
+\contentsline {subsection}{A't'trr}{115}{section*.267}%
+\contentsline {section}{\numberline {2.14}Pod People}{116}{section.2.14}%
+\contentsline {subsection}{Pod People}{116}{section*.268}%
+\contentsline {section}{\numberline {2.15}Spirits}{117}{section.2.15}%
+\contentsline {subsection}{Spirits}{117}{section*.269}%
+\contentsline {section}{\numberline {2.16}Sekhmet}{118}{section.2.16}%
+\contentsline {subsection}{Sekhmet}{119}{section*.271}%
+\contentsline {subsubsection}{Sekhmet Scout}{119}{section*.272}%
+\contentsline {subsubsection}{Sekhmet Shaman}{119}{section*.273}%
+\contentsline {subsubsection}{Sekhmet Warrior}{120}{section*.274}%
+\contentsline {subsubsection}{Sekhmet as Goa'uld Hosts}{120}{section*.275}%
+\contentsline {chapter}{\chapternumberline {3}Classes}{121}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Class Summary}{121}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Core Classes}{125}{section.3.2}%
+\contentsline {subsection}{Explorer}{125}{section*.276}%
+\contentsline {subsection}{Guardian}{128}{section*.280}%
+\contentsline {subsection}{Pointman}{131}{section*.284}%
+\contentsline {subsection}{Scientist}{134}{section*.289}%
+\contentsline {subsection}{Scout}{137}{section*.293}%
+\contentsline {subsection}{Soldier}{140}{section*.298}%
+\contentsline {subsection}{Wheelman}{142}{section*.302}%
+\contentsline {section}{\numberline {3.3}Prestige Classes}{145}{section.3.3}%
+\contentsline {subsection}{Ace}{145}{section*.307}%
+\contentsline {subsection}{Bodyguard}{148}{section*.311}%
+\contentsline {subsection}{Field Analyst}{151}{section*.315}%
+\contentsline {subsection}{Field Medic}{153}{section*.319}%
+\contentsline {subsection}{Forward}{156}{section*.323}%
+\contentsline {subsection}{Grunt}{159}{section*.327}%
+\contentsline {subsection}{Hazardous Material Specialist}{162}{section*.331}%
+\contentsline {subsection}{Officer}{165}{section*.335}%
+\contentsline {subsection}{Prime}{168}{section*.339}%
+\contentsline {subsection}{Sniper}{171}{section*.343}%
+\contentsline {subsection}{Tactician}{174}{section*.347}%
+\contentsline {subsection}{Vacuum Jockey}{177}{section*.351}%
+\contentsline {subsection}{Valkyrie}{180}{section*.357}%
+\contentsline {section}{\numberline {3.4}System Lord Prestige Classes}{183}{section.3.4}%
+\contentsline {subsection}{Conqueror}{183}{section*.361}%
+\contentsline {subsection}{Eternal}{185}{section*.365}%
+\contentsline {subsection}{Manipulator}{187}{section*.369}%
+\contentsline {subsection}{Mentor}{190}{section*.373}%
+\contentsline {subsection}{Predator}{192}{section*.377}%
+\contentsline {subsection}{Tyrant}{195}{section*.381}%
+\contentsline {section}{\numberline {3.5}NPC Classes}{197}{section.3.5}%
+\contentsline {subsection}{Abydonian Desert Fighter}{198}{section*.386}%
+\contentsline {subsection}{Academic}{199}{section*.390}%
+\contentsline {subsection}{Advanced Team Member}{200}{section*.394}%
+\contentsline {subsection}{Ashrak}{201}{section*.398}%
+\contentsline {subsection}{Asura}{203}{section*.405}%
+\contentsline {subsection}{Cerador Cabal Member}{204}{section*.409}%
+\contentsline {subsection}{Crucian Knight}{205}{section*.413}%
+\contentsline {subsection}{Cursor'va}{206}{section*.417}%
+\contentsline {subsection}{Diplomat}{208}{section*.421}%
+\contentsline {subsection}{Divine Minion}{209}{section*.425}%
+\contentsline {subsection}{Dreamweaver}{210}{section*.429}%
+\contentsline {subsection}{Eye of Hathor}{211}{section*.433}%
+\contentsline {subsection}{Feral Prisoner}{212}{section*.437}%
+\contentsline {subsection}{Freedom Fighter}{213}{section*.441}%
+\contentsline {subsection}{Goa'uld Dilettante}{214}{section*.445}%
+\contentsline {subsection}{Goa'uld Guard}{215}{section*.449}%
+\contentsline {subsection}{Jaffa Priest}{216}{section*.453}%
+\contentsline {subsection}{Lightning Guard}{217}{section*.457}%
+\contentsline {subsection}{Marut}{218}{section*.461}%
+\contentsline {subsection}{Native Off-Worlder}{219}{section*.465}%
+\contentsline {subsection}{Nox Wanderer}{220}{section*.469}%
+\contentsline {subsection}{Pod Singer}{221}{section*.473}%
+\contentsline {subsection}{Professional}{222}{section*.477}%
+\contentsline {subsection}{Respected Elder}{223}{section*.481}%
+\contentsline {subsection}{SGC Marine}{224}{section*.485}%
+\contentsline {subsection}{Simarkan Warrior}{225}{section*.489}%
+\contentsline {subsection}{Spartan Warrior}{226}{section*.493}%
+\contentsline {subsection}{Thunder Guard}{227}{section*.497}%
+\contentsline {subsection}{Tok'ra Councilor}{228}{section*.501}%
+\contentsline {subsection}{Tok'ra Infiltrator}{229}{section*.505}%
+\contentsline {subsection}{Tracer}{230}{section*.509}%
+\contentsline {subsection}{Tribal Storyteller}{231}{section*.513}%
+\contentsline {subsection}{Warriors of Akkad}{232}{section*.517}%
+\contentsline {chapter}{\chapternumberline {4}Skills}{234}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Skill Basics}{234}{section.4.1}%
+\contentsline {subsection}{Standard Skill Checks}{234}{section*.522}%
+\contentsline {subsection}{Opposed Skill Checks}{234}{section*.523}%
+\contentsline {subsection}{Complex Skill Checks}{236}{section*.524}%
+\contentsline {subsection}{Skill Bonus}{236}{section*.526}%
+\contentsline {subsection}{Retries}{237}{section*.530}%
+\contentsline {subsection}{Untrained Checks}{237}{section*.531}%
+\contentsline {subsection}{Ability Checks}{237}{section*.532}%
+\contentsline {subsection}{Conditional Modifiers}{237}{section*.533}%
+\contentsline {subsection}{Time and Skill Checks}{237}{section*.534}%
+\contentsline {subsection}{Automatic Success/Failure}{237}{section*.535}%
+\contentsline {subsection}{Critical Successes}{237}{section*.536}%
+\contentsline {subsection}{Critical Failures}{238}{section*.537}%
+\contentsline {subsection}{Taking 10}{238}{section*.538}%
+\contentsline {subsection}{Taking 20}{238}{section*.539}%
+\contentsline {subsection}{Multitasking}{238}{section*.540}%
+\contentsline {subsection}{Cooperation Checks}{238}{section*.542}%
+\contentsline {subsection}{Skill Synergy}{239}{section*.543}%
+\contentsline {subsection}{Action Dice and Skill Use}{239}{section*.544}%
+\contentsline {subsection}{Activating Critical Successes}{240}{section*.546}%
+\contentsline {subsection}{Key to Skill Descriptions}{240}{section*.547}%
+\contentsline {section}{\numberline {4.2}Skill Descriptions}{241}{section.4.2}%
+\contentsline {subsubsection}{Appraise}{241}{section*.550}%
+\contentsline {subsubsection}{Balance}{242}{section*.551}%
+\contentsline {subsubsection}{Bluff}{246}{section*.553}%
+\contentsline {subsubsection}{Boating}{246}{section*.554}%
+\contentsline {subsubsection}{Bureaucracy}{247}{section*.555}%
+\contentsline {subsubsection}{Climb}{249}{section*.556}%
+\contentsline {subsubsection}{Computers}{250}{section*.558}%
+\contentsline {subsubsection}{Concentration}{262}{section*.564}%
+\contentsline {subsubsection}{Craft}{263}{section*.566}%
+\contentsline {subsubsection}{Cryptography}{265}{section*.570}%
+\contentsline {subsubsection}{Cultures}{266}{section*.573}%
+\contentsline {subsubsection}{Demolitions}{267}{section*.575}%
+\contentsline {subsubsection}{Diplomacy}{270}{section*.578}%
+\contentsline {subsubsection}{Disguise}{271}{section*.579}%
+\contentsline {subsubsection}{Driver}{272}{section*.581}%
+\contentsline {subsubsection}{Electronics}{273}{section*.582}%
+\contentsline {subsubsection}{Escape Artist}{276}{section*.585}%
+\contentsline {subsubsection}{First Aid}{277}{section*.587}%
+\contentsline {subsubsection}{Forgery}{277}{section*.589}%
+\contentsline {subsubsection}{Gather Information}{279}{section*.590}%
+\contentsline {subsubsection}{Handle Animal}{280}{section*.592}%
+\contentsline {subsubsection}{Hide}{281}{section*.593}%
+\contentsline {subsubsection}{Hobby}{283}{section*.595}%
+\contentsline {subsubsection}{Innuendo}{284}{section*.596}%
+\contentsline {subsubsection}{Intimidate}{284}{section*.597}%
+\contentsline {subsubsection}{Jump}{285}{section*.598}%
+\contentsline {subsubsection}{Knowledge}{286}{section*.601}%
+\contentsline {subsubsection}{Languages}{289}{section*.606}%
+\contentsline {subsubsection}{Listen}{291}{section*.608}%
+\contentsline {subsubsection}{Mechanics}{293}{section*.609}%
+\contentsline {subsubsection}{Move Silently}{297}{section*.612}%
+\contentsline {subsubsection}{Open Lock}{298}{section*.613}%
+\contentsline {subsubsection}{Perform}{299}{section*.615}%
+\contentsline {subsubsection}{Pilot}{302}{section*.617}%
+\contentsline {subsubsection}{Profession}{303}{section*.618}%
+\contentsline {subsubsection}{Search}{304}{section*.619}%
+\contentsline {subsubsection}{Sense Motive}{306}{section*.622}%
+\contentsline {subsubsection}{Sleight of Hand}{307}{section*.623}%
+\contentsline {subsubsection}{Sport}{308}{section*.624}%
+\contentsline {subsubsection}{Spot}{310}{section*.629}%
+\contentsline {subsubsection}{Surveillance}{311}{section*.630}%
+\contentsline {subsubsection}{Survival}{313}{section*.632}%
+\contentsline {subsubsection}{Swim}{314}{section*.634}%
+\contentsline {subsubsection}{Tumble}{314}{section*.635}%
+\contentsline {subsubsection}{Xeno-Cultures}{315}{section*.637}%
+\contentsline {subsubsection}{Xeno-Languages}{317}{section*.638}%
+\contentsline {chapter}{\chapternumberline {5}Feats}{320}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Feat Summary}{320}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Basic Combat Feats}{332}{section.5.2}%
+\contentsline {subsubsection}{Ambidexterity}{332}{section*.639}%
+\contentsline {subsubsection}{Armor Group Proficiency}{332}{section*.640}%
+\contentsline {subsubsection}{Career Operative}{332}{section*.642}%
+\contentsline {subsubsection}{Clockwork Tactics}{333}{section*.643}%
+\contentsline {subsubsection}{Combat Instincts}{333}{section*.644}%
+\contentsline {subsubsection}{Confident Charge}{333}{section*.645}%
+\contentsline {subsubsection}{Coolness Under Fire}{333}{section*.646}%
+\contentsline {subsubsection}{Endurance}{333}{section*.647}%
+\contentsline {subsubsection}{Expertise}{334}{section*.648}%
+\contentsline {subsubsection}{Great Fortitude}{334}{section*.649}%
+\contentsline {subsubsection}{Improved Disarm}{334}{section*.650}%
+\contentsline {subsubsection}{Improved Initiative}{334}{section*.651}%
+\contentsline {subsubsection}{Improved Two-Weapon Fighting}{334}{section*.652}%
+\contentsline {subsubsection}{Increased Speed}{335}{section*.653}%
+\contentsline {subsubsection}{Iron Will}{335}{section*.655}%
+\contentsline {subsubsection}{``Keep Your Head Down!''}{335}{section*.656}%
+\contentsline {subsubsection}{Lightning Reflexes}{335}{section*.657}%
+\contentsline {subsubsection}{Mobility}{335}{section*.658}%
+\contentsline {subsubsection}{Quick Draw}{335}{section*.659}%
+\contentsline {subsubsection}{Quick Healer}{336}{section*.660}%
+\contentsline {subsubsection}{Run}{336}{section*.661}%
+\contentsline {subsubsection}{Sidestep}{336}{section*.662}%
+\contentsline {subsubsection}{Surge of Speed}{336}{section*.663}%
+\contentsline {subsubsection}{Toughness}{336}{section*.664}%
+\contentsline {subsubsection}{Two-Weapon Fighting}{337}{section*.665}%
+\contentsline {subsubsection}{Weapon Focus}{337}{section*.666}%
+\contentsline {subsubsection}{Weapon Group Proficiency}{337}{section*.667}%
+\contentsline {subsubsection}{Zat Resistance}{338}{section*.669}%
+\contentsline {subsubsection}{Wolf Pack Basics}{338}{section*.670}%
+\contentsline {subsubsection}{Wolf Pack Mastery}{338}{section*.671}%
+\contentsline {subsubsection}{Wolf Pack Supremacy}{338}{section*.672}%
+\contentsline {section}{\numberline {5.3}Melee Combat Feats}{339}{section.5.3}%
+\contentsline {subsubsection}{Assassin}{339}{section*.673}%
+\contentsline {subsubsection}{Blind-Fight}{339}{section*.674}%
+\contentsline {subsubsection}{Blindsight 5-ft. Radius}{339}{section*.675}%
+\contentsline {subsubsection}{Cleave}{339}{section*.676}%
+\contentsline {subsubsection}{Cleaving Charge}{339}{section*.677}%
+\contentsline {subsubsection}{Darting Weapon}{340}{section*.678}%
+\contentsline {subsubsection}{Disarming Twist}{340}{section*.679}%
+\contentsline {subsubsection}{Double Blow}{340}{section*.680}%
+\contentsline {subsubsection}{Drag Down}{340}{section*.681}%
+\contentsline {subsubsection}{Flashing Weapon}{341}{section*.682}%
+\contentsline {subsubsection}{Great Cleave}{341}{section*.683}%
+\contentsline {subsubsection}{Improved Weapon Focus}{341}{section*.684}%
+\contentsline {subsubsection}{Improvised Weapon}{341}{section*.685}%
+\contentsline {subsubsection}{Master Assassin}{342}{section*.686}%
+\contentsline {subsubsection}{Master Duelist}{342}{section*.687}%
+\contentsline {subsubsection}{Power Attack}{342}{section*.688}%
+\contentsline {subsubsection}{Snake Strike}{342}{section*.689}%
+\contentsline {subsubsection}{Swift Strike}{343}{section*.690}%
+\contentsline {subsubsection}{Trail of Blood}{343}{section*.691}%
+\contentsline {subsubsection}{Ultimate Duelist}{343}{section*.692}%
+\contentsline {subsubsection}{Weapon Finesse}{343}{section*.693}%
+\contentsline {subsubsection}{Weapon Master}{344}{section*.694}%
+\contentsline {subsubsection}{Whirlwind Attack}{344}{section*.695}%
+\contentsline {section}{\numberline {5.4}Ranged Combat Feats}{345}{section.5.4}%
+\contentsline {subsubsection}{Bullseye}{345}{section*.696}%
+\contentsline {subsubsection}{Controlled Burst}{345}{section*.697}%
+\contentsline {subsubsection}{Controlled Strafe}{345}{section*.698}%
+\contentsline {subsubsection}{Coordinate Fire}{345}{section*.699}%
+\contentsline {subsubsection}{Diving Shot}{345}{section*.700}%
+\contentsline {subsubsection}{Double Tap}{346}{section*.701}%
+\contentsline {subsubsection}{Extreme Range}{346}{section*.702}%
+\contentsline {subsubsection}{Far Shot}{346}{section*.703}%
+\contentsline {subsubsection}{Grenade Basics}{346}{section*.704}%
+\contentsline {subsubsection}{Grenade Mastery}{346}{section*.705}%
+\contentsline {subsubsection}{Hail of Bullets}{347}{section*.706}%
+\contentsline {subsubsection}{Increased Precision}{347}{section*.707}%
+\contentsline {subsubsection}{Lay Down Fire}{347}{section*.708}%
+\contentsline {subsubsection}{Lightning Draw}{347}{section*.709}%
+\contentsline {subsubsection}{Machine Gun Basics}{348}{section*.710}%
+\contentsline {subsubsection}{Machine Gun Mastery}{348}{section*.711}%
+\contentsline {subsubsection}{Marksman}{348}{section*.712}%
+\contentsline {subsubsection}{Master Sniper}{348}{section*.713}%
+\contentsline {subsubsection}{Perfect Stance}{349}{section*.714}%
+\contentsline {subsubsection}{Point Blank Shot}{349}{section*.715}%
+\contentsline {subsubsection}{Precise Shot}{349}{section*.716}%
+\contentsline {subsubsection}{Quick Reload}{349}{section*.717}%
+\contentsline {subsubsection}{Rapid Shot}{349}{section*.719}%
+\contentsline {subsubsection}{Sharp-Shooting}{350}{section*.720}%
+\contentsline {subsubsection}{Shot on the Run}{350}{section*.721}%
+\contentsline {subsubsection}{Snap Shot}{350}{section*.722}%
+\contentsline {subsubsection}{Sniper}{350}{section*.723}%
+\contentsline {subsubsection}{Speed Trigger}{350}{section*.724}%
+\contentsline {subsubsection}{Zen Focus}{351}{section*.725}%
+\contentsline {subsubsection}{Zen Shot}{351}{section*.726}%
+\contentsline {subsubsection}{Flamer Basics}{351}{section*.727}%
+\contentsline {subsubsection}{Flamer Mastery}{351}{section*.728}%
+\contentsline {subsubsection}{Mortar Basics}{352}{section*.729}%
+\contentsline {subsubsection}{Mortar Mastery}{352}{section*.730}%
+\contentsline {subsubsection}{Rocket Basics}{352}{section*.731}%
+\contentsline {subsubsection}{Rocket Mastery}{352}{section*.732}%
+\contentsline {section}{\numberline {5.5}Unarmed Combat Feats}{353}{section.5.5}%
+\contentsline {subsubsection}{Blocking Basics}{353}{section*.733}%
+\contentsline {subsubsection}{Centered Stance}{353}{section*.734}%
+\contentsline {subsubsection}{Chi Strike}{354}{section*.735}%
+\contentsline {subsubsection}{Closed Stance}{354}{section*.736}%
+\contentsline {subsubsection}{Coiled Stance}{354}{section*.737}%
+\contentsline {subsubsection}{Dodging Basics}{354}{section*.738}%
+\contentsline {subsubsection}{Five Style Adept}{355}{section*.739}%
+\contentsline {subsubsection}{Forward Stance}{355}{section*.740}%
+\contentsline {subsubsection}{Guard Stance}{355}{section*.741}%
+\contentsline {subsubsection}{Holding Basics}{355}{section*.742}%
+\contentsline {subsubsection}{Inverted Stance}{355}{section*.743}%
+\contentsline {subsubsection}{Iron Fist}{356}{section*.744}%
+\contentsline {subsubsection}{Kicking Basics}{356}{section*.745}%
+\contentsline {subsubsection}{Martial Arts}{356}{section*.746}%
+\contentsline {subsubsection}{Open Stance}{356}{section*.747}%
+\contentsline {subsubsection}{Prone Stance}{357}{section*.748}%
+\contentsline {subsubsection}{Punching Basics}{357}{section*.749}%
+\contentsline {subsubsection}{Ready Stance}{357}{section*.750}%
+\contentsline {subsubsection}{Reverse Stance}{357}{section*.751}%
+\contentsline {subsubsection}{Rooted Stance}{357}{section*.752}%
+\contentsline {subsubsection}{Rolling Basics}{358}{section*.753}%
+\contentsline {subsubsection}{Shattering Blow}{358}{section*.754}%
+\contentsline {subsubsection}{Shifting Stance}{358}{section*.755}%
+\contentsline {subsubsection}{Throwing Basics}{358}{section*.756}%
+\contentsline {subsubsection}{Warrior's Grace}{358}{section*.757}%
+\contentsline {section}{\numberline {5.6}Covert Feats}{359}{section.5.6}%
+\contentsline {subsubsection}{Bludgeon}{359}{section*.758}%
+\contentsline {subsubsection}{Break Fall}{359}{section*.759}%
+\contentsline {subsubsection}{Concealed Weapon}{359}{section*.760}%
+\contentsline {subsubsection}{Flawless Identity}{359}{section*.761}%
+\contentsline {subsubsection}{Hidden Run}{360}{section*.762}%
+\contentsline {subsubsection}{Improved Equilibrium}{360}{section*.763}%
+\contentsline {subsubsection}{Jump Up}{360}{section*.764}%
+\contentsline {subsubsection}{Mingling Basics}{360}{section*.765}%
+\contentsline {subsubsection}{Mingling Mastery}{361}{section*.766}%
+\contentsline {subsubsection}{Moving Target}{361}{section*.767}%
+\contentsline {subsubsection}{Nimble Fingers}{361}{section*.769}%
+\contentsline {subsubsection}{Private Identity}{362}{section*.770}%
+\contentsline {subsubsection}{Spider Walk}{362}{section*.771}%
+\contentsline {subsubsection}{Traceless}{362}{section*.772}%
+\contentsline {subsubsection}{Whack}{363}{section*.773}%
+\contentsline {section}{\numberline {5.7}Gear Feats}{364}{section.5.7}%
+\contentsline {subsubsection}{Bandage}{364}{section*.774}%
+\contentsline {subsubsection}{Clean and Polished}{364}{section*.775}%
+\contentsline {subsubsection}{Electronic Warfare Basics}{364}{section*.776}%
+\contentsline {subsubsection}{Electronic Warfare Mastery}{364}{section*.777}%
+\contentsline {subsubsection}{Electronic Warfare Supremacy}{364}{section*.778}%
+\contentsline {subsubsection}{Explosives Basics}{365}{section*.779}%
+\contentsline {subsubsection}{Explosives Mastery}{365}{section*.780}%
+\contentsline {subsubsection}{Explosives Supremacy}{365}{section*.781}%
+\contentsline {subsubsection}{Extra Supplies}{365}{section*.782}%
+\contentsline {subsubsection}{Extra Support}{365}{section*.783}%
+\contentsline {subsubsection}{Mine Basics}{366}{section*.784}%
+\contentsline {subsubsection}{Mine Mastery}{366}{section*.785}%
+\contentsline {subsubsection}{Mother Hen}{366}{section*.786}%
+\contentsline {subsubsection}{Healing Device Basics}{366}{section*.787}%
+\contentsline {subsubsection}{Poison Basics}{366}{section*.788}%
+\contentsline {subsubsection}{Poison Mastery}{367}{section*.789}%
+\contentsline {subsubsection}{Poison Supremacy}{367}{section*.790}%
+\contentsline {subsubsection}{Stargate Basics}{367}{section*.791}%
+\contentsline {subsubsection}{Camera Basics}{367}{section*.792}%
+\contentsline {subsubsection}{Camera Mastery}{368}{section*.793}%
+\contentsline {subsubsection}{Hand Claw Basics}{368}{section*.794}%
+\contentsline {subsubsection}{Hand Claw Mastery}{368}{section*.795}%
+\contentsline {subsubsection}{Kara Kesh Basics}{368}{section*.796}%
+\contentsline {subsubsection}{Kara Kesh Mastery}{369}{section*.797}%
+\contentsline {subsubsection}{Drone Operations}{369}{section*.798}%
+\contentsline {section}{\numberline {5.8}Basic Skill Feats}{370}{section.5.8}%
+\contentsline {subsubsection}{Acrobatic}{370}{section*.799}%
+\contentsline {subsubsection}{Alertness}{370}{section*.800}%
+\contentsline {subsubsection}{Athletic}{370}{section*.801}%
+\contentsline {subsubsection}{Field Operative}{370}{section*.802}%
+\contentsline {subsubsection}{Grease Monkey}{370}{section*.803}%
+\contentsline {subsubsection}{Magician}{371}{section*.804}%
+\contentsline {subsubsection}{Master Fence}{371}{section*.805}%
+\contentsline {subsubsection}{Mathematical Genius}{371}{section*.806}%
+\contentsline {subsubsection}{Mimic}{371}{section*.807}%
+\contentsline {subsubsection}{Ordinary Past}{371}{section*.808}%
+\contentsline {subsubsection}{Outdoorsman}{371}{section*.809}%
+\contentsline {subsubsection}{Persuasive}{372}{section*.810}%
+\contentsline {subsubsection}{Police Training}{372}{section*.811}%
+\contentsline {subsubsection}{Scholarly}{372}{section*.812}%
+\contentsline {subsubsection}{Speed Demon}{372}{section*.813}%
+\contentsline {subsubsection}{Stealthy}{372}{section*.814}%
+\contentsline {subsubsection}{World Traveler}{372}{section*.815}%
+\contentsline {subsubsection}{Xeno-Studies}{373}{section*.816}%
+\contentsline {subsubsection}{Biology Prodigy}{373}{section*.817}%
+\contentsline {section}{\numberline {5.9}Advanced Skill Feats}{374}{section.5.9}%
+\contentsline {subsubsection}{Advanced Skill Mastery}{374}{section*.818}%
+\contentsline {subsubsection}{False Start}{374}{section*.819}%
+\contentsline {subsubsection}{Grand Skill Mastery}{375}{section*.820}%
+\contentsline {subsubsection}{Perfect Skill Mastery}{375}{section*.821}%
+\contentsline {subsubsection}{Talented}{375}{section*.822}%
+\contentsline {subsubsection}{Training}{376}{section*.823}%
+\contentsline {subsubsection}{Unlocked Potential}{376}{section*.824}%
+\contentsline {subsubsection}{Applied Knowledge}{376}{section*.825}%
+\contentsline {subsubsection}{Photographic Memory}{376}{section*.826}%
+\contentsline {section}{\numberline {5.10}Species Feats}{377}{section.5.10}%
+\contentsline {subsubsection}{Advanced Technology}{377}{section*.827}%
+\contentsline {subsubsection}{Alien Healer}{377}{section*.828}%
+\contentsline {subsubsection}{Clear Mind}{377}{section*.829}%
+\contentsline {subsubsection}{Favor of the Gods}{377}{section*.830}%
+\contentsline {subsubsection}{Goa'uld Hunter}{377}{section*.831}%
+\contentsline {subsubsection}{Harmless}{378}{section*.832}%
+\contentsline {subsubsection}{Heal the Body}{378}{section*.833}%
+\contentsline {subsubsection}{Heal the Mind}{378}{section*.834}%
+\contentsline {subsubsection}{Kelno'reem Mastery}{378}{section*.835}%
+\contentsline {subsubsection}{Lucid Touch}{379}{section*.836}%
+\contentsline {subsubsection}{Naquadah Sense}{379}{section*.837}%
+\contentsline {subsubsection}{Phase Sense}{379}{section*.838}%
+\contentsline {subsubsection}{Phase Targeting}{379}{section*.839}%
+\contentsline {subsubsection}{Rapid Healing}{380}{section*.840}%
+\contentsline {subsubsection}{Shared Deception}{380}{section*.841}%
+\contentsline {subsubsection}{Symbiote}{380}{section*.842}%
+\contentsline {subsubsection}{Absorb Language}{381}{section*.844}%
+\contentsline {subsubsection}{Alter Larva}{381}{section*.845}%
+\contentsline {subsubsection}{Back from the Brink}{382}{section*.846}%
+\contentsline {subsubsection}{Cloaking}{382}{section*.847}%
+\contentsline {subsubsection}{Cloak Objects}{382}{section*.848}%
+\contentsline {subsubsection}{Cloak Others}{382}{section*.849}%
+\contentsline {subsubsection}{Communicate}{383}{section*.850}%
+\contentsline {subsubsection}{Control Device}{383}{section*.851}%
+\contentsline {subsubsection}{Control Stargate}{383}{section*.852}%
+\contentsline {subsubsection}{Electromagnetic Adaptation}{383}{section*.853}%
+\contentsline {subsubsection}{Electromagnetic Control}{383}{section*.854}%
+\contentsline {subsubsection}{Energy Healing}{384}{section*.855}%
+\contentsline {subsubsection}{Hide Possession}{384}{section*.856}%
+\contentsline {subsubsection}{Husk Deception}{384}{section*.857}%
+\contentsline {subsubsection}{Improved Energy Blast}{384}{section*.858}%
+\contentsline {subsubsection}{Mind Scan}{385}{section*.859}%
+\contentsline {subsubsection}{Psychic Blast}{385}{section*.860}%
+\contentsline {subsubsection}{Read Surface Thoughts}{385}{section*.861}%
+\contentsline {subsubsection}{Ritual of Life}{386}{section*.862}%
+\contentsline {subsubsection}{Shifting}{386}{section*.864}%
+\contentsline {subsubsection}{Shift Objects}{387}{section*.865}%
+\contentsline {subsubsection}{Shift Others}{387}{section*.866}%
+\contentsline {subsubsection}{Stunning Blast}{387}{section*.867}%
+\contentsline {subsubsection}{The Mind of Evil}{387}{section*.868}%
+\contentsline {subsubsection}{Other Experience}{388}{section*.869}%
+\contentsline {subsubsection}{Other Memory}{388}{section*.870}%
+\contentsline {subsubsection}{Snake in the Grass}{388}{section*.871}%
+\contentsline {subsubsection}{Transphasal Senses}{389}{section*.872}%
+\contentsline {subsubsection}{Virtual Light}{389}{section*.873}%
+\contentsline {subsubsection}{Hide Possession}{389}{section*.874}%
+\contentsline {subsubsection}{Alter Larva}{390}{section*.875}%
+\contentsline {subsubsection}{Back from the Brink}{390}{section*.876}%
+\contentsline {subsubsection}{Absorbed Memory}{390}{section*.877}%
+\contentsline {section}{\numberline {5.11}Style Feats}{391}{section.5.11}%
+\contentsline {subsubsection}{Blood Thirsty}{391}{section*.878}%
+\contentsline {subsubsection}{By the Book}{391}{section*.879}%
+\contentsline {subsubsection}{Charmer}{391}{section*.880}%
+\contentsline {subsubsection}{Command Decision}{391}{section*.881}%
+\contentsline {subsubsection}{Extrapolate Connections}{391}{section*.882}%
+\contentsline {subsubsection}{Fortunate}{392}{section*.883}%
+\contentsline {subsubsection}{Glint of Madness}{392}{section*.884}%
+\contentsline {subsubsection}{Hard Core}{392}{section*.885}%
+\contentsline {subsubsection}{Intuitive Linguist}{392}{section*.886}%
+\contentsline {subsubsection}{The Look}{392}{section*.887}%
+\contentsline {subsubsection}{Mark}{393}{section*.888}%
+\contentsline {subsubsection}{Old School}{393}{section*.889}%
+\contentsline {subsubsection}{Political Clout}{393}{section*.890}%
+\contentsline {subsubsection}{Political Favors}{393}{section*.891}%
+\contentsline {subsubsection}{Promotion}{394}{section*.892}%
+\contentsline {subsubsection}{Silver Tongue}{394}{section*.893}%
+\contentsline {subsubsection}{Stargate Explorer}{394}{section*.894}%
+\contentsline {subsubsection}{Stone Cold}{394}{section*.895}%
+\contentsline {subsubsection}{Unconventional}{394}{section*.896}%
+\contentsline {subsubsection}{Flawless Identity}{395}{section*.897}%
+\contentsline {subsubsection}{The Pen is Mightier}{395}{section*.898}%
+\contentsline {subsubsection}{Undermine}{395}{section*.899}%
+\contentsline {subsubsection}{Personal Lieutenant}{396}{section*.900}%
+\contentsline {subsubsection}{Undermine}{396}{section*.901}%
+\contentsline {section}{\numberline {5.12}Terrain Feats}{397}{section.5.12}%
+\contentsline {subsubsection}{Aquatic Training}{397}{section*.902}%
+\contentsline {subsubsection}{Arctic Training}{397}{section*.903}%
+\contentsline {subsubsection}{Desert Training}{397}{section*.904}%
+\contentsline {subsubsection}{Forest Training}{398}{section*.905}%
+\contentsline {subsubsection}{Jungle Training}{398}{section*.906}%
+\contentsline {subsubsection}{Mountain Training}{398}{section*.907}%
+\contentsline {subsubsection}{Swamp Training}{399}{section*.908}%
+\contentsline {subsubsection}{Track}{399}{section*.909}%
+\contentsline {subsubsection}{Urban Training}{400}{section*.910}%
+\contentsline {subsubsection}{Firefighter Training}{401}{section*.911}%
+\contentsline {subsubsection}{NBC Training}{401}{section*.912}%
+\contentsline {subsubsection}{Radiation Tolerance}{401}{section*.913}%
+\contentsline {subsubsection}{Astronaut Wings}{402}{section*.915}%
+\contentsline {section}{\numberline {5.13}Chase Feats}{403}{section.5.13}%
+\contentsline {subsubsection}{``...A Gun in the Other''}{403}{section*.916}%
+\contentsline {subsubsection}{Baby It}{403}{section*.917}%
+\contentsline {subsubsection}{Circus Stunt}{403}{section*.918}%
+\contentsline {subsubsection}{Close Support}{403}{section*.919}%
+\contentsline {subsubsection}{Death Ride}{403}{section*.920}%
+\contentsline {subsubsection}{Defensive Driving}{404}{section*.921}%
+\contentsline {subsubsection}{Demolition Derby}{404}{section*.922}%
+\contentsline {subsubsection}{Drive By}{404}{section*.923}%
+\contentsline {subsubsection}{Extra Familiarity}{404}{section*.924}%
+\contentsline {subsubsection}{Firm Hand}{404}{section*.925}%
+\contentsline {subsubsection}{``Hold Together Baby!''}{405}{section*.926}%
+\contentsline {subsubsection}{``In My Sights''}{405}{section*.927}%
+\contentsline {subsubsection}{``It Only Hit the Door!''}{405}{section*.928}%
+\contentsline {subsubsection}{Jackrabbit Start}{406}{section*.929}%
+\contentsline {subsubsection}{Lane Dancer}{406}{section*.930}%
+\contentsline {subsubsection}{Lock It Down}{406}{section*.931}%
+\contentsline {subsubsection}{Man and Machine}{406}{section*.932}%
+\contentsline {subsubsection}{Offensive Driving}{407}{section*.933}%
+\contentsline {subsubsection}{``One Hand on the Wheel...''}{407}{section*.934}%
+\contentsline {subsubsection}{Outmaneuver}{407}{section*.935}%
+\contentsline {subsubsection}{Oversteer}{407}{section*.936}%
+\contentsline {subsubsection}{Relentless Flight}{407}{section*.937}%
+\contentsline {subsubsection}{Relentless Pursuit}{408}{section*.938}%
+\contentsline {subsubsection}{Ride Shotgun}{408}{section*.939}%
+\contentsline {subsubsection}{Rough Rider}{408}{section*.940}%
+\contentsline {subsubsection}{Speed Racer}{408}{section*.941}%
+\contentsline {subsubsection}{Surfing the Void}{408}{section*.942}%
+\contentsline {subsubsection}{T-Bone}{409}{section*.943}%
+\contentsline {subsubsection}{Team Driving}{409}{section*.944}%
+\contentsline {subsubsection}{Test Lap}{409}{section*.945}%
+\contentsline {subsubsection}{Wave Runner}{409}{section*.946}%
+\contentsline {subsubsection}{Wind Rider}{409}{section*.947}%
+\contentsline {subsubsection}{``Yee-Haw!''}{410}{section*.948}%
+\contentsline {subsubsection}{Tretonin }{411}{section*.949}%
+\contentsline {chapter}{\chapternumberline {6}Finishing Touches}{412}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Backgrounds}{412}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Action Dice}{416}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Description}{419}{section.6.3}%
+\contentsline {chapter}{\chapternumberline {7}Gear and Equipment}{422}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Gear Basics}{422}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Rank}{427}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Carrying Capacity}{434}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Bundles}{436}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Gear}{443}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Equipment}{446}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Armor}{479}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Resources}{486}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Alien Technology}{493}{section.7.9}%
+\contentsline {chapter}{\chapternumberline {8}Weapons}{521}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Weapon Tables}{521}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Weapon Basics}{523}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Weapon Qualities}{528}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Standard-Issue Weapons}{533}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Melee Weapons}{534}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Hurled Weapons}{536}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Primitive Weapons}{538}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Firearms}{539}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Firearms Ammunition}{546}{section.8.9}%
+\contentsline {section}{\numberline {8.10}Tactical Weapons}{548}{section.8.10}%
+\contentsline {section}{\numberline {8.11}Alien Weapons}{551}{section.8.11}%
+\contentsline {chapter}{\chapternumberline {9}Combat}{558}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Combat Basics}{558}{section.9.1}%
+\contentsline {section}{\numberline {9.2}The Sequence of Combat}{563}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Attacking}{570}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Movement}{586}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Injury and Death}{593}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Combat Example}{598}{section.9.6}%
+\contentsline {chapter}{\chapternumberline {10}Chases and Vehicles}{605}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Vehicle and Ordnance Classes}{605}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Vehicle Categories}{606}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Vehicle Qualities}{609}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Masterwork Modifications}{614}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Vehicular Ordnance}{620}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Vehicular Ordnance Ammunition}{625}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Vehicle Descriptions}{629}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Chases and Vehicle Combat}{633}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Chases: Step by Step}{639}{section.10.9}%
+\contentsline {section}{\numberline {10.10}Other Vehicular Rules}{653}{section.10.10}%
+\contentsline {section}{\numberline {10.11}Master Vehicle Guide Table}{658}{section.10.11}%
+\contentsline {chapter}{\chapternumberline {11}Environment and Special Rules}{684}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Outer Space Rules}{684}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Radiation}{686}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Converting Animal Stats to Stargate Rules}{687}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Black Holes (A Matter of Time)}{689}{section.11.4}%
+\contentsline {section}{\numberline {11.5}New Combat Actions}{690}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Cover Identities (The Tok'ra)}{691}{section.11.6}%
+\contentsline {section}{\numberline {11.7}The Eighth Chevron (The Fifth Race)}{692}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Gravity (Message in a Bottle)}{693}{section.11.8}%
+\contentsline {section}{\numberline {11.9}Jury-Rigged Goa'uld Devices (Need)}{694}{section.11.9}%
+\contentsline {section}{\numberline {11.10}Linea's Plague (Prisoners)}{694}{section.11.10}%
+\contentsline {section}{\numberline {11.11}Mind Control (Family)}{695}{section.11.11}%
+\contentsline {section}{\numberline {11.12}Naquadah Poisoning (Need)}{698}{section.11.12}%
+\contentsline {section}{\numberline {11.13}Sarcophagus Addiction (Need)}{699}{section.11.13}%
+\contentsline {section}{\numberline {11.14}Time Travel (1969)}{699}{section.11.14}%
+\contentsline {section}{\numberline {11.15}New Template}{700}{section.11.15}%
+\contentsline {section}{\numberline {11.16}Dispositions}{701}{section.11.16}%
+\contentsline {section}{\numberline {11.17}Morale}{703}{section.11.17}%
+\contentsline {section}{\numberline {11.18}Turning an Enemy}{706}{section.11.18}%
+\contentsline {section}{\numberline {11.19}Chain of Command}{707}{section.11.19}%
+\contentsline {section}{\numberline {11.20}Inter-Species Relations}{708}{section.11.20}%
+\contentsline {section}{\numberline {11.21}Encounters}{708}{section.11.21}%
+\contentsline {section}{\numberline {11.22}Environmental Conditions}{712}{section.11.22}%
+\contentsline {section}{\numberline {11.23}Sensors and Traps}{723}{section.11.23}%
+\contentsline {section}{\numberline {11.24}Disease and Poison}{728}{section.11.24}%
+\contentsline {section}{\numberline {11.25}Using the Stargate}{733}{section.11.25}%
+\contentsline {section}{\numberline {11.26}Travel}{736}{section.11.26}%
+\contentsline {chapter}{Appendices}{739}{chapter*.2478}%
+\contentsline {appendix}{\chapternumberline {A}Needs Review}{740}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Prestige Class Issues}{740}{appendix.A.1}%
+\contentsline {section}{\numberline {A.2}Skill Issues}{740}{appendix.A.2}%
+\contentsline {section}{\numberline {A.3}Rules Chapter Issues}{740}{appendix.A.3}%
+\contentsline {section}{\numberline {A.4}Weapon and Equipment Issues}{740}{appendix.A.4}%
+\contentsline {section}{\numberline {A.5}Chases and Vehicles Issues}{741}{appendix.A.5}%
+\contentsline {section}{\numberline {A.6}Environment and Special Rules Issues}{742}{appendix.A.6}%
+\contentsline {section}{\numberline {A.7}Disease and Poison Issues}{742}{appendix.A.7}%
+\contentsline {section}{\numberline {A.8}Sensors, Traps and Stargate Issues}{742}{appendix.A.8}%
+\contentsline {section}{\numberline {A.9}Gear and Equipment Issues}{743}{appendix.A.9}%
+\contentsline {section}{\numberline {A.10}Page References}{743}{appendix.A.10}%
+\contentsline {chapter}{List of Tables}{744}{chapter*.2480}%

@@ -1,0 +1,863 @@
+% Bundles laid out like the Bundle Sheets (three columns, a box to tick per item).
+% Item text taken from 'Stargate SG-1 - Bundle Sheets.pdf' (clean text) and checked
+% against the Core rule book, pp.287-295. Where they differ, the Core book wins.
+% \bundle and \bundlebox are defined here; move them to commands.tex if you like.
+\ifdefined\bundlebox\else
+\newcommand{\bundlebox}{\raisebox{0.05ex}{\fbox{\rule{0pt}{0.45em}\rule{0.45em}{0pt}}}}
+\newenvironment{bundle}[1]{%
+  \par\noindent\begin{minipage}{\linewidth}{\raggedright\hyphenpenalty=10000\textbf{#1}\par}\index{#1}%
+  \begin{list}{}{\setlength{\leftmargin}{1.6em}\setlength{\itemindent}{-1em}\setlength{\labelwidth}{0pt}%
+    \setlength{\labelsep}{0pt}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}%
+    \setlength{\topsep}{1pt}\setlength{\partopsep}{0pt}}\raggedright}%
+  {\end{list}\end{minipage}\par\vspace{0.8em}}
+\fi
+
+\section{Bundles}
+
+There are four types of bundles --- duty bundles, mission bundles, personal bundles, and weapon bundles.
+
+\textbf{Duty Bundles:} These gear packages are best suited to the various roles a character may perform for his SG team.
+
+\textbf{Mission Bundles:} These basic gear packages are gathered by the SGC to match its known mission assignments, profiles, and details (see page 406 of the \textit{Stargate SG-1} core rulebook). In addition to the mission opportunities presented there, this section includes options for off-duty missions as well.
+
+\textbf{Personal Bundles:} These gear packages represent possessions gathered during a character's private life, away from the military and the SGC.
+
+\textbf{Weapon Bundles:} These gear packages augment the weapons provided in the basic SG team bundle, and are intended primarily for dangerous off-world missions and military hardware specialists.
+
+\phantomsection\label{pg:core:287}Every character receives 1 mission bundle chosen to meet the needs of his current mission, as well as a number of operation and personal bundles as determined by his rank. Additionally, every character receives 1 SG team bundle at the start of each officially sanctioned mission.
+
+\oldsubsubsection*{The SG Team Bundle (Mandatory)}
+
+All SG team members are assigned a standardized bundle, representing materials all of them carry. Generally, this gear is available only during off-world missions, though the GM may determine that any or all of it is available during Earthbound missions as well, particularly when such a mission targets secret organizations who are already aware of the SGC (such as the National Intelligence Department).
+
+\begin{center}\begin{minipage}{0.6\textwidth}
+\begin{bundle}{Standard SG Team Bundle}
+  \item Unmarked weatherproof ``sea bag'' (to store bundle)
+  \item 2 Sets standard BDUs (black, sand, jungle, or rarely snow)
+  \item Combat boots
+  \item Baseball caps (plains, forest, swamp, desert, ice, and urban pattern)
+  \item Load bearing harness
+  \item Compass, magnetic
+  \item Canteen
+  \item Flashlight
+  \item GDO (during off-world missions only)
+  \item 1 Day's MREs (Meals Ready to Eat)
+  \item Tactical deployment vest
+  \item Tactical radio
+  \item FN P90 with standard sling, with 60 rounds of 5.7x28mm FMJ
+\end{bundle}
+\noindent\textbf{Special Note:} SG personnel are not allowed to travel through the Stargate wearing any identifying markings aside from the approved SGC shoulder patch with team designation and the Earth/Tauri symbol.
+\end{minipage}\end{center}
+
+\oldsubsubsection*{Duty Bundles}
+
+\begin{multicols}{3}
+\raggedcolumns\small
+\begin{bundle}{Aquatic Operation Bundle}
+  \item 2 Diving bags (to store bundle)
+  \item Dry suit
+  \item Fins
+  \item Chemical body warmer
+  \item 10 Glowsticks
+\end{bundle}
+
+\begin{bundle}{Archaeologist Bundle}
+  \item Desert-camouflaged back pack (to store bundle)
+  \item Evidence kit
+  \item 2 Days' MREs (Meals Ready to Eat)
+  \item 2 Logbooks
+  \item 2 Standard floodlights
+  \item Laptop computer (power rating +2) with image processing software
+  \item Digital camera, professional, rugged quality
+  \item Portable generator with reduced weight (-10\%) and four 5-gallon fuel cans (full)
+\end{bundle}
+
+\begin{bundle}{Arctic Operation Bundle}
+  \item Arctic-camouflaged backpack (to store bundle)
+  \item Ice boots or snow shoes
+  \item Climbing kit
+  \item Survival kit
+  \item Compass, inertial
+  \item Weather sensor
+  \item 1 Chemical body warmer
+  \item Heater, portable
+  \item 2 Days' MREs (Meals Ready to Eat)
+  \item Portable generator, dependable quality with four 5-gallon fuel cans (full)
+\end{bundle}
+
+\phantomsection\label{bdl:bodyguard}\begin{bundle}{Bodyguard Bundle}
+  \item Large suit-bag (to store bundle)
+  \item 1 Set fashionable clothes
+  \item Sunglasses
+  \item IR goggles
+  \item Video camera, standard with 4-in. remote monitor
+  \item 2 Cell phones (during Earth missions only)
+  \item Undercover vest
+\end{bundle}
+
+\begin{bundle}{Commander Bundle}
+  \item Briefcase (to store bundle)
+  \item Binoculars
+  \item Logbook, with simple lock
+  \item Laptop computer (power rating +2)
+  \item SATCOM terminal (during Earth missions only)
+  \item Cell phone (during Earth missions only)
+  \item Tactical radio
+  \item 4 Standard batteries
+  \item \$2,000 (during Earth missions only)
+\end{bundle}
+
+\begin{bundle}{Communications Specialist Bundle}
+  \item Backpack (to store bundle)
+  \item Electronics kit
+  \item Line tracer
+  \item 2 Tactical radios, dependable quality
+  \item 2 Radio headsets
+  \item SATCOM terminal (during Earth missions only)
+  \item GPS receiver (during Earth missions only)
+  \item Cell phone (during Earth missions only)
+  \item 8 Standard batteries
+\end{bundle}
+
+\begin{bundle}{Computer Specialist Bundle}
+  \item Backpack (to store bundle)
+  \item Electronics kit
+  \item Desktop computer (power rating +4, during Earth missions) or laptop computer (power rating +3, during off-world missions) with programming suite
+\end{bundle}
+
+\begin{bundle}{Counter-Intelligence Bundle}
+  \item Black backpack (to store bundle)
+  \item Lockpicking kit
+  \item Lie detector, hand-held
+  \item 8 Line taps
+  \item 2 Pairs of handcuffs
+  \item SATCOM terminal (during Earth missions only)
+  \item Desktop computer (power rating +2, during Earth missions only)
+  \item \$5,000 (during Earth missions only)
+\end{bundle}
+
+\begin{bundle}{Demolitions Bundle}
+  \item Large metal toolbox (to store bundle)
+  \item 1 Set mechanic's coveralls (average clothes)
+  \item 1 Set plain clothes
+  \item Demolitions kit (any one with a cost of 1 gear pick)
+  \item 2 Cell phones
+  \item Flashlight
+  \item Duct tape
+  \item Earplugs
+  \item ½ lb of C4
+\end{bundle}
+
+\phantomsection\label{bdl:eod}\begin{bundle}{Explosive Ordnance Disposal (EOD) Bundle}
+  \item Heavy locking carrying case (to store bundle)
+  \item Bomb sniffer
+  \item Demolitions kit (any one with a cost of 1 gear pick)
+  \item Electronics kit
+  \item Fiberscope, 10-ft.
+  \item Bomb squad suit
+\end{bundle}
+
+\begin{bundle}{Forest Scout Bundle}
+  \item Trail backpack (to store bundle)
+  \item 1 Set forest camouflaged fatigues (any pattern)
+  \item Survival kit
+  \item Compass, magnetic
+  \item Camouflage netting (any pattern)
+  \item 2 Days' MREs (Meals Ready to Eat)
+  \item 1 Jar face paint (6 applications)
+  \item 1 Bottle water filtration tablets
+  \item 5 Flares
+  \item 2 Batteries
+  \item Machete
+  \item 2 Throwing knives
+\end{bundle}
+
+\begin{bundle}{Mechanic Bundle}
+  \item Wheeled metal toolbox (to store bundle)
+  \item 2 Sets coveralls (average clothes)
+  \item Mechanics kit with superior tools quality
+  \item Equipment manuals (any two)
+  \item 2 Cargo nets
+  \item 2 Sets earplugs
+  \item Portable generator with reduced weight (-25\%) and two 5-gallon fuel cans
+  \item 2 Extension cords (100-ft. each)
+\end{bundle}
+
+\begin{bundle}{Medic Bundle}
+  \item Oversized doctor's bag (to store bundle)
+  \item Medical kit
+  \item 3 Liquid skin patches
+  \item 2 Antibiotics shots
+  \item 2 Antidote shots
+  \item 1 Antivenin shot
+  \item 2 Stimulant shots
+  \item 5 Pairs surgical gloves
+  \item Collapsible stretcher
+\end{bundle}
+
+\begin{bundle}{Observer Bundle}
+  \item Backpack (to store bundle)
+  \item Evidence kit
+  \item Camouflage netting (any pattern)
+  \item Binoculars
+  \item 2 Days' MREs (Meals Ready to Eat)
+  \item 2 Logbooks, with waterproof quality
+  \item PDA (+1)
+  \item Video camera, professional, with 6 rolls of professional grade tape
+  \item 2 Batteries
+\end{bundle}
+
+\begin{bundle}{Researcher Bundle}
+  \item Waterproof shoulder bag (to store bundle)
+  \item Chemical analyzer or metal detector
+  \item Magnifying glass
+  \item Scientific manuals (any two)
+  \item \phantomsection\label{pg:core:289}Desktop computer (power rating +3, during Earth missions) or laptop computer (power rating +2, during off-world missions)
+  \item 2 Logbooks
+\end{bundle}
+
+\begin{bundle}{Surveyor Bundle}
+  \item Backpack (to store bundle)
+  \item Survival kit
+  \item Altimeter
+  \item Binoculars, with rugged quality
+  \item Compass, inertial
+  \item 5 Days' MREs (Meals Ready to Eat)
+  \item PDA (+1) with global mapping software
+  \item Weather sensor
+  \item 4 Batteries
+\end{bundle}
+
+\begin{bundle}{Technician Bundle}
+  \item Watertight briefcase (to hold bundle)
+  \item Electronics kit
+  \item PDA (power rating +2), with information database software (any one)
+  \item Radio headset
+  \item Equipment manuals (any four)
+\end{bundle}
+
+\begin{bundle}{Trail Leader Bundle}
+  \item Trail backpack (to store bundle)
+  \item Ghillie suit
+  \item Climbing kit, with superior tools
+  \item 10 Cams
+  \item Survival kit
+  \item Binoculars
+  \item Compass, magnetic
+  \item 100-ft. Rope, coiled
+  \item 2 Days' MREs (Meals Ready to Eat)
+  \item 5 Glowsticks
+  \item Survival knife
+\end{bundle}
+
+\begin{bundle}{Translator Bundle}
+  \item Waterproof shoulder bag (to store bundle)
+  \item Laptop computer (power rating +3) with translator software
+  \item Language manuals (any four)
+  \item Logbook
+\end{bundle}
+
+\end{multicols}
+
+\oldsubsubsection*{Mission Bundles}
+
+\begin{multicols}{3}
+\raggedcolumns\small
+\begin{bundle}{Advisor Bundle}
+  \item Briefcase (to store bundle)
+  \item 2 Sets fashionable clothes
+  \item Lie detector, hand-held
+  \item Language manual (any one)
+  \item Desktop computer (power rating +3, during Earth missions) or laptop computer (power rating +2, during off-world missions) with code-cracker software
+  \item Cell phone (during Earth missions only)
+  \item Logbook
+\end{bundle}
+
+\begin{bundle}{Arrest Bundle}
+  \item SWAT bag (to store bundle)
+  \item Evidence kit
+  \item 4 Pairs handcuffs
+  \item Ballistic vest
+  \item 2 Tasers
+  \item 1 Knockout shot
+\end{bundle}
+
+\begin{bundle}{Assassination Bundle}
+  \item Satchel (to store bundle)
+  \item Lock picking kit
+  \item Disguise kit
+  \item 2 Doses of basic lethal poison
+  \item 2 Knockout shots
+  \item Makarov 9mm, with 8 rounds subsonic 9mm Makarov FMJ
+  \item Knife
+\end{bundle}
+
+\begin{bundle}{Capture Bundle}
+  \item Satchel (to store bundle)
+  \item First aid kit
+  \item Lock picking kit
+  \item Lie detector, hand-held
+  \item 50-ft. Rope, coiled
+  \item 2 Pairs handcuffs
+  \item Stretcher
+  \item 10 Days' MREs (Meals Ready to Eat)
+  \item 2 Knockout shots
+\end{bundle}
+
+\begin{bundle}{Defense Bundle}
+  \item Backpack (to store bundle)
+  \item 2 Liquid skin patches
+  \item 8 Days' MREs (Meals Ready to Eat)
+  \item Portable generator, with four 5-gallon fuel cans (full)
+  \item 2 Floodlights
+  \item Tactical radio
+  \item 400 Rounds of FMJ (any caliber)
+\end{bundle}
+
+\begin{bundle}{Destruction Bundle}
+  \item Heavy-duty metal carry case (to store bundle)
+  \item Demolitions kit (any one with a cost of 1 gear pick)
+  \item Breaching charge
+  \item 2 lb. C4
+\end{bundle}
+
+\begin{bundle}{Diplomacy Bundle}
+  \item Luggage (to store bundle)
+  \item 4 Sets fashionable clothes
+  \item Logbook
+  \item Laptop computer (power rating +2) or PDA (power rating +2)
+  \item Cell phone
+  \item Video camera, standard with 4 commercial-grade tapes
+\end{bundle}
+
+\begin{bundle}{Disaster Relief Bundle}
+  \item Backpack (to store bundle)
+  \item 2 First aid kits
+  \item 8 Days' MREs (Meals Ready to Eat)
+  \item 4 Stretchers
+  \item Portable generator, with four 5-gallon fuel cans (full)
+  \item 2 Floodlights
+  \item 2 Tactical radios
+  \item Quarantine tent
+\end{bundle}
+
+\begin{bundle}{Diversion Bundle}
+  \item Backpack (to store bundle)
+  \item Lockpicking kit
+  \item Mechanics kit
+  \item Tactical radio
+  \item Binoculars
+  \item Earplugs
+  \item 4 Flash/bang grenades
+  \item ¼ lb of C4
+\end{bundle}
+
+\begin{bundle}{Hijack Bundle}
+  \item Carry-on case (to store bundle)
+  \item Lock picking kit
+  \item 50 Zip ties
+  \item 4 Concussion grenades
+  \item 400 Rounds of safety slug ammo (any caliber)
+\end{bundle}
+
+\begin{bundle}{Hunting Bundle}
+  \item Rifle bag (to store bundle)
+  \item Survival kit
+  \item Binoculars
+  \item 2 Cage traps
+  \item 2 Antivenin shots
+  \item 2 Days' MREs (Meals Ready to Eat)
+  \item 4 Knockout shots
+\end{bundle}
+
+\begin{bundle}{Infiltration Bundle}
+  \item Black sling-bag (to store bundle)
+  \item 2 Sets average clothing
+  \item Disguise kit
+  \item Lockpicking kit
+  \item 4 Line taps
+  \item Light amplification binoculars
+  \item Miniature camera with 2 rolls professional-grade film
+  \item Travel manual (any one)
+\end{bundle}
+
+\begin{bundle}{Investigation Bundle}
+  \item Forensics case (to store bundle)
+  \item Science kits (any three)
+  \item 4 Line taps
+  \item Chemical analyzer
+  \item Microscope
+  \item Digital camera, standard
+  \item Tape recorder, with 4 commercial-grade tapes
+  \item Desktop computer (power rating +2), or PDA (power rating +1)
+  \item Logbook
+\end{bundle}
+
+\begin{bundle}{Overseer Bundle}
+  \item Attache case (to store bundle)
+  \item Laptop computer (power rating +2), with information database software (any two)
+  \item Video camera standard with 4 commercial-grade tapes
+  \item 4 Headset radios
+\end{bundle}
+
+\begin{bundle}{Patrol Bundle}
+  \item Sling-bag (to store bundle)
+  \item First aid kit
+  \item Survival kit
+  \item Compass; inertial or GPS receiver
+  \item Light amplification binoculars
+  \item Weather sensor
+  \item Tactical radio
+  \item 4 Days' MREs (Meals Ready to Eat)
+  \item 4 Batteries
+\end{bundle}
+
+\begin{bundle}{Puzzle Bundle}
+  \item Backpack (to store bundle)
+  \item Science kits (any two)
+  \item Chemical analyzer
+  \item Digital camera, standard
+  \item Geiger counter
+  \item Metal detector
+  \item Logbook
+  \item PDA (power rating +1)
+\end{bundle}
+
+\begin{bundle}{Raid Bundle}
+  \item Black sling-bag (to store bundle)
+  \item 2 Sets camouflaged fatigues (any pattern)
+  \item Climbing kit
+  \item Lock picking kit
+  \item 2 Sets of night vision goggles
+  \item Binoculars
+  \item Cargo net
+  \item 100-ft. Rope, coiled
+  \item 1 Jar face paint (6 applications)
+  \item 2 Batteries
+  \item 2 Concussion grenades
+  \item 2 Smoke grenades
+\end{bundle}
+
+\begin{bundle}{Repair Bundle}
+  \item Metal tool case (to store bundle)
+  \item Electronics kit, with superior tools
+  \item Mechanics kit, with superior tools
+  \item Equipment manual (any one)
+  \item Spare parts (as necessary)
+  \item PDA (power rating +1)
+\end{bundle}
+
+\begin{bundle}{Rescue Bundle}
+  \item Canvas roll-up bag (to store bundle)
+  \item 2 Batteries
+  \item First aid kit
+  \item GPS receiver (during Earth missions only)
+  \item Collapsible stretcher
+  \item Signal mirror
+  \item 2 Days' MREs (Meals Ready to Eat)
+  \item 4 Smoke grenades
+  \item Flare gun with 5 flares
+\end{bundle}
+
+\begin{bundle}{Research Bundle}
+  \item Lab case (to store bundle)
+  \item Evidence kit
+  \item Science kits (any two)
+  \item Large tent
+  \item Geiger counter
+  \item Laptop computer (power rating +2)
+  \item Video camera, professional with 6 professional-grade tapes
+  \item 4 Batteries
+  \item Logbook
+\end{bundle}
+
+\begin{bundle}{Sabotage Bundle}
+  \item Black sling-bag (to store bundle)
+  \item Electronics kit
+  \item Lockpicking kit
+  \item Mechanics kit
+  \item Demolitions kit (any one with a cost of 1 gear pick)
+  \item 1 lb. C4
+\end{bundle}
+
+\begin{bundle}{Scouting Bundle}
+  \item Trail backpack (to store bundle)
+  \item Survival kit
+  \item Small tent
+  \item Altimeter
+  \item Binoculars
+  \item Compass, inertial
+  \item Compass, magnetic
+  \item 4 Days' MREs (Meals Ready to Eat)
+  \item Weather sensor
+  \item 4 Batteries
+  \item Logbook
+\end{bundle}
+
+\begin{bundle}{Search Bundle}
+  \item Backpack (to store bundle)
+  \item Climbing kit
+  \item Binoculars
+  \item GPS receiver (during Earth missions only)
+  \item Video camera, standard, with IR lens
+  \item Tactical radio
+  \item 4 Batteries
+  \item Flare gun with 5 flares
+\end{bundle}
+
+\begin{bundle}{Secure Location Bundle}
+  \item Backpack (to store bundle)
+  \item Battery bank
+  \item 2 Floodlights
+  \item Folding shovel
+  \item Simple lock
+  \item 500-ft. Barbed wire, rolled
+  \item 100-ft. Chain link fence, rolled
+  \item 2 Video cameras, standard
+\end{bundle}
+
+\begin{bundle}{Security Bundle}
+  \item Heavy-duty blastcase (to store bundle)
+  \item Bomb sniffer
+  \item 2 Pairs handcuffs
+  \item Metal detector
+  \item Lie detector, hand-held
+  \item Line tracer
+  \item Video camera, standard
+  \item 4 Headset radios
+\end{bundle}
+
+\begin{bundle}{Set-Up Base Bundle}
+  \item Backpack (to store bundle)
+  \item 3 Large tents
+  \item Logbook
+  \item Folding shovel
+  \item Tactical radio
+  \item Portable generator with eight 5-gallon fuel cans (full)
+  \item Laptop computer (power rating +2)
+\end{bundle}
+
+\begin{bundle}{Surveillance Bundle}
+  \item Backpack (to store bundle)
+  \item Electronics kit
+  \item 8 Line taps
+  \item Light amplification binoculars
+  \item Camera, professional with 4 rolls professional-grade film
+  \item Video camera, professional with 4 professional-grade tapes
+  \item 2 Batteries
+\end{bundle}
+
+\begin{bundle}{Test Bundle}
+  \item Metal tool case (to store bundle)
+  \item Electronics kit
+  \item Mechanics kit
+  \item First aid kit
+  \item Geiger counter
+  \item PDA (power rating +1)
+  \item Science kit (any one)
+  \item Video camera, standard with 4 commercial-grade tapes
+\end{bundle}
+
+\begin{bundle}{Transport Goods Bundle}
+  \item Backpack (to store bundle)
+  \item Mechanics kit
+  \item Load-bearing harness
+  \item 100-ft. Chain, coiled
+  \item 2 Padlocks
+  \item 50 Zip ties
+  \item GPS receiver (during Earth missions only)
+  \item \phantomsection\label{pg:core:292}1 SGC drone for up to 1d4+1 hours
+\end{bundle}
+
+\begin{bundle}{Transport Prisoner Bundle}
+  \item Briefcase (to store bundle)
+  \item First aid kit
+  \item 2 Pairs handcuffs
+  \item Tactical deployment vest
+  \item 2 Knockout shots
+  \item Taser
+\end{bundle}
+
+\end{multicols}
+
+\oldsubsubsection*{Personal Bundles}
+
+\begin{multicols}{3}
+\raggedcolumns\small
+\begin{bundle}{Actor Bundle}
+  \item Fashionable backpack (to store bundle)
+  \item Disguise kit
+  \item 2 Sets fashionable clothes
+  \item 4 Sets average clothes
+\end{bundle}
+
+\begin{bundle}{CB Enthusiast Bundle}
+  \item Laptop computer (power rating +1)
+  \item Manual (radios)
+  \item 2 Tactical radios
+  \item 2 Batteries
+\end{bundle}
+
+\begin{bundle}{Diver Bundle}
+  \item Diving bag (to store bundle)
+  \item 2 SCUBA suits
+  \item 2 Sets fins
+  \item Camera, standard underwater with 4 rolls of standard-grade film
+\end{bundle}
+
+\begin{bundle}{Gamer Bundle}
+  \item Console system bag (to store bundle)
+  \item Cell phone
+  \item 2 Manuals (gaming)
+  \item Desktop computer (power rating +3) with entertainment suite
+\end{bundle}
+
+\begin{bundle}{Gun Enthusiast Bundle}
+  \item Gun case (to store bundle)
+  \item Beretta model 92FS pistol with stealth holster and 75 rounds of 9mm FMJ
+\end{bundle}
+
+\begin{bundle}{Historian Bundle}
+  \item Valise (to store bundle)
+  \item Appraisal kit
+  \item Magnifying glass
+  \item Manual (history)
+  \item Logbook
+  \item Desktop computer (power rating +2)
+\end{bundle}
+
+\begin{bundle}{Photographer Bundle}
+  \item Camera case (to store bundle)
+  \item Floodlight
+  \item PDA (power rating +1)
+  \item Camera, professional with 2 rolls of professional-grade film
+  \item 2 Batteries
+\end{bundle}
+
+\begin{bundle}{Hunter Bundle}
+  \item Rifle bag (to store bundle)
+  \item Binoculars
+  \item 5 Glowsticks
+  \item 2 Days' MREs (Meals Ready to Eat)
+  \item GPS receiver
+  \item Heavy crossbow with 30 standard bolts
+\end{bundle}
+
+\begin{bundle}{Internet Fan Bundle}
+  \item Black shoulder bag (to store bundle)
+  \item Desktop computer (power rating +4) or laptop computer (power rating +3) with hacking suite
+  \item Camera, standard digital
+  \item Cell phone
+\end{bundle}
+
+\begin{bundle}{Professional Bundle}
+  \item Briefcase (to store bundle)
+  \item 3 Sets fashionable clothes
+  \item Manuals (any two)
+  \item PDA (power rating +2)
+  \item Cell phone
+\end{bundle}
+
+\begin{bundle}{Movie Buff Bundle}
+  \item Laptop case (to store bundle)
+  \item Laptop computer (power rating +2) with audio/video suite
+\end{bundle}
+
+\begin{bundle}{Mr. Fix-it Bundle}
+  \item Tool case (to store bundle)
+  \item Electronics kit
+  \item Mechanics kit
+  \item Line tracer
+  \item Floodlight
+  \item Portable generator with two 5-gallon fuel cans (full)
+  \item 2 Batteries
+\end{bundle}
+
+\begin{bundle}{Musician Bundle}
+  \item Band luggage (to store bundle)
+  \item Desktop computer (power rating +2) with audio/video suite
+  \item Musical kit with superior tools
+\end{bundle}
+
+\begin{bundle}{Party Animal Bundle}
+  \item Fashionable backpack (to store bundle)
+  \item 2 Sets fashionable clothes
+  \item First aid kit
+  \item Camera, standard with 2 rolls commercial-grade film
+  \item Cell phone
+\end{bundle}
+
+\begin{bundle}{Professor Bundle}
+  \item Valise (to store bundle)
+  \item Desktop computer (power rating +2)
+  \item Science kits (any two)
+  \item Manuals (any two)
+  \item 2 Logbooks
+\end{bundle}
+
+\begin{bundle}{Outdoorsman Bundle}
+  \item Backpack (to store bundle)
+  \item Survival kit
+  \item Tent, small
+  \item Altimeter
+  \item Binoculars
+  \item Canteen
+  \item Compass, magnetic
+  \item 2 Days' MREs (Meals Ready to Eat)
+  \item GPS receiver
+  \item Metal detector or weather sensor
+\end{bundle}
+
+\begin{bundle}{Technophile Bundle}
+  \item Electronic tool case (to store bundle)
+  \item Electronics kit
+  \item Camera, standard digital
+  \item Cell phone
+  \item Desktop computer (power rating +3) with programming suite
+  \item PDA (power rating +1)
+\end{bundle}
+
+\begin{bundle}{World Traveler Bundle}
+  \item Worn luggage (to store bundle)
+  \item 1 Set fashionable clothes
+  \item Camera, standard with 4 rolls commercial-grade film
+  \item Manual (travel)
+  \item Regional maps (any two)
+\end{bundle}
+
+\end{multicols}
+
+\oldsubsubsection*{Weapon Bundles}
+
+\begin{multicols}{3}
+\raggedcolumns\small
+\begin{bundle}{Anti-Armor Bundle}
+  \item Hughes Stinger IV anti-aircraft missile launcher with 4 rockets
+\end{bundle}
+
+\begin{bundle}{Close Combat Bundle}
+  \item Franchi SPAS-15 shotgun with shotgun side-saddle, assault sling and 60 rounds 12 gauge (slugs or shot)
+\end{bundle}
+
+\begin{bundle}{Close Combat Bundle (Revised)\booktag{S1}}
+  \item Franchi SPAS-12 shotgun or Daewoo USAS-12 shotgun with assault sling with 60 rounds 12 gauge (slugs or shot)
+  \item Earplugs
+\end{bundle}
+
+\begin{bundle}{Concealed Carry Bundle}
+  \item Beretta model 92FS pistol with stealth holster and 75 rounds 9mm FMJ
+\end{bundle}
+
+\begin{bundle}{Cowboy Bundle}
+  \item 2 Colt M1911A1 pistols with standard holsters, 90 rounds .45 ACP FMJ
+\end{bundle}
+
+\begin{bundle}{Explosives Bundle}
+  \item 3 Claymore mines
+\end{bundle}
+
+\begin{bundle}{Fire Support Bundle\booktag{S1}}
+  \item FN M249 SAW machine gun with 600 rounds 5.56$\times$45mm NATO FMJ with standard sling
+\end{bundle}
+
+\begin{bundle}{Fire Support Bundle, Marine\booktag{S1}}
+  \item FN M240G machine gun with 150 rounds 7.62$\times$51mm NATO FMJ
+\end{bundle}
+
+\begin{bundle}{Fire Support Bundle, Russian\booktag{S1}}
+  \item Kalashnikov PK machine gun with 300 rounds of 7.62$\times$54mm Soviet FMJ with standard sling
+\end{bundle}
+
+\begin{bundle}{Frontal Assault Bundle}
+  \item Colt M16A3 assault rifle with laser sight, standard sling and 240 rounds 5.56x45mm NATO FMJ
+  \item Earplugs
+\end{bundle}
+
+\begin{bundle}{Frontal Assault Bundle, Russian\booktag{S1}}
+  \item Kalashnikov AK-74 assault rifle with standard sling with 210 rounds of 5.45$\times$39mm Soviet FMJ
+  \item 2 smoke grenades
+\end{bundle}
+
+\begin{bundle}{Heavy Assault Bundle}
+  \item Colt M203 grenade launcher with assault sling
+  \item 6 Fragmentation grenades
+\end{bundle}
+
+\begin{bundle}{Heavy Assault Bundle, Russian\booktag{S1}}
+  \item KBP GP-25 grenade launcher
+  \item 6 fragmentation grenades
+  \item Laser sight (for weapon on which GP-25 is mounted)
+\end{bundle}
+
+\begin{bundle}{Night Attack Bundle}
+  \item Tactical flashlight
+  \item Goggles, IR/UV
+  \item H\&K MP5A3 submachinegun with night vision sight, assault sling and 90 rounds 9mm FMJ
+\end{bundle}
+
+\begin{bundle}{Police Duty Bundle}
+  \item 1 Pair handcuffs
+  \item S\&W model 10 revolver with shoulder holster, 2 speed loaders and 60 rounds .38 Special FMJ
+\end{bundle}
+
+\begin{bundle}{Riot/Crowd Control Bundle}
+  \item First aid kit
+  \item Riot shield
+  \item Winchester 1300 shotgun with standard sling and 70 rounds 12 gauge (non-lethal)
+\end{bundle}
+
+\begin{bundle}{Sniper Bundle}
+  \item Binoculars
+  \item Barrett M82A1 ``Light Fifty'' assault rifle with 6x telescopic sight, standard sling and 20 rounds .50 BMG FMJ
+\end{bundle}
+
+\begin{bundle}{Sniper Bundle (Revised)\booktag{S1}}
+  \item H\&K MSG-90 sniper rifle with 60 rounds 7.62$\times$51mm NATO FMJ with 20 rounds 7.62$\times$51mm NATO AP with standard sling with bipod
+\end{bundle}
+
+\begin{bundle}{Sniper Bundle, Anti-Material\booktag{S1}}
+  \item Barrett M82A1 ``Light Fifty'' sniper rifle with 24$\times$ telescopic sight with standard sling with 20 rounds .50 BMG FMJ
+\end{bundle}
+
+\begin{bundle}{Sniper Bundle, Marine\booktag{S1}}
+  \item Face paint, 3 applications
+  \item Ghillie suit
+  \item Remington M40A1 sniper rifle with 60 rounds 7.62$\times$51mm NATO FMJ with 20 rounds 7.62$\times$51mm NATO AP with standard sling
+\end{bundle}
+
+\begin{bundle}{Sniper Bundle, Russian\booktag{S1}}
+  \item Dragunov SVD sniper rifle with 60 rounds 7.62$\times$54mm Soviet FMJ with standard sling
+  \item Light amplification binoculars
+\end{bundle}
+
+\begin{bundle}{Urban Assault Bundle}
+  \item Climbing kit
+  \item 2 Breaching charges
+  \item Ingram MAC-10 submachinegun with assault sling and 90 rounds .45 ACP FMJ
+\end{bundle}
+
+\begin{bundle}{Wetworks Bundle}
+  \item Silenced H\&K SOCOM pistol with stealth holster and 60 rounds subsonic .45 ACP FMJ
+\end{bundle}
+
+\begin{bundle}{Zigaran Frontline Bundle\booktag{LG}}
+  \item Ammunition bag with 10 rifle power cells
+  \item Backpack (water tight) (to store bundle)
+  \item Batteries, 2
+  \item Canteen
+  \item Compass
+  \item Field radio (equivalent to, but 3$\times$ the size of, a tactical radio)
+  \item First aid kit
+  \item Flashlight, clips to helmet
+  \item Rope, 30 ft.
+  \item Map of caverns
+  \item Tesh-20 (equivalent to 9mm Makarov) with 16 rounds
+  \item Two days rations (equivalent to MREs)
+  \item X-750 Force Rifle
+\end{bundle}
+
+\end{multicols}
+
+{\footnotesize Book: no tag = core rulebook; \booktagkey.}
+
+

@@ -1,0 +1,153 @@
+% Sensors and Traps: core rulebook pages 397 (rules) and 437-439 (Tables 11.23 and 11.24).
+
+\section{Sensors and Traps}\label{sec:sensors-traps}\phantomsection\label{pg:core:397}
+When sneaking into an enemy installation or Goa'uld stronghold, the characters might face a variety of traps and triggering sensors (i.e. security systems).
+
+\oldsubsubsection*{Sensors}\phantomsection\label{trap:sensors}
+Each sensor is passive, possessing either a skill bonus or a range.
+
+When a character tries to avoid or fool a sensor with a skill bonus, the GM rolls 1d20 and adds the sensor's skill bonus. The result is opposed by a skill check made by the character, as shown on \hyperref[tab:sensors]{Table: Sensors}. If the sensor wins this opposed skill check, it notices the character and issues an alert, activates a trap or weapon, or performs another action as determined when the sensor was installed.
+
+A sensor possessing a range automatically notices its target (i.e. heat, vibration, etc.) within the listed distance.
+
+A list of common sensors is available on \hyperref[tab:sensors]{Table: Sensors}. This table contains the following data.
+
+\begin{itemize}
+\item \textbf{Sensor:} This column lists sensors by category and challenge rating.
+\item \textbf{Challenge Rating (CR):} A sensor's challenge rating is factored into a scene's encounter level, which in turn is used as a gauge of what the characters can handle without becoming bored or overwhelmed (see page 406 of the \textit{Stargate SG-1} core rulebook for more about challenge ratings and encounter levels).
+\item \textbf{Target Area:} This column lists the area within which a character must attempt to avoid or fool the sensor. When ``---'' is listed here, the character must usually interact directly with the sensor in order for it to activate.
+\item \textbf{Sense Skill Bonus/Range:} The skill bonus or range listed in this column is used to determine whether the sensor notices anyone who tries to avoid or fool it (see above).
+\item \textbf{Opposed Skill:} A character trying to avoid or fool a sensor opposes the sensor's skill bonus with the skill check listed in this column.
+\item \textbf{Detect Skill/DC:} A character trying to locate a sensor makes the skill check listed in this column. When ``Automatic'' is listed here, the sensor is obvious within the character's line of sight.
+\item \textbf{Disable Skill/DC:} A character trying to disable a sensor makes the skill check listed in this column.
+\end{itemize}
+
+\textit{Special:} The error ranges of all skill checks made to disable an improved sensor are increased by 1, and the error ranges of all skill checks made to disable an advanced sensor are increased by 2. If a character suffers a critical failure when disabling a sensor, the device notices the character (at a point determined by the GM), immediately issuing an alert, activating a trap or weapon, or performing another action as determined when the sensor was installed.
+
+\oldsubsubsection*{Traps}\phantomsection\label{trap:traps}
+Each trap is active, triggered manually or by a sensor. When triggered, a trap inflicts its listed damage or effect upon all characters within the target area. Each target character may be allowed to make a save to reduce this damage to \textonehalf{} (rounded down), or 0, as shown within each trap's table entry.
+
+A list of common traps is available on \hyperref[tab:traps]{Table: Traps}. This table contains the following data.
+
+\begin{itemize}
+\item \textbf{Trap:} This column lists traps by category and challenge rating.
+\item \textbf{Challenge Rating (CR):} A trap's challenge rating is factored into a scene's encounter level, which in turn is used as a gauge of what the characters can handle without becoming bored or overwhelmed (see page 406 of the \textit{Stargate SG-1} core rulebook for more about challenge ratings and encounter level).
+\item \textbf{Target Area:} This column lists the area within which a character suffers the trap's damage or effect.
+\item \textbf{Damage/Effect:} A character within a trap's target area when it's triggered suffers the damage or effect listed in this column.
+\item \textbf{Save:} A character suffering a trap's damage may make the save listed in this column to reduce the damage to \textonehalf{} (rounded down), or 0, as shown within each trap's table entry. When ``None'' is listed here, no target characters may make saves to reduce the trap's damage.
+\item \textbf{Detect Skill/DC:} A character trying to locate a trap makes the skill check listed in this column.
+\item \textbf{Disable Skill/DC:} A character trying to disable a trap makes the skill check listed in this column.
+\end{itemize}
+
+\textit{Special:} The error ranges of all skill checks made to disable an improved sensor are increased by 1, and the error ranges of all skill checks made to disable an advanced sensor are increased by 2. If a character suffers a critical failure when disabling a sensor, the device activates during the process (at a point determined by the GM), immediately inflicting its damage or effect upon the character.
+
+%% ---------------------------------------------------------------- Table 11.23
+\clearpage
+\phantomsection\label{pg:core:437}
+\begin{longdatatable}[\scriptsize\setlength{\tabcolsep}{3pt}]{>{\raggedright\arraybackslash}p{0.17\linewidth}>{\centering\arraybackslash}p{0.03\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.14\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}}{Sensors\label{tab:sensors}}
+{\textbf{Device} & \textbf{CR} & \textbf{Target Area} & \textbf{Sense Skill Bonus/ Range} & \textbf{Opposed Skill} & \textbf{Detect Skill/DC} & \textbf{Disable Skill/DC}}
+\multicolumn{7}{l}{\textit{Basic Sensors}}\\
+\subrow Tripwire & 1 & Up to ten 5-ft. squares in a straight line & \linkskill{Escape Artist} +4 & \linkskill{Tumble} & Search~(DC~14) & Mechanics~(DC~14)\\
+\subrow Electric eye & 1 & Sensor's line of sight & Spot +4 & \linkskill{Hide} & Search~(DC~14) & Electronics~(DC~14)\\
+\subrow Noise sensor & 1 & per \linkskill{Listen} skill & Listen +4 & \linkskill{Move Silently} & Search~(DC~14) & Electronics~(DC~14)\\
+\subrow Strip/badge reader & 2 & --- & Forgery +4 & \linkskill{Forgery} & Search~(DC~16) & Electronics~(DC~16)\\
+\subrow Motion sensor & 2 & Sensor's line of sight & Spot +4 & \linkskill{Balance} & Search~(DC~16) & Electronics~(DC~16)\\
+\subrow Heat sensor & 3 & 20-ft. radius & None (20 ft.)* & None (20 ft.)* & Search~(DC~18) & Electronics~(DC~18)\\
+\subrow Fingerprint/ voiceprint scanner & 3 & --- & Sense Motive +4 & \linkskill{Disguise} & Search~(DC~18) & Electronics~(DC~18)\\
+\subrow Laser tripwire & 3 & Up to ten 5-ft. squares in straight line & Spot +4 & \linkskill{Tumble}\ddag & Search~(DC~18) & Electronics~(DC~18)\\
+\subrow Vibration sensor & 4 & 20-ft. radius & None (20 ft.)** & None (20 ft.)** & Search~(DC~20) & Electronics~(DC~20)\\
+\subrow Retinal/DNA scanner & 4 & --- & Forgery +4 & \linkskill{Forgery} & Search~(DC~20) & Electronics~(DC~20)\\
+\multicolumn{7}{l}{\textit{Improved Sensors\dag}}\\
+\subrow Tripwire, improved & 5 & Up to twenty 5-ft. squares in a straight line & Escape Artist +12 & \linkskill{Tumble} & Search~(DC~22) & Mechanics~(DC~22)\\
+\subrow Electric eye, improved & 5 & Sensor's line of sight & Spot +12 & \linkskill{Hide} & Search~(DC~22) & Electronics~(DC~22)\\
+\subrow Noise sensor, improved & 5 & per \linkskill{Listen} skill & Listen +12 & \linkskill{Move Silently} & Search~(DC~22) & Electronics~(DC~22)\\
+\subrow Strip/badge reader, improved & 6 & --- & Forgery +12 & \linkskill{Forgery} & Search~(DC~24) & Electronics~(DC~24)\\
+\subrow Motion sensor, improved & 6 & Sensor's ine of sight & Spot +12 & \linkskill{Balance} & Search~(DC~24) & Electronics~(DC~24)\\
+\subrow Heat sensor, improved & 7 & 60-ft. radius & None (60 ft.)* & None (60 ft.)* & Search~(DC~26) & Electronics~(DC~26)\\
+\subrow Fingerprint/ voiceprint scanner, improved & 7 & --- & Sense Motive +12 & \linkskill{Disguise} & Search~(DC~26) & Electronics~(DC~26)\\
+\subrow Laser tripwire, improved & 7 & Up to twenty 5-ft. squares in a straight line & Spot +12 & \linkskill{Tumble}\ddag & Search~(DC~26) & Electronics~(DC~26)\\
+\subrow Vibration sensor, improved & 8 & 60-ft. radius & None (60 ft.)** & None (60 ft.)** & Search~(DC~28) & Electronics~(DC~28)\\
+\subrow Retinal/DNA scanner, improved & 8 & --- & Forgery +12 & \linkskill{Forgery} & Search~(DC~28) & Electronics~(DC~28)\\
+\multicolumn{7}{l}{\textit{Advanced Sensors\dag}}\\
+\subrow Tripwire, advanced & 9 & Up to forty 5-ft. squares in a straight line & Escape Artist +20 & \linkskill{Tumble} & Search~(DC~30) & Mechanics~(DC~30)\\
+\subrow Electric eye, advanced & 9 & Sensor's line of sight & Spot +20 & \linkskill{Hide} & Search~(DC~30) & Electronics~(DC~30)\\
+\subrow Noise sensor, advanced & 9 & per \linkskill{Listen} skill & Listen +20 & \linkskill{Move Silently} & Search~(DC~30) & Electronics~(DC~30)\\
+\subrow Strip/badge reader, advanced & 10 & --- & Forgery +20 & \linkskill{Forgery} & Search~(DC~32) & Electronics~(DC~32)\\
+\subrow Motion sensor, advanced & 10 & Sensor's line of sight & Spot +20 & \linkskill{Balance} & Search~(DC~32) & Electronics~(DC~32)\\
+\subrow Heat sensor, advanced & 11 & 100-ft. radius & None (100 ft.)* & None (100 ft.)* & Search~(DC~36) & Electronics~(DC~36)\\
+\subrow Fingerprint/ voiceprint scanner, advanced & 11 & --- & Sense Motive +20 & \linkskill{Disguise} & Search~(DC~36) & Electronics~(DC~36)\\
+\subrow Laser tripwire, advanced & 11 & Up to forty 5-ft. squares in a straight line & Spot +20 & \linkskill{Tumble}\ddag & Search~(DC~36) & Electronics~(DC~36)\\
+\subrow Vibration sensor, advanced & 12 & 100-ft. radius & None (100 ft.)** & None (100 ft.)** & Search~(DC~40) & Electronics~(DC~40)\\
+\subrow Retinal/DNA scanner, advanced & 12 & --- & Forgery +20 & \linkskill{Forgery} & Search~(DC~40) & Electronics~(DC~40)\\
+\end{longdatatable}
+
+{\footnotesize\noindent
+* This sensor automatically detects all characters within the listed range.\\
+** This sensor automatically detects all movement within the listed range.\\
+\dag{} The error ranges of all skill checks made to disable an improved sensor are increased by 1, and the error ranges of all skill checks made to disable an advanced sensor are increased by 2. If a character suffers a critical failure when disabling a sensor, the device notices the character (at a point determined by the GM), immediately issuing an alert, activating a trap or weapon, or performing another action as determined when the sensor was installed.\\
+\ddag{} When a character loses an opposed skill check to avoid a laser trip wire, he suffers 1d6 normal damage (for the base model), 2d6 normal damage (for the improved model), or 4d6 normal damage (for the advanced model).\par}
+
+%% ---------------------------------------------------------------- Table 11.24
+\bigskip
+\phantomsection\label{pg:core:438}\phantomsection\label{pg:core:439}
+\begin{longdatatable}[\scriptsize\setlength{\tabcolsep}{3pt}]{>{\raggedright\arraybackslash}p{0.16\linewidth}>{\centering\arraybackslash}p{0.04\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.11\linewidth}>{\raggedright\arraybackslash}p{0.1\linewidth}>{\raggedright\arraybackslash}p{0.12\linewidth}}{Traps\label{tab:traps}}
+{\textbf{Device} & \textbf{CR} & \textbf{Target Area} & \textbf{Damage/Effect} & \textbf{Save} & \textbf{Detect Skill/DC} & \textbf{Disable Skill/DC}}
+\multicolumn{7}{l}{\textit{Pit Traps}}\\
+\subrow Pit (20 ft.) & 1 & Special (see below) & 2d6 normal damage & Reflex~(DC~20)** & Search~(DC~20) & Mechanics~(DC~20)\\
+\subrow Pit, spiked (20 ft.) & 2 & Special (see below) & 2d6 damage, melee attack +10 (spikes) & Reflex~(DC~20)** & Search~(DC~20) & Mechanics~(DC~20)\\
+\subrow Pit (40 ft.) & 2 & Special (see below) & 4d6 normal damage & Reflex~(DC~20)** & Search~(DC~20) & Mechanics~(DC~20)\\
+\subrow Pit, spiked (40 ft.) & 3 & Special (see below) & 4d6 damage, melee attack +10 (spikes) & Reflex~(DC~20)** & Search~(DC~20) & Mechanics~(DC~20)\\
+\subrow Pit (60 ft.) & 3 & Special (see below) & 6d6 normal damage & Reflex~(DC~20)** & Search~(DC~20) & Mechanics~(DC~20)\\
+\subrow Pit, spiked (60 ft.) & 4 & Special (see below) & 6d6 damage, melee attack +10 (spikes) & Reflex~(DC~20)** & Search~(DC~20) & Mechanics~(DC~20)\\
+\subrow Pit (80 ft.) & 4 & Special (see below) & 8d6 normal damage & Reflex~(DC~20)** & Search~(DC~20) & Mechanics~(DC~20)\\
+\subrow Pit, spiked (80 ft.) & 5 & Special (see below) & 8d6 damage, melee attack +10 (spikes) & Reflex~(DC~20)** & Search~(DC~20) & Mechanics~(DC~20)\\
+\subrow Pit (100 ft.) & 5 & Special (see below) & 10d6 normal damage & Reflex~(DC~20)** & Search~(DC~20) & Mechanics~(DC~20)\\
+\subrow Pit, spiked (100 ft.) & 6 & Special (see below) & 10d6 damage, melee attack +10 (spikes) & Reflex~(DC~20)** & Search~(DC~20) & Mechanics~(DC~20)\\
+\subrow Acid pit (20 ft.) & 8 & Special (see below) & 2d6 damage + acid immersion & Reflex~(DC~20)** & Search~(DC~20) & Mechanics~(DC~20)\\
+\multicolumn{7}{l}{\textit{Basic Traps}}\\
+\subrow Spring-loaded blade & 1 & One 5-ft square & Melee attack +8 (1d8 normal damage) & None & Search~(DC~14) & Mechanics~(DC~14)\\
+\subrow Electrified fence & 1 & Up to twenty-five 5-ft. squares that complete a circuit & 1d8 normal damage & Reflex~(DC~16)* & Search~(DC~14) & Mechanics~(DC~14)\\
+\subrow Steam vent & 1 & One 5-ft square & 2d8 subdual damage & Reflex~(DC~16)* & Search~(DC~14) & Mechanics~(DC~14)\\
+\subrow Needle & 1 + \ddag & One 5-ft square$\Sigma$ & Melee attack +4 damage per disease or poison (see \hyperref[tab:diseases-poisons]{Table: Diseases and Poisons}) & per disease or poison & & \\
+\subrow Electrified floor & 2 & Up to 4 adjacent 5-ft. squares in any configuration & 1d10 normal damage & Reflex~(DC~16)* & Search~(DC~16) & Mechanics~(DC~16)\\
+\subrow Gas vent\phantomsection\label{trap:gasvent} & 2 + \ddag & One room containing no more than ten 5-ft. squares & (after 1d4 rounds) room fills with gas damage per disease or poison$\Delta$ (see \hyperref[tab:diseases-poisons]{Table: Diseases and Poisons}) & per disease or poison & Search~(DC~16) & Mechanics~(DC~16)\\
+\subrow Ultrasonic siren & 3 & 50-ft. radius$\Phi$ & 5d6 subdual damage & Fort~(DC~16)* & Search~(DC~18) & Electronics~(DC~18)\\
+\subrow Flooding chamber & 3 & One room containing no more than ten 5-ft. squares & (after 1d4 rounds) room fills with liquid & per Drowning (see \hyperref[env:holdingbreath]{Holding One's Breath}) & Search~(DC~18) & Mechanics~(DC~18)\\
+\subrow Laser turret & 4 & Up to ten 5-ft. squares in a straight line$\Sigma$ & Ranged attack +8 (4d6 normal damage) & None & Search~(DC~20) & Electronics~(DC~20)\\
+\subrow Crushing wall & 4 & One room containing no more than ten 5-ft. squares & (after 1d4 rounds) 5d6 normal damage & None & Search~(DC~20) & Mechanics~(DC~20)\\
+\multicolumn{7}{l}{\textit{Improved Traps\dag}}\\
+\subrow Spring-loaded blade, improved & 5 & Two adjacent 5-ft squares & Melee attack +12 (2d8 normal damage) & None & Search~(DC~22) & Mechanics~(DC~22)\\
+\subrow Electrified fence, improved & 5 & Up to fifty 5-ft. squares that complete a circuit & 2d8 normal damage & Reflex~(DC~20)* & Search~(DC~22) & Mechanics~(DC~22)\\
+\subrow Steam vent, improved & 5 & Two adjacent 5-ft squares & 4d8 subdual damage & Reflex~(DC~20)* & Search~(DC~22) & Mechanics~(DC~22)\\
+\subrow Needle, improved & 5 + \ddag & Two adjacent 5-ft squares$\Sigma$ & Melee attack +8 damage per disease or poison (see \hyperref[tab:diseases-poisons]{Table: Diseases and Poisons}) & per disease or poison & Search~(DC~22) & Mechanics~(DC~22)\\
+\subrow Electrified floor, improved & 6 & Up to 8 adjacent 5-ft. squares in any configuration & 2d10 normal damage & Reflex~(DC~20)* & Search~(DC~24) & Mechanics~(DC~24)\\
+\subrow Gas vent, improved & 6 + \ddag & One room containing no more than twenty 5-ft. squares & (after 1d3 rounds) room fills with gas damage per disease or poison$\Delta$ (see \hyperref[tab:diseases-poisons]{Table: Diseases and Poisons}) & per disease or poison & Search~(DC~24) & Mechanics~(DC~24)\\
+\subrow Ultrasonic siren, improved & 7 & 100-ft. radius$\Phi$ & 10d6 subdual damage & Fort~(DC~20)* & Search~(DC~26) & Electronics~(DC~26)\\
+\subrow Flooding chamber, improved & 7 & One room containing no more than twenty 5-ft. squares & (after 1d3 rounds) room fills with liquid & per Drowning (see \hyperref[env:holdingbreath]{Holding One's Breath}) & Search~(DC~26) & Mechanics~(DC~26)\\
+\subrow Laser turret, improved & 8 & Up to twenty 5-ft. squares in a straight line$\Sigma$ & Ranged attack +12 (8d6 normal damage) & None & Search~(DC~28) & Electronics~(DC~28)\\
+\subrow Crushing wall, improved & 8 & One room containing no more than twenty 5-ft. squares & (after 1d3 rounds) 10d6 normal damage & None & Search~(DC~28) & Mechanics~(DC~28)\\
+\multicolumn{7}{l}{\textit{Advanced Traps\dag}}\\
+\subrow Spring-loaded blade, advanced & 9 & Four adjacent 5-ft squares & Melee attack +20 (4d8 normal damage) & None & Search~(DC~30) & Mechanics~(DC~30)\\
+\subrow Electrified fence, advanced & 9 & Up to one hundred 5-ft. squares that complete a circuit & 4d8 normal damage & Reflex~(DC~24)* & Search~(DC~30) & Mechanics~(DC~30)\\
+\subrow Steam vent, advanced & 9 & Four adjacent 5-ft squares & 8d8 subdual damage & Reflex~(DC~24)* & Search~(DC~30) & Mechanics~(DC~30)\\
+\subrow Needle, advanced & 9 + \ddag & Four adjacent 5-ft squares$\Sigma$ & Melee attack +16 damage per disease or poison (see \hyperref[tab:diseases-poisons]{Table: Diseases and Poisons}) & per disease or poison & Search~(DC~30) & Mechanics~(DC~30)\\
+\subrow Electrified floor, advanced & 10 & Up to 16 adjacent 5-ft. squares in any configuration & 4d10 normal damage & Reflex~(DC~24)* & Search~(DC~34) & Mechanics~(DC~34)\\
+\subrow Gas vent, advanced & 10 + \ddag & One room containing no more than forty 5-ft. squares & (after 1d2 rounds) room fills with gas damage per disease or poison$\Delta$ (see \hyperref[tab:diseases-poisons]{Table: Diseases and Poisons}) & per disease or poison & Search~(DC~34) & Mechanics~(DC~34)\\
+\subrow Ultrasonic siren, advanced & 11 & 200-ft. radius$\Phi$ & 20d6 subdual damage & Fort~(DC~24)* & Search~(DC~38) & Electronics~(DC~38)\\
+\subrow Flooding chamber, advanced & 11 & One room containing no more than forty 5-ft. squares & (after 1d2 rounds) room fills with liquid & per Drowning (see \hyperref[env:holdingbreath]{Holding One's Breath}) & Search~(DC~38) & Mechanics~(DC~38)\\
+\subrow Laser turret, advanced & 12 & Up to thirty 5-ft. squares in a straight line$\Sigma$ & Ranged attack +20 (16d6 normal damage) & None & Search~(DC~42) & Electronics~(DC~42)\\
+\subrow Crushing wall, advanced & 12 & One room containing no more than forty 5-ft. squares & (after 1d2 rounds) 20d6 normal damage & None & Search~(DC~42) & Mechanics~(DC~42)\\
+\end{longdatatable}
+
+{\footnotesize\noindent
+* With a successful save, the character suffers \textonehalf{} damage (rounded down).\\
+** With a successful save, the character suffers no damage.\\
+\dag{} The error ranges of all skill checks made to disable an improved trap are increased by 1, and the error ranges of all skill checks made to disable an advanced trap are increased by 2. If a character suffers a critical failure when disabling a trap, the device activates during the process (at a point determined by the GM), immediately inflicting its damage or effect upon the character.\\
+\ddag{} The challenge rating of the disease or poison loaded into this trap is added to the trap's base DC.\\
+$\Delta$ This is considered persistent exposure (see \hyperref[dis:persistent]{Persistent Exposure}). The character must continue to make secondary phase contagion saves until he succumbs to the contagion's effects or escapes the room.\\
+$\Phi$ A character gains a +4 circumstance bonus per wall between this trap and his current location.\\
+$\Sigma$ This trap only inflicts damage against the closest character to fail his save each time it's triggered.
+
+\textbf{Pit Target Areas:} A pit may be designed with nearly any dimensions, so long as the surrounding structure can sustain the design (per the GM's discretion). Special preparations and additional materials may be necessary if a designer wishes to conceal a pit over 10-ft. $\times$ 10-ft. square.
+
+\textbf{Spikes:} If the trap hits the character, he is hit by 1d4 spikes, each of which inflicts an amount of normal damage equal to 1d4 +1 per 10 ft. fallen (to a maximum of 1d4+5).\par}

@@ -1,0 +1,1720 @@
+% Combat, core rulebook chapter ten (pages 350-387, PDF 351-388).
+% Rebuilt by work/rules2/build_combat.py; page 350, the tables and the diagrams were done by hand.
+
+This chapter presents the companion rules to \textit{Stargate SG-1} skill use --- combat and its associated high-action activities, including Stargate use, and movement.
+
+\section{Combat Basics}\label{sec:Combat}
+
+It's a dangerous universe out there. While the \textit{Stargate} charter emphasizes peaceful discovery and scientific advancement, the threat from the Goa'uld and other aggressive species cannot be underestimated. All SG teams know how to defend themselves and combat is an inevitable fact of life in their work. The following rules explain how to run combat in your \textit{Stargate} roleplaying game.
+
+\oldsubsubsection*{The Basics}\phantomsection\label{cmb:thebasics}
+
+This section describes the key terms used to describe combat. You should become familiar with them before reading the rest of this chapter.
+
+\oldsubsubsection*{The Attack Check}\phantomsection\label{cmb:theattackcheck}
+
+To make an \textbf{attack check}, a character rolls 1d20 and adds his attack bonus. If the result is equal to or greater than his target's Defense, he hits and inflicts damage based on the weapon or feat he used to attack. Everything from range to special equipment can modify a character's attack check result.
+
+\phantomsection\label{cmb:attackbonus}\textbf{\textit{Attack Bonus}}\par
+A character's attack bonus with a melee weapon or unarmed attack is:
+
+\begin{center}\textit{The character's base attack bonus + the character's Strength modifier}\end{center}
+
+A character's attack bonus with a ranged weapon is:
+
+\begin{center}\textit{The character's base attack bonus + the character's Dexterity modifier + range modifier}\end{center}
+
+\phantomsection\label{cmb:strengthmodifier}\textbf{\textit{Strength Modifier}}\par
+A high Strength allows a character to make unarmed and melee strikes with greater speed and control, while a low Strength lessens his ability in these areas. Unless otherwise specified, when a character makes an unarmed or melee attack, his Strength modifier is applied to his attack check result (whether his Strength modifier is positive or negative).
+
+\phantomsection\label{cmb:dexteritymodifier}\textbf{\textit{Dexterity Modifier}}\par
+A high Dexterity grants a character finer hand-eye coordination and aim, while a low Dexterity makes these tasks more difficult. Unless otherwise specified, when a character makes a ranged attack, his Dexterity modifier is applied to his attack check result (whether his Dexterity modifier is positive or negative)
+
+\phantomsection\label{cmb:rangemodifier}\textbf{\textit{Range Modifier}}\par
+All ranged weapons possess a range increment, such as 30 ft. for an FN P90. Unless otherwise specified, when a character makes a ranged attack against a target within one range increment, his range modifier is +0. When he makes a ranged attack against a target currently located more than one range increment away, however, he suffers a -2 penalty per full range increment beyond the first between he and his target.
+
+\textit{Example 1:} An FN P90 has a range increment of 30 ft. When the weapon is fired at a target 25 ft. away, the range modifier is +0.
+
+\textit{Example 2:} When an FN P90 is fired at a target 100 ft. away, the range modifier is -6 (-2 per full 30-ft. range increment to the target).
+
+The maximum range for each weapon is listed with its statistics on the weapon tables in the \hyperref[chap:gear]{Gear and Equipment} chapter.
+
+\oldsubsubsection*{The Damage Roll}\phantomsection\label{cmb:thedamageroll}
+When a character successfully hits a target, he inflicts damage according to the weapon used. A character's damage roll with any attack is:
+
+(The character's weapon's damage + the character's Strength modifier (if applicable) + other damage modifiers) x the character's damage multiplier + the character's bonus damage dice---the target's damage reduction
+
+Aside from damage reduction and hardness, no penalties may reduce a character's damage below 1.
+
+\phantomsection\label{cmb:weapondamage}\textbf{\textit{Weapon Damage}}\par
+The base damage for each weapon is listed with its statistics on the weapon tables in the \hyperref[chap:gear]{Gear and Equipment} chapter. Unless otherwise specified, all damage is considered to be normal damage. Normal damage reduces the target's vitality and wounds as described under Vitality Points (see \hyperref[cmb:vitalitypoints]{Vitality Points}) and Injury and Death (see \hyperref[sec:Injury and Death]{Injury and Death}). Some non-lethal attacks---such as unarmed attacks and tasers---inflict subdual damage, which generally incapacitates enemies without killing them. Subdual damage is applied differently than normal damage, as described on \hyperref[cmb:subdualdamage]{Subdual Damage}.
+
+\phantomsection\label{cmb:strengthmodifierdamage}\textbf{\textit{Strength Modifier (Damage)}}\par
+Unless otherwise specified, a character's Strength modifier is applied to damage rolls for unarmed, grappling, melee, and hurled attacks, as well as attacks made using a bow or sling (whether the character's Strength modifier is positive or negative). When a character makes a melee or unarmed attack with his off-hand, only \textonehalf{} his. Strength modifier is applied to his damage roll (rounded down),
+
+When a character uses two hands to attack with a one-handed or two-handed weapon (see \hyperref[sec:Weapon Basics]{Weapon Basics}), 1\textonehalf{} $\times$ his
+
+Strength modifier is applied to his damage roll (rounded up)---but only if his Strength modifier is positive.
+
+A character's Strength modifier is never applied to damage rolls for firearms, tactical weapons, and explosives (including grenade, even when they're hurled).
+
+\phantomsection\label{cmb:otherdamagemodifiers}\textbf{\textit{Other Damage Modifiers}}\par
+Gear, Gamemaster fiat, and other conditions may also modify a character's damage roll. So long as such modifiers don't take the form of additional damage dice (as is the case with a sneak attack), the modifiers are added to a character's damage result before any damage multipliers (see below).
+
+\phantomsection\label{cmb:damagemultiplier}\textbf{\textit{Damage Multiplier}}\par
+Some specific weapons, ammunition, and rules multiply damage. When this happens, the character's damage roll is determined by adding together his weapon's base damage, his Strength modifier (if applicable), and other applicable damage modifiers (see the previous entries), and his damage multiplier is applied to the resulting damage roll, not the actual damage.
+
+\textit{Example:} A character's base damage, modified by his Strength and other modifiers, is 1d8+3 and his attack gains a x3 multiplier. His actual damage roll is 3d8+9 (1d8 x 3,43 x 3).
+
+When two or more multipliers apply to damage from the same attack, the multipliers are added together, subtracting 1 from the result for each multiplier beyond the first, before the total multiplier is applied to the character's damage roll.
+
+\textit{Example:} Two damage multipliers apply to a character's damage roll: x2 and x3. The total damage multiplier applied to the character's damage roll is x4.
+
+\phantomsection\label{cmb:bonusdamagedice}\textbf{\textit{Bonus Damage Dice}}\par
+Some specific abilities, such as sneak attacks, grant bonus damage dice. When this happens. the bonus damage dice are added to the damage roll after all other modifiers and multipliers have been applied.
+
+\textit{Example:} A successful attack inflicts a base damage of 1d8, with a +4 Strength bonus and an additional +d6 gained from the sneak attack ability. A x2 damage multiplier also applies to the attack. The total damage roll is (2d8+8) +1d6.
+
+\phantomsection\label{cmb:damagereductionandhardness}\textbf{\textit{Damage Reduction and Hardness}}\par
+Certain gear and abilities allow a target to absorb some or all damage without effect.
+
+\phantomsection\label{pg:core:352}Unless otherwise specified, when a character successfully attacks a target with an attack that inflicts normal damage, his damage result is reduced by his target's combined damage reduction and hardness total (if any). The target's damage reduction and hardness are applied afterall the character's damage modifiers and multipliers.
+
+\textit{Example:} Lt. Wilson wears an assault vest, which grants 8 points of damage reduction. When a successful hit inflicts 12 points of normal damage, he only suffers 4.
+
+When a character successfully attacks a target with an attack that inflicts subdual damage, his damage result is reduced by twice his target's combined damage reduction and hardness total (if any). Once again, the target's damage reduction and hardness are applied after all the character's damage modifiers and multipliers.
+
+\textit{Example:} Lt. Wilson wears an assault vest, which grants 8 points of damage reduction. When a successful hit inflicts 12 points of subdual damage, he suffers no damage.
+
+Damage reduction and hardness reduce all damage a target suffers, even damage applied to a character's wounds by a critical hit (see \hyperref[cmb:thedamagerollattacks]{The Damage Roll (Attacks)}).
+
+\oldsubsubsection*{Defense}\phantomsection\label{cmb:defense}
+A character's Defense determines his opponents' chances of hitting him. It's the DC for his opponents' attack checks. A character's Defense is:
+
+10 + either the character's clasA Defense bonus or the character's gear Defense bonus (but not both) + the character's Dexterity modifier + the character's Size modifier + the character's dodge bonus + the character's natural armor
+
+\begin{table}[!htbp]
+\caption{Size Modifiers}\label{tab:size-modifiers}
+\begin{adjustbox}{max width=\columnwidth,center}
+\rowcolors{2}{white}{stargateblue}
+\begin{tabular}{l c c c c l}
+\textbf{Size} & \textbf{Defense} & \textbf{Attack Checks} & \textbf{Hide Checks} & \textbf{Wounds} & \textbf{Encumbrance}\\
+Fine (F) & +8 & +8 & +16 & 1/4 $\times$ Con* & 1/8 $\times$ standard\\
+Diminutive (D) & +4 & +4 & +12 & 1/3 $\times$ Con* & 1/4 $\times$ standard\\
+Tiny (T) & +2 & +2 & +8 & 1/2 $\times$ Con* & 1/2 $\times$ standard\\
+Small (S) & +1 & +1 & +4 & 2/3 $\times$ Con* & 3/4 $\times$ standard*\\
+Medium (M) & +0 & +0 & +0 & equal to Con & Standard\\
+Large (L) & -1 & -1 & -4 & 1\textonehalf{} $\times$ Con** & 2 $\times$ standard\\
+Huge (H) & -2 & -2 & -8 & 2 $\times$ Con* & 4 $\times$ standard\\
+Gargantuan (G) & -4 & -4 & -12 & 3 $\times$ Con* & 8 $\times$ standard\\
+Colossal (C) & -8 & -8 & -16 & 4 $\times$ Con* & 16 $\times$ standard\\
+\multicolumn{6}{l}{\cellcolor{white}\footnotesize * These values are rounded up. ** These values are rounded down.}\\
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\phantomsection\label{cmb:classandgeardefensebonuses}\textbf{\textit{Class and Gear Defense Bonuses}}\par
+A character's classes grant him an innate Defense bonus that applies even when he's flat-footed (see \hyperref[cmb:step1flatfootedness]{Step 1: Flat-Footedness})---unless he wears armor. When a character wears armor, his class Defense bonus is replaced by his gear Defense bonus---these two bonuses do not stack, and the character may net choose to apply his class Defense bonus when wearing armor,
+
+\phantomsection\label{cmb:dexteritymodifierdefense}\textbf{\textit{Dexterity Modifier (Defense)}}\par
+A character's Dexterity affects his ability to dodge incoming blows, and unless otherwise specified, his Dexterity modifier is applied to his Defense value (whether his Dexterity modifier is positive or negative)
+
+When a character wears armor, however, his mobility is often restricted. When a character possesses a positive Dexterity bonus greater than his armor's Maximum Dexterity Bonus (see page \hyperref[pg:core:319]{\pageref*{pg:core:319}}), the Dexterity bonus applied to his Defense value is reduced to the armor's Maximum Dexterity Bonus.
+
+Finally, when a character can't react to an incoming attack, none of his Dexterity modifier is applied to his Defense.
+
+\phantomsection\label{cmb:sizemodifier}\textbf{\textit{Size Modifier}}\par
+It's easier to hit a big target than a small one. A character's Defense is modified by his size, as shown on Table 10.1: Size Modifiers (see below), Since most characters in Stargate SGa are human or near-human, and therefore Medium-sized, most size modifiers to Defense are +o.
+
+\phantomsection\label{cmb:dodgebonus}\textbf{\textit{Dodge Bonus}}\par
+The \linkfeat{Sidestep} feat grants a character either a +1 dodge bonus to his Defense against all opponents, or a +2 dodge bonus to his Defense against one opponent. Several other abilities and feats also offer dodge bonuses to Defense. However, any situation that prevents a character from applying his Dexterity modifier to Defense also negates dodge bonuses. Happily, dodge bonuses are not affected by armor (unlike a character's Dexterity modifier), and ad described in the Stacking Bonuses sidebar on \hyperref[sec:Skill Basics]{Skill Basics}. all dodge bonuses stack (i.e. they're added together) unless otherwise specified.
+
+\phantomsection\label{cmb:naturalarmor}\textbf{\textit{Natural Armor}}\par
+\phantomsection\label{pg:core:353}Some combatants possess natural armor (e.g. scales or fur) that improves their Defense. When a character benefits from natural armor, he gains all its benefits without losing his class Defense bonus or suffering a Maximum Dexterity Bonus, as described under Class and Gear Defense Bonuses (see previows page).
+
+\phantomsection\label{cmb:touchattacks}\textbf{\textit{Touch Attacks}}\par
+Some attacks (e.g. tasers), ignore all types of armor (whether gear or natural). In these cases, the rules call for the attacking character to make a touch attack. A touch attack check is made like a standard attack check. except that all the target's Defense bonuses from armor and natural armor are ignored. The target's size modifier and Dexterity modifier are unaffected, as is his class Defense bonus if he isn't wearing armor.
+
+\oldsubsubsection*{The Initiative Check}\phantomsection\label{cmb:theinitiativecheck}
+When a character enters combat, he makes an initiative check to determine when he may act during each combat round. To make an initiative check, a character rolls 1d20 and adds his initiative bonus.
+
+A character's initiative bonus is:
+
+The character's base initiative bonus + the character's Dexterity modifier
+
+The result of a character's initiative check is referred to as his initiative count. During each 6-second combat round (see below), combatants may generally act in order from the highest initiative count to the lowest initiative count, though some exceptions apply (see The Sequence of Combat, \hyperref[sec:The Sequence of Combat]{The Sequence of Combat}, for greater detail).
+
+\oldsubsubsection*{Rounds and Duration}\phantomsection\label{cmb:roundsandduration}
+Unless otherwise specified, when determining how long an effect lasts, one `full round' is defined as a span of time from the initiative count of the character prompting the etfect to the start of the same initiative count during the following combat round.
+
+\textit{Example:} Lt. Wilson lays down one full round of cover fire for an ally during his action on initiative count 12, The benefits of the cover fire action expire during the following round, immediately before the first character eligible to act on initiative count 12 takes his first action of the round,
+
+\oldsubsubsection*{Action Types}\phantomsection\label{cmb:actiontypes}
+To help you determine what a character can and can't do during one 6-second combat round, actions are grouped into three action categories: full actions, half actions, and free actions. See Table 10.3: Combat Actions for a list of example actions and their categories (full, half, free).
+
+When a character's turn to act comes up in the initiative order (see Initiative, \hyperref[cmb:step2initiativechecks]{Step 2: Initiative Checks}), he performs his entire round's worth of actions, as described here.
+
+\phantomsection\label{cmb:attacksofopportunity}\textbf{\textit{Attacks of Opportunity}}\par
+Unlike typical d20 games, there are no attacks of opportunity in Stargate SG-1,
+
+\phantomsection\label{cmb:fullandhalfactions}\textbf{\textit{Full and Half Actions}}\par
+A character may take either one full action or two half actions during each round. A full action is more involved, and uses up all the character's concentration for the round. Half actions are simpler, and a character may---under most circumstances---perform two of them per round.
+
+\phantomsection\label{cmb:freeactions}\textbf{\textit{Free Actions}}\par
+A free action represents any activity that doesn't impact the character's ability to take 2 half or 1 full action during the same round. A typical free action can easily be performed simultaneously with another action (such as talking while moving), or is more complicated and can be accomplished nearly be reflex (including many feat abilities).
+
+In addition to a character's standard full or half actions, a character may perform as many free actions during one round as he likes, to a maximum number of free actions determined by the GM.
+
+Free actions may only be taken only during a character's initiative count, or when he's instructed take one or more free actions by a feat, ability, or other rule. When a character is instructed to take a free action at a time other than his initiative count, he may only take the free action(s) specifically described by the prompting feat, ability, or rule (i.e. he may not take any other free actions at that time),
+
+\phantomsection\label{cmb:singleattacks}\textbf{\textit{Single Attacks}}\par
+Sometimes, a character may gain a special type of free action referred to as a single attack. A single attack is a bonus standard half action attack, gained through a feat, class ability, or other rule, that is made under special restricted conditions in addition to the character's standard actions for the current round. Unlike a half action standard attack, however, a single attack may never be turned into more than one attack, even when the same or another feat or ability typically allows the character to make multiple attacks with one half action.
+
+\phantomsection\label{cmb:bonus5ftstep}\textbf{\textit{Bonus 5-ft. Step}}\par
+In addition to all other actions a character may take during one round, he may take one free ``bonus 5-ft. step. This 1-square move may be taken at any time during the round---before, during, or after any of the character's nonmovement actions. If the character takes any movement action during the round, however, then he may no longer use his bonus 5-ft. step. Likewise, once a character uses his bonus 5-ft. step, he may not then take any movement action.
+
+\oldsubsubsection*{Saving Throws}\phantomsection\label{cmb:savingthrows}
+When a character is subjected to an unusual attack, such as brainwashing or an explosive blast, he is usually allowed to make a saving throw to reduce or avoid the effect. There are three types of saving throws, each with a different use and applicable ability.
+
+\phantomsection\label{cmb:fortitudesavingthrows}\textbf{\textit{Fortitude Saving Throws}}\par
+A character makes a Fortitude (Fort) saving throw when he suffers tremendous physical damage or an attack against his health, such as poison, disease, or paralysis. To make a Fortitude saving throw, a character rolls 1d20 and adds his class Fortitude bonus and his Constitution modifier (whether positive or negative),
+
+\phantomsection\label{cmb:reflexsavingthrows}\textbf{\textit{Reflex Saving Throws}}\par
+A character makes a Reflex (Ref) saving throw when he tries to dodge a massive attack such as an explosive blast, or attempts to react quickly to a deadly situation, such as a death glider dropping to earth near his location. To make a Reflex saving throw, a character rolls 1d20 and adds his class Reflex bonus and his Dexterity modifier (whether positive or negative).
+
+\phantomsection\label{cmb:willsavingthrows}\textbf{\textit{Will Saving Throws}}\par
+A character makes a Will saving throw when he tries to resist mental influencing or coercion such as seduction and brainwashing. To make a Will saving throw, a character rolls 1dao and adds his class Will bonus and his Wisdom modifier (whether positive or negative).
+
+\phantomsection\label{cmb:savingthrowdcs}\textbf{\textit{Saving Throw DCs}}\par
+The DC for any save is determined by the condition or rule that calls for it. For instance, arsenic poisoning might call for a Fortitude save (DC 15), while a seduction attempt might call for a Will save (DC 25).
+
+\oldsubsubsection*{Size}\phantomsection\label{cmb:size}
+Unless otherwise specified, the rules throughout this book assume a Medium-sized character, Many alien races and some creatures native to worlds visited by the SGC are bigger or smaller than Medium-size, however, and when they come into play (including when a player designs an Asgard or a near-human of unusual size), the GM should apply the modifiers shown on Table 10.2: Size Modifiers (see \hyperref[cmb:sizemodifier]{Size Modifier}).
+
+\oldsubsubsection*{Speed}\phantomsection\label{cmb:speed}
+A character's speed is the distance in feet that he may move during one standard half action move. Most characters have a speed of 30 ft., though armor reduces this base value. A character may make two standard move actions in order to move up to twice his speed during one combat round, or he may run in a straight line up to four times his speed as one full action. For more about movement actions, see \hyperref[cmb:movementactions]{Movement Actions}.
+
+Additional options become available during overland movement, which is also based on a character's speed (see \hyperref[sec:Movement]{Movement}),
+
+\oldsubsubsection*{Vitality Points}\phantomsection\label{cmb:vitalitypoints}
+A character's vitality points are based on his class (usually 1d8, 1d10, or 1d12 per class level) and his Constitution modifier. Vitality points represent a character's ability to avoid injury. When a character's vitality points are reduced to 0, his luck runs out and he becomes fatigued (he's unable to run or charge and his Strength and Dexterity scores are each reduced by 2). Additionally, he must make a Fortitude saving throw (DC 10) or become stunned (unable to do anything) for 1d6 rounds. Finally, when a character possesses no vitality points, all normal damage is subtracted from his current wound points.
+
+For more about vitality points, see the Injury and Death section, \hyperref[sec:Injury and Death]{Injury and Death}.
+
+\oldsubsubsection*{Wound Points}\phantomsection\label{cmb:woundpoints}
+A character's maximum wound points are always equal to his Constitution score. Wound points represent a character's ability to sustain injury. When a character's wound points are reduced to 0, he falls unconscious. When a character's wound points are reduced to -1 or lower, he begins to die and must roll 4\% at the end of each round. IF the roll is equal to or less than the character's Constitution score, he stabilizes; otherwise he loses 1 wound point. When a character's wound points drop to -10 or lower, he dies.
+
+For more about wound points, see the Injury and Death section, \hyperref[sec:Injury and Death]{Injury and Death}.
+
+\begin{sidebox}{Vitality vs. Wounds}
+Players may envision their characters shrugging off countless bullet wounds, broken bones, and other injuries in Stargate SG-1. After all, every one of those vitality hits must indicate some physical damage, right? Not exactly.
+
+The vitality/wound system is intended to simulate the flow of the TV show, in which our heroes dive through endless showers of lead and plasma blasts before they suffer a single serious hit in the final segment. Likewise, a character's vitality points represent all the near misses and combat fatigue he can wade through before he starts to suffer real injuries. When a character loses wound points---that's when the blood starts flowing.
+
+\end{sidebox}
+
+\section{The Sequence of Combat}
+Combat is carried out as follows.
+
+\oldsubsubsection*{Step 1: Flat-Footedness}\phantomsection\label{cmb:step1flatfootedness}
+Unless otherwise specified, each character enters combat flat-footed. Once a character acts, or is successfully attacked, he is no longer flat-footed. A flat-footed character loses his Dexterity and dodge bonuses to Defense (if positive), and certain opponents may be able to perform a sneak attack on him,
+
+\oldsubsubsection*{Step 2: Initiative Checks}\phantomsection\label{cmb:step2initiativechecks}
+Each character makes an initiative check to determine his initiative count (see \hyperref[cmb:step2initiativechecks]{Step 2: Initiative Checks}).
+
+The GM may either make one initiative check for all opponents, or separate the opponents into several groups and make an initiative check for each. The first option speeds combat up, but it's often more appropriate for a named enemy to receive his own initiative check rather than share the initiative count of his underlings. Also, lumping ali opponent actions into the same initiative count can seriously imbalance combat---especially if the opponents' initiative count is particularly high or low.
+
+\oldsubsubsection*{Step 3: Surprise Round}\phantomsection\label{cmb:step3surpriseround}
+If at the start of combat, the GM rules that it's possible that one or more characters might be unaware of one or more of their opponents, then all combatants make awareness checks to determine whether anyone is surprised (see Encounters, core rulebook page 392).
+
+If none or all of the participants in the combat are surprised, then no surprise round occurs. Otherwise, during the surprise round, each character who is aware of one or more of his opponents may make one half action. These actions occur in initiative order (beginning from the character with the highest initiative count and ending with the character with the lowest initiative count),
+
+If any character chooses to make an attack during the Surprise round, his attack may only be directed at a target he spotted when he made his awareness check. Surprised characters receive no opportunity to act during the surprise round, and thus remain flat-footed throughout unless successfully attacked.
+
+\oldsubsubsection*{Step 4: Combat Round}\phantomsection\label{cmb:step4combatround}
+The first standard combat round begins. Each character receives his choice of one full action or two half actions.
+
+These actions occur in initiative order (beginning from the character with the highest initiative count and ending with the character with the lowest initiative count). When two or more characters' initiative counts are equal, the character with the highest Dexterity score acts first. If both characters' Dexterity scores are the same as well, the characters each roll 1d20 and the character with the highest result acts first (re-rolling ties).
+
+Additionally, any character who doesn't otherwise move during the round may take one bonus 5-ft. step during his initiative count. After all combatants perform actions, a new combat round begins. This process is repeated for each new combat round until the combat ends.
+
+\oldsubsubsection*{Step 5: Fluid Initiative Modifiers}\phantomsection\label{cmb:step5fluidinitiativemodifiers}
+\phantomsection\label{pg:core:355}Some actions modify the character's initiative count, allowing him to act before or after other characters during later rounds. This adds an extra layer of strategy to each combat, giving each character greater control over the timing of his actions over several rounds.
+
+At the end of each combat round, each character's initiative count is modified as shown on Table 10.2: Fluid Initiative Modifiers (see \hyperref[sec:The Sequence of Combat]{The Sequence of Combat}), to a maximum increase of +10 or a minimum decrease of -10 during any single combat round (including the effects of all abilities, feats and other applicable effects, as well as initiative actions taken during the current round).
+
+\begin{table}[!htbp]
+\caption{Fluid Initiative Modifiers}\label{tab:fluid-initiative}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c}
+\textbf{Event} & \textbf{Count Modifier}\\
+Character aims a weapon & +2\\
+Character braces a weapon & +1\\
+Character moves to ground higher than all opponents & +1\\
+Character successfully makes a save to reduce blast damage to 0 & --\\
+Character's speed is reduced by terrain (see core rulebook page 442) & -1\\
+Character is targeted with suppressive fire & -1\\
+Character fires a tactical weapon & -2\\
+Character successfully makes a save to reduce blast damage to 1 or higher & -2\\
+Character loses 1 or more wounds & -2*\\
+Character becomes fatigued & -3\\
+Character uses a weapon for which he does not possess the appropriate \linkfeat{Weapon Group Proficiency} & -4**\\
+Character fails a save to reduce blast damage & -5\\
+Character suffers a critical hit (and loses 1 or more wounds) & -5*\\
+\end{tabularx}
+\par\smallskip\footnotesize * These modifiers do not stack when they apply to the same injury (i.e. a critical hit that inflicts 1 or more wounds reduces the character\'s initiative count by only 5, not 7).\par ** This modifier is applied only once for each applicable weapon the character uses during each combat round, regardless of how many times he uses the weapon.\par\smallskip \textit{Special Note:} Unless otherwise specified (see the footnote above), each initiative count modifier may be applied more than once per combat round. For example, if a character successfully makes two saves to reduce blast damage to 1 or higher during the same combat round, his initiative count is reduced by -4. As described under \hyperref[cmb:step5fluidinitiativemodifiers]{Fluid Initiative Modifiers}, a character\'s initiative count may not be modified by more than +10 or -10 during any single combat round.
+\end{table}
+
+\textit{Example:} Lt. Wilson spends one half action regrouping, then spends another half action moving to higher ground than all his opponents. He also gains a +5 initiative count modifier from a class ability. During Step 5 of the current round, even though he is eligible for a total initiative count bonus of +11, Lt. Wilson's initiative count is only increased by +10.
+
+If a character's initiative count ever rises to 50 or more, his first action during the following combat round must be a press action (see \hyperref[cmb:pressfreeaction]{Press (Free Action)}).
+
+If a character's initiative count ever drops to 0 or less, three things happen, in the following order.
+
+1, The character is sent reeling, and loses his next full action (typically taken on his initiative count during the following round).
+
+2. The character becomes flat-footed, as if he has not yet acted or been successfully attacked during the current combat. He remains flat-footed until he takes his next action, or until he's successfully attacked, as standard (see \hyperref[sec:The Sequence of Combat]{The Sequence of Combat}).
+
+3. The character's initiative count is increased by 20, or to 1 (whichever is higher).
+
+\textit{Example:} During a round in which Lt. Wilson has an initiative count of 7, he fails to save vs. blast damage and the explosion reduces him to o vitality, causing him to become fatigued. During Step 5, his initiative count drops from 5 to -1 (-5 for the failed save and -3 for becoming fatigued), Lt. Wilson is sent reeling, becomes flat-footed, and loses his full action (i.e. his chance to act) during the following round, though his initiative count is increased to 19 (20 counts up from -1).
+
+A character may not refuse a fluid initiative modifier, even if it forces him to press or sends him reeling. A character's actions dictate how his initiative count is modified during Step 5 of each combat round.
+
+\phantomsection\label{cmb:actiondiceandinitiativecounts}\textbf{\textit{Action Dice and Initiative Counts}}\par
+While action dice may be spent to increase an initiative check, they may never be spent to increase an initiative count. Therefore, action dice may only be spent to affect a character's initiative count during the first round of any combat.
+
+\oldsubsubsection*{Step 6: Repeat Steps 4 and 5}\phantomsection\label{cmb:step6repeatsteps4and5}
+The second and subsequent combat rounds operate just like the first combat round, except that the combatants act in revised initiative order, after all fluid initiative modifiers from the previous round are applied.
+
+\oldsubsubsection*{Joining a Battle}\phantomsection\label{cmb:joiningabattle}
+When a character intentionally enters a combat after it begins, he immediately makes an initiative check and acts the first time his initiative count comes up in the existing order. In this case, the character i not flat-footed when he enters the combat.
+
+When a battle overtakes a character, he immediately makes an initiative check and acts the first time his initiative count comes up in the existing order. In this case, the character is flat-footed when he enters the combat,
+
+\begin{sidebox}{Combat Reference Sheet}
+
+\textbf{Combat Rounds}\par
+During each 6-second combat round, a character may take one full action or two half actions. In addition, a character may also take as many free actions per round as the GM allows.
+
+\textbf{Actions}\par
+\textbf{Table 10.3:} Combat Actions describes various actions available to each character (see \hyperref[sec:The Sequence of Combat]{The Sequence of Combat}).
+
+\textbf{Initiative}\par
+At the start of combat, each character makes an initiative check (the GM makes these checks for each NPC) to generate an initiative count. Various actions and conditions modify a character's initiative count (see \hyperref[sec:The Sequence of Combat]{The Sequence of Combat}). During each combat round, characters and NPCs act in order from highest to lowest initiative count. Once all characters and NPCs have acted, a new combat round begins and the process repeats,
+
+\textbf{Initiative Check:} 1d20 + base initiative bonus + Dexterity modifier.
+
+\textbf{Attacks}\par
+A standard attack requires one half action. A character's attack check is based on the type of attack he makes---unarmed, melee, or ranged. In all cases, his attack check result must equal or exceed his target's Defense in order to hit.
+
+\textbf{Melee and Unarmed Attacks:} 1d20 + base attack bonus + Strength modifier.
+
+\textbf{Ranged Attacks:} 1d20 + base attack bonus + Dexterity modifier + range modifier.
+
+\textbf{Table 10.8:} Attack Modifiers describes various conditions that modify each attack check (see \hyperref[cmb:favorableandunfavorableconditions]{Favorable and Unfavorable Conditions}).
+
+\textbf{Defense:} 10 + (class or gear Defense bonus, but not both) + Dexterity modifier + size modifier.
+
+\textbf{Damage}\par
+When the attacker scores a standard hit, he rolls damage and deducts it from the target's vitality points (any leftover damage is deducted from the target's wound points). When an attack scores a critical hit, he rolls damage and deducts it directly from the target's wound points,
+
+For more about damage, see Injury and Death, \hyperref[sec:Injury and Death]{Injury and Death}.
+
+
+\textbf{Movement}\par
+As a half action, a character may move up to a number of feet equal to his speed (see \hyperref[cmb:howfarcanyoumove]{How Far Can You Move?}). When a character moves into a square adjacent to an opponent, he must stop moving. While adjacent to an aware and standing opponent, a character cannot move more than his bonus 5-ft. step unless he makes a withdraw action (see \hyperref[cmb:withdrawfullaction]{Withdraw (Full Action)}) or possesses the \linkfeat{Mobility} feat (see \linkfeat{Mobility}). Stunned, helpless, and dead opponents do not restrict a character's movement in any way.
+
+For more about movement, see \hyperref[sec:Movement]{Movement}.
+
+\textbf{Damage and Healing}\par
+\textbf{0 Vitality Points:} When a character's vitality points drop to 0, he becomes fatigued (he may not run or charge, his Strength and Dexterity are each reduces by 2, and he must make a Fortitude save (DC 10) or become stunned for 1d6 rounds). Also, all damage is subtracted from the character's wound points.
+
+\textbf{0 Wound Points:} When a character's wound points drop to 0, he becomes unconscious.
+
+-1 to -9 Wound Points: While a character's wound points are at -1 or lower, he must roll d\% at the end of every round. If the roll is equals to or less than his Constitution, he stabilizes; otherwise, he loses 1 wound point,
+
+-10 Wound Points: When a character's wound points drop to -10, he dies.
+
+-25 Wound Points: The character's body is torn to pieces, vaporized, or otherwise destroyed.
+
+\textbf{Healing:} A dying character may be stabilized with a \linkskill{First Aid} check (DC 15), or with at least 1. point of healing. Once a character's wounds rise above o, he can resume acting as standard.
+
+\textbf{Saving Throws}\par
+\textbf{Fortitude Save (made to resist physical hardship):} 1d20 + class Fort save bonus + Con modifier.
+
+\textbf{Reflex Save (made to react quickly):} 1d20 + class Ref save bonus + Dex modifier,
+
+\textbf{Will Save (made to resist mental stress):} 1d20 + class Will save bonus + Wis modifier.
+
+\textbf{Action Dice}\par
+A character may spend action dice to increase most die rolls, gain temporary Defense, activate critical hits or opponent critical misses, and heal himself (see \hyperref[ft:3activatethreatsandgmerrors]{3. Activate Threats and GM Errors}).
+
+\textbf{Using Miniatures}\par
+When using miniatures to keep track of character and NPC locations, the scale is 1 inch = 5 ft.
+
+\end{sidebox}
+
+\oldsubsubsection*{Flat-Footed}\phantomsection\label{cmb:flatfooted}
+Unless a character intentionally joins a combat already in progress (see \hyperref[cmb:step4combatround]{Step 4: Combat Round}), he enters combat flat-footed and remains so until his first action or until he's successfully attacked. When a character is flat-footed, he loses his Dexterity and dodge bonuses to Defense (if positive), and certain opponents may be able to perform a sneak attack on him.
+
+\oldsubsubsection*{Initiative Actions}\phantomsection\label{cmb:initiativeactions}
+\begin{table}[!htbp]
+\caption{Combat Actions}\label{tab:combat-actions}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{minipage}[t]{0.48\columnwidth}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X l}
+\textbf{Action} & \textbf{Type}\\
+\multicolumn{2}{l}{\cellcolor{white}\textit{Initiative Actions}}\\
+\hyperref[cmb:delayfreeaction]{Delay} & Free Action\\
+\hyperref[cmb:pressfreeaction]{Press} & Free Action\\
+\hyperref[cmb:regrouphalfaction]{Regroup} & Half Action\\
+\hyperref[cmb:readyfullaction]{Ready} & Full Action\\
+\multicolumn{2}{l}{\cellcolor{white}\textit{Attack Actions}}\\
+\hyperref[cmb:standardattackhalfaction]{Standard attack} & Half Action\\
+\hyperref[cmb:burstattackhalfaction]{Burst attack} & Half Action\\
+\hyperref[cmb:disarmhalfaction]{Disarm} & Half Action\\
+\hyperref[cmb:strikeanobjecthalfaction]{Strike an object} & Half Action\\
+\hyperref[cmb:triphalfaction]{Trip} & Half Action\\
+\hyperref[cmb:autofirefullaction]{Autofire} & Full Action\\
+\hyperref[cmb:coupdegracefullaction]{Coup de grace} & Full Action\\
+\hyperref[cmb:coverfirefullaction]{Cover fire} & Full Action\\
+\hyperref[cmb:grapplefullaction]{Grapple} & Full Action\\
+\hyperref[cmb:strafeattackfullaction]{Strafe attack} & Full Action\\
+\hyperref[cmb:suppressivefirefullaction]{Suppressive fire} & Full Action\\
+\multicolumn{2}{l}{\cellcolor{white}\textit{Movement Actions}}\\
+\hyperref[cmb:standardmovehalfaction]{Standard move} & Half Action\\
+\hyperref[cmb:chargefullaction]{Charge} & Full Action\\
+\hyperref[cmb:runfullaction]{Run} & Full Action\\
+\hyperref[cmb:totaldefensefullaction]{Total defense} & Full Action\\
+\hyperref[cmb:withdrawfullaction]{Withdraw} & Full Action\\
+\end{tabularx}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\columnwidth}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X l}
+\textbf{Action} & \textbf{Type}\\
+\multicolumn{2}{l}{\cellcolor{white}\textit{Other Common Actions}}\\
+\hyperref[cmb:freeactions]{Activate an item} & Free Action\\
+\hyperref[cmb:freeactions]{Drop an item} & Free Action\\
+\hyperref[cmb:freeactions]{Drop to the ground (i.e. drop prone)} & Free Action\\
+\hyperref[cmb:freeactions]{Speak} & Free Action\\
+\hyperref[cmb:aimhalfaction]{Aim a ranged weapon} & Half Action\\
+\hyperref[cmb:bracehalfaction]{Brace a ranged weapon} & Half Action\\
+\hyperref[cmb:draworholsteraweaponhalfaction]{Draw or holster a weapon} & Half Action\\
+\hyperref[cmb:feintdiversionhalfaction]{Feint} & Half Action\\
+\hyperref[cmb:manipulateanobjectvaries]{Move a heavy object} & Half Action\\
+\hyperref[cmb:manipulateanobjectvaries]{Open a door} & Half Action\\
+\hyperref[cmb:manipulateanobjectvaries]{Pick up an item} & Half Action\\
+\hyperref[cmb:reloadhalfaction]{Reload a weapon} & Half Action\\
+\hyperref[cmb:manipulateanobjectvaries]{Retrieve a stored item} & Half Action\\
+\hyperref[cmb:manipulateanobjectvaries]{Stand up from being prone} & Half Action\\
+\hyperref[cmb:stabilizeadyingcharacterhalfaction]{Stabilize a dying character} & Half Action\\
+\hyperref[cmb:taunthalfaction]{Taunt} & Half Action\\
+\hyperref[cmb:threatenhalfaction]{Threaten} & Half Action\\
+\hyperref[cmb:trickhalfaction]{Trick} & Half Action\\
+\hyperref[cmb:manipulateanobjectvaries]{Move an extremely heavy or awkward object} & Full Action\\
+\hyperref[cmb:refreshfullaction]{Refresh} & Full Action\\
+\hyperref[cmb:useaskillorfeatperskillorfeat]{Use a skill or feat} & See description\\
+\hyperref[cmb:manipulateanobjectvaries]{Other actions} & Per the GM\\
+\end{tabularx}
+\end{minipage}
+\par\smallskip\footnotesize Each action name links to its rules.
+\end{table}
+
+Initiative actions generally allow you to modify your initiative result in some manner with the hope of gaining a tactical advantage. These are advanced actions, and you may wish to wait until you've become familiar with combat before trying them out.
+
+\phantomsection\label{cmb:delayfreeaction}\textbf{\textit{Delay (Free Action)}}\par
+By delaying his action, a character can wait to see what other combatants do before committing himself. At the start of a character's initiative count during a round, he may voluntarily (and immediately) reduce his initiative count by 1.
+
+Then, at the start of the next initiative count, the character may act before all other combatants or delay again, reducing his initiative count by 1 more. When two or more characters delay their actions, they act before all other combatants, in descending Dexterity order, with ties resolved with a random 1d20 die roll.
+
+Each character may perform a number of delay actions during each round equal to his initiative bonus +10. Once he performs this many delay actions, or the round ends, the character must act or lose his chance to act during the round.
+
+When a new round begins, all combatants' initiative counts remain at the number to which they were last reduced during the previous round (after all delay reductions were applied). Thereafter, each character may delay again, per the rules described here.
+
+\textit{Example:} Lt. Wilson's initiative count is 22 and his initiative bonus is 5. He may delay his action up to 15 times, reducing his initiative count to a minimum of 7, before he must act or lose his chance to act during the round. If Lt. Wilson acts on initiative count 10, his initiative count at the start of the following round is 10,
+
+A delay action may reduce a character's initiative count by more -10 during one round, and is not calculated into his total initiative count modifiers for the round.
+
+\phantomsection\label{cmb:pressfreeaction}\textbf{\textit{Press (Free Action)}}\par
+A character with an extremely high initiative count may choose to convert some of that count into a tactical advantage. A character with an initiative count of 26 or more may voluntarily choose to press to gain one additional half action during the current round, though he mat declare that he is doing so at the start of his initiative count, before he takes any other action.
+
+When a character presses, he gains one half action at his current initiative count. Then his initiative count is immediately reduced by 20 and he must wait to complete the remainder of his standard actions during the round until the new initiative count comes up.
+
+\textit{Example:} Lt. Wilson has an initiative count of 30 and choose to press. He takes one half action at initiative count 30 and then his initiative count immediately drops to 10. His standard full action or two half actions, plus any free actions he chooses to take, occur at initiative count 10, later during the current round.
+
+if a pressing character is entitled to one or more extra actions during the current round (from feats, abilities, etc.), he may never combine these extra actions with the half action gained from the press action, nor may the press action be used as a trigger for additional actions in any way.
+
+No matter how high a character's initiative count, he may never press more than once per round.
+
+\phantomsection\label{cmb:readyfullaction}\textbf{\textit{Ready (Full Action)}}\par
+Readying allows a character to take an action later during the current round in response to a predetermined trigger that he chooses when he takes this action. This is sometimes referred to as `going on overwatch.'
+
+When a character takes a ready action, he must decide upon two things---one half action or one full action that he will take later during the current round and a trigger that will cause him to begin the action.
+
+\textit{Example:} Lt. Wilson decides to fire his gun (a standard half action attack) at the first person to come around a corner.
+
+If the character chooses to take one full action when the trigger occurs, he must immediately make a \linkskill{Concentration} check (DC 20). He may take 20 with this check, but he may not take 10 (as combat is a stressful situation). With success, when the character's declared trigger occurs, the character may take his chosen full action. With failure, the character must immediately choose one half action that he may take when the declared trigger occurs. The character may not retry this \linkskill{Concentration} check---if he fails, he may not attempt to ready a full action from his current location using the same weapon.
+
+\textit{Example:} If Lt. Wilson were to decide to make an autofire attack at the first person to come around a corner, he would have to make a \linkskill{Concentration} check (DC 20). If he failed this check, he would have to choose a half action to perform instead, move, swap weapons, or perform a combination of these activities.
+
+Because the character is watching and waiting for the right moment to act, his action may come either just before or just after the triggering action. The character must also decide on this timing when he chooses to take a ready action. The GM may impose restrictions on when a character can react to a trigger action, however.
+
+\textit{Example:} Following the earlier example, Lt. Wilson must obviously wait until someone comes around the corner before he can shoot them, so the GM determines that Wilson's action may only follow, not precede, the triggering action.
+
+When a ready action's trigger occurs, the readied character's initiative count is immediately reduced to the current initiative count.
+
+Should the character decide to cancel his action when the trigger occurs, the character must make a Reflex save (DC 15). With failure, the character must go through with his declared action, regardless of the consequences. Whether the character succeeds with this save or not, his delay action ends and his initiative count is still reduced to the current initiative count.
+
+\textit{Example:} One of Lt. Wilson's allies rounds the corner first, on initiative count 14. Wilson doesn't want to shoot his ally, so he makes a Reflex save, rolling a 22, He manages to keep from shooting his ally, but his initiative count still drops to 14 and his delay action ends. No characters who round the corner later during the same round trigger Wilson's ready action.
+
+\begin{sidebox}{Static Initiative}
+The fluid initiative system allows for a great deal of tactical flexibility and detail, but does require each player to keep track of his current initiative total, and to adjust it when he takes an applicable action. The GM may desire a more streamlined, easier to play initiative system---particularly if he and his team are new to RPGs. To play with `static' (AKA classic) initiative, the GM and players should make the following changes to the scripted initiative system.
+
+\begin{itemize}
+\item After each character rolls his initiative count, the only modifiers are the refresh action (see \hyperref[cmb:refreshfullaction]{Refresh (Full Action)}) and applicable feats and character options. The character's initiative count is no longer affected by damage he sustains, aiming, bracing, or any other entry on table 10,2: Fluid Initiative Modifiers.
+\item No character's initiative count may fall below 1, or rise above 20 + his initiative bonus.
+\item No character may press for extra actions, or be sent reeling by a negative initiative count.
+\end{itemize}
+With these changes in place, the order in which characters take their actions during combat is largely set when initiative is rolled at the beginning of combat, with only a handful of teats and the refresh action allowing characters to adjust their initiative standing once combat has begun,
+
+\end{sidebox}
+Finally, if a character's ready trigger doesn't occur during the current round, he loses the chance to act during the current round, his initiative count remains unchanged, and his ready action remains active until his initiative count during the following round,
+
+\textit{Example:} No one rounds the corner, so Lt. Wilson's initiative count remains unchanged at 22. He loses his chance ta act during this round, but if anyone rounds the corner before initiative count 22 during the following round, Lt, Wilson's ready action is activated.
+
+Should the character decide to end his ready action between the start of the following round and his initiative count during that round, he must make the Reflex save as standard,
+
+\phantomsection\label{cmb:regrouphalfaction}\textbf{\textit{Regroup (Half Action)}}\par
+Sometimes it's advantageous for a character to take stock of his situation, calm his thoughts, and carefully decide on his next course of action. When a character takes a regroup action, his initiative count is increased by 5 during Step 5 of the current round. As described under Fluid Initiative Modifiers (see \hyperref[cmb:step5fluidinitiativemodifiers]{Step 5: Fluid Initiative Modifiers}), a character's initiative count may not be modified by more than +10 or -10 during any single combat round.
+
+A character may not regroup while blinded, entangled, grappled, helpless, staggered, stunned, or unconscious.
+
+\section{Attacking}
+Ultimately, a character's goal in combat is to stop his opponents from hurting him, by any means necessary. This typically involves putting them out of commission before they return the sentiment.
+
+\oldsubsubsection*{General Attack Rules}\phantomsection\label{cmb:generalattackrules}
+The following rules apply to all attacks and attack actions.
+
+\phantomsection\label{cmb:meleeattacks}\textbf{\textit{Melee Attacks}}\par
+With a standard melee weapon or unarmed attack, a character may strike any adjacent target (i.e. any target within 5 ft., or standing in any adjacent square).
+
+When a character is adjacent to at least one conscious and mobile enemy (whether the two have attacked one another or not), the character is considered to be engaged in melee combat. When someone makes a hurled or ranged attack against a character engaged in melee combat, he suffers a -4 circumstance penalty with his attack check. Further, a character engaged in melee combat may not benefit from cover fire (see \hyperref[cmb:coverfirefullaction]{Cover Fire (Full Action)}).
+
+\phantomsection\label{cmb:rangedattacks}\textbf{\textit{Ranged Attacks}}\par
+\begin{figure}[!htbp]\centering\includegraphics[width=0.95\columnwidth]{rules-images/lineofsight.jpg}\caption*{Line of Sight}\end{figure}
+\phantomsection\label{pg:core:359}With any standard ranged weapon, a character may attack any target within his line of sight and within the weapon's maximum range (see the weapons tables. in the \hyperref[chap:gear]{Gear and Equipment} chapter). A target is considered to be within a character's line of sight if no obstacles completely obscure the target from his view (see the diagram on \hyperref[sec:Attacking]{Attacking} for several examples).
+
+\phantomsection\label{cmb:theattackcheckattacks}\textbf{\textit{The Attack Check (Attacks)}}\par
+An attack check may represent one attack or multiple attacks made during the same amount of time. When making an attack check, a character rolls 1d20 and adds his attack bonus (see \hyperref[sec:Combat]{Combat}). If the attack check result is equal to or greater than the target's Defense, the character hits and inflicts damage,
+
+\phantomsection\label{cmb:automatichitsmisses}\textbf{\textit{Automatic Hits/Misses}}\par
+A natural 20 (an actual roll of 20 on a d20) is always a hit, while a natural 1 (an actual roll of 1 on a d20) is always amiss. A natural 20 might also be a critical hit, while a natural 1 might also be a critical miss (see below for details about both these outcomes).
+
+\phantomsection\label{cmb:thedamagerollattacks}\textbf{\textit{The Damage Roll (Attacks)}}\par
+When a character's attack hits, he rolls his weapon's damage and subtracts the target's hardness and damage reduction (if any) from the result and then subtracts the remaining damage from his target's vitality points (if any). If the target has no vitality points, or if at least 1 point of damage remains after the target's vitality points are reduced to o, then the remaining damage is subtracted from the target's wound points. When the target's wound points drop to o or less, then he's out of the fight (see Injury and Death, \hyperref[sec:Injury and Death]{Injury and Death}).
+
+\phantomsection\label{cmb:criticalhits}\textbf{\textit{Critical Hits}}\par
+\phantomsection\label{pg:core:360}Under nearly all circumstances (unarmed attacks made without the martial arts feat being a notable exception), when a character rolls a natural zo when making an attack check (the d20 actually shows a 20), he automatically hits and scores a threat---a potential critical hit. In order to activate a threat as a critical hit, the character must spend one action die. If the character chooses not to do so, then his attack check is just a standard hit.
+
+The character may sometimes score a threat with a roll lower than 20 (usually because of a weapon, feat, or special ability). Any roll lower than a 20 is not an automatic hit, and if the attack check fails because its result doesn't equal or exceed the target's Detense, then the character may not activate the threat as a critical hit.
+
+When a character scores a critical hit against a standard NPC (one of the faceless hordes the GM controls), the target is immediately reduced to 0 wound points (see core rulebook page 407 for more about these NPC types). The character may voluntarily choose to treat a standard NPC as a special NPC (see next), in the hopes of reducing his wounds by enough to kill him, though he must declare that he is doing so before he makes his damage roll.
+
+When a character scores a critical hit against a special NPC or other named character, his damage is subtracted directly from the target's wound points without affecting his vitality points. Additionally, the target's initiative count drops by 5 (see \hyperref[cmb:actiondiceandinitiativecounts]{Action Dice and Initiative Counts}).
+
+Special NPCs are capable of critical hits, but standard NPCs are not (see core rulebook page 407).
+
+\textit{Special Note:} The natural rolls required for a threat are collectively called your threat range (see the \hyperref[chap:gear]{Gear and Equipment} chapter: Gear for a list of common threat ranges, determined by weapon).
+
+\phantomsection\label{cmb:criticalmisses}\textbf{\textit{Critical Misses}}\par
+Under nearly all circumstances (unarmed attacks made without the martial arts feat being a notable exception), when a character rolls a natural 1 when making an attack check (the d20 actually shows a 1), he automatically misses and scores an error---a potential critical miss. In order to activate the error as a critical miss, the GM or an opposing player must spend one action die. If the GM or player chooses not to do so, then the character's attack check is just a standard miss.
+
+The character may sometimes suffer an error with a roll higher than 1 (usually because he's using an inferior or shoddy weapon). Any roll higher than a1 is not an automatic miss, and if the attack check succeeds because its result equals or exceeds the target's Defense, then the GM may not activate the error as a critical miss.
+
+When a character suffers a critical miss, the effect is determined by the type of weapon he's using and the number of dice the GM spends to activate the error (see \hyperref[sec:Action Dice]{Action Dice}).
+
+\textit{Special Note:} The natural rolls required for an error are collectively called your error range (see the \hyperref[chap:gear]{Gear and Equipment} chapter: Gear for a list of common error ranges, determined by weapon),
+
+\phantomsection\label{cmb:bonusextraattacks}\textbf{\textit{Bonus/Extra Attacks}}\par
+\phantomsection\label{pg:core:361}Multiple attacks are usually gained through feats. When 4 feat grants one or more ``bonus'' or ``extra'' attacks, the feat describes what the character must do to gain the attacks and what restrictions are applied to the attacks.
+
+\phantomsection\label{cmb:unarmedattacks}\textbf{\textit{Unarmed Attacks}}\par
+Typically, an unarmed attack delivered by a Medium-sized character inflicts 1d3 points of damage (plus Strength modifiers, as usual). This damage is subdual (see \hyperref[cmb:subdualdamage]{Subdual Damage}), and cannot cause a critical hit. However, a variety of unarmed combat feats can modify a character's unarmed attacks, increasing damage and threat range, and offering the ability to inflict critical hits.
+
+An unarmed attack is considered a light weapon for the purpose of applying off-hand penalties and other effects (see \hyperref[sec:Weapon Basics]{Weapon Basics} for more about light weapons).
+
+\phantomsection\label{cmb:attackingwithtwoweapons}\textbf{\textit{Attacking with Two Weapons}}\par
+\begin{table}[!htbp]
+\caption{Attacking with Two Weapons}\label{tab:two-weapons}
+\small\rowcolors{3}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c c c}
+ & \multicolumn{3}{c}{\textit{Penalties}}\\
+\textbf{Feat/Light Weapon} & \textbf{Main Hand} & \textbf{Off-Hand} & \textbf{2nd Off-Hand}\\
+Standard attack modifiers with two weapons & -6 & -10 & N/A\\
+Character possesses \linkfeat{Ambidexterity} feat \textit{only} & -6 & -6 & N/A\\
+Character possesses \linkfeat{Two-Weapon Fighting} feat \textit{only} & -4 & -8 & N/A\\
+Character wielding light weapon in off-hand \textit{only} & -4 & -8 & N/A\\
+Character possesses \textit{both} Ambidexterity and \linkfeat{Two-Weapon Fighting} feats & -4 & -4 & N/A\\
+Character possesses \linkfeat{Ambidexterity} feat \textit{and} wields light weapon in off-hand & -4 & -4 & N/A\\
+Character possesses \textit{both} Ambidexterity and \linkfeat{Two-Weapon Fighting} feats, and wields light weapon in off-hand & -2 & -2 & N/A\\
+Character possesses \linkfeat{Improved Two-Weapon Fighting} feat (which includes the effects of Ambidexterity and \linkfeat{Two-Weapon Fighting}) & -4 & -4 & -9\\
+Character possesses \linkfeat{Improved Two-Weapon Fighting} feat \textit{and} wields light weapon in off-hand & -2 & -2 & -7\\
+\end{tabularx}
+\end{table}
+
+When a character wields a second weapon, he may---once per round, using the second weapon---make one extra single attack during one of his attack actions (see \hyperref[cmb:singleattacks]{Single Attacks} for more about single attacks). This extra single attack may be used to perform any half action attack possible with the off-hand weapon, including striking an object, firing a burst, or attempting to disarm an opponent. If the character's off-hand is empty, he may use this extra single attack to make an unarmed attack ora trip attempt.
+
+This is difficult, however---the character suffers a -6 penalty with all attack checks made using the weapon in his primary hand and a -10 penalty with all attack checks made using the weapon in his off-hand. There are several ways to reduce these penalties, and a character may benefit from more than one of them at once.
+
+\begin{itemize}
+\item Ifthe weapon in the character's off-hand is one size category smaller than him (e.g. a Handgun held in a Medium-sized character's off-hand), then it's considered a light weapon (see \hyperref[sec:Weapon Basics]{Weapon Basics}), and his primary and off-hand penalties are each reduced by 2.
+\end{itemize}
+If the character possesses the \linkfeat{Ambidexterity} feat (see \linkfeat{Ambidexterity}), then his off-hand penalty is reduced by 4.
+
+If the character possesses the \linkfeat{Two-Weapon Fighting} feat (see \linkfeat{Two-Weapon Fighting}), then his primary and off-hand penalties are each reduced by 2.
+
+Additionally, the damage inflicted with a weapon held in a character's off-hand is increased by only \textonehalf{} the character's Strength modifier, rounded down (see \hyperref[sec:Combat]{Combat}).
+
+\phantomsection\label{cmb:doubleweapons}\textbf{\textit{Double Weapons}}\par
+A double weapon possesses two damage values (e.g. ``1d6/1d6''), each representing a separate attack. When using a double weapon to make a standard half action attack (see \hyperref[cmb:touchattacks]{Touch Attacks}), a character may make two attacks, suffering the same penalties as fighting with two weapons (see \linkfeat{Two-Weapon Fighting}).
+
+The damage value to the left of the slash is used for the first attack and the value to the right of the slash is used for the second attack.
+
+A character may only make a double attack once per round, even if he also attacks with his second half action.
+
+\oldsubsubsection*{Attack Actions}\phantomsection\label{cmb:attackactions}
+Attack actions generally allow a character to injure his opponents in some way. In keeping with the fast-paced action of Stargate SG-1, even aist-level character can make two half-action attacks during one combat round. Additional attacks can be gained through feats and certain types of gear.
+
+The following is a list of standard attack options.
+
+\phantomsection\label{cmb:standardattackhalfaction}\textbf{\textit{Standard Attack (Half Action)}}\par
+When a character takes a standard attack action, he makes one attack against one target of his choice, following the General Attack Rules (see \hyperref[cmb:generalattackrules]{General Attack Rules}).
+
+Certain feats and gear may allow a character to make more than one attack during a standard attack action---each feat or item's description explains how the extra attacks work.
+
+When a character uses a weapon with ammunition, a standard attack action uses up 1 shot. If the character makes more than one attack during the action, the action uses up 1 shot per attack.
+
+\phantomsection\label{cmb:autofirefullaction}\textbf{\textit{Autofire (Full Action)}}\par
+This action allows a character to focus an automatic weapon on a single target in an attempt to definitively bring him down.
+
+When a character takes an autofire action, he chooses a number of 3-shot volleys up to \textonehalf{} the ammunition remaining in his weapon (rounded down), then makes one attack check with which he suffers a -1 penalty for each volley fired (in addition to all standard attack modifiers). The success of the character's attack is determined as standard, except that for every 4 full points by which the character's attack check result beats the target's Defense, he scores one additional hit. A character may only score'a number of hits up to the number for volleys fired.
+
+\phantomsection\label{pg:core:362}A character may not benefit from sneak attack damage (or any other sneak attack benefit) while making an autofire attack. Further, the character may not use shot ammunition to increase the number of targets during an autofire attack (though he may use shot ammunition to make an autotire attack per the rules described here).
+
+When the character scores a critical hit with an autofire action, only the damage from the first hit is applied directly to the target's wounds; the damage from the second and all subsequent hits are applied as if they were standard hits.
+
+When the character rolls a natural 20 with an autofire attack, a minimum of one volley hits the target, but the character's attack check result must still be compared to the target's Defense to determine if any additional volleys hit. A natural 20 does not indicate that more than one volley hits the target---the automatic hit is the first volley.
+
+\textit{Example:} Lt. Wilson fires an FN P90 with 15 shots remaining. He takes an autofire action to attack one target with five 3-shot volleys (using up all 15 shots remaining in his weapon). Wilson's attack check result is 25, reduced to 20 by the autofire action's -1 penalty per volley fired. This exceeds the target's Defense of 11 by 9, so Wilson scores three hits (one for beating the target's Defense, plus two more for beating the target's Defense by 8 or more), Wilson rolls 3di0+3 damage (three hits at 1d1o+1 each),
+
+An autofire action uses up 3 shots per volley fired. If the character's weapon has less than 6 shots left, then he may not perform an autofire action:
+
+A character may only take an autofire action when using a weapon that may be fired in strafe mode (see \hyperref[cmb:strafeattackfullaction]{Strafe Attack (Full Action)}).
+
+\phantomsection\label{cmb:burstattackhalfaction}\textbf{\textit{Burst Attack (Half Action)}}\par
+This action allows a character to fire a short burst of ammunition in a controlled manner, increasing his chance to hit or damage his target.
+
+When a character takes a burst action, he must choose his degree of control---a narrow burst for a greater chance to injure the target or a wide burst for a greater chance to hit the target, as follows.
+
+\textbf{Narrow Burst:} The character suffers a -3 penalty with his attack check, but gains a +2 bonus with his damage roll.
+
+\textbf{Wide Burst:} The character gains a +1 bonus with his attack check. This burst option has no effect on the attack's damage.
+
+A burst attack uses up 3 shots.
+
+A character may only take a burst action when using a weapon that may be fired in burst mode (see the \hyperref[chap:gear]{Gear and Equipment} chapter).
+
+\phantomsection\label{cmb:coupdegracefullaction}\textbf{\textit{Coup de Grace (Full Action)}}\par
+This action allows a character to kill an adjacent foe who is helpless (see \hyperref[cmb:helplessdefenders]{Helpless Defenders}).
+
+When a character takes a coup de grace action, he automatically scores a critical hit against one adjacent helpless target. If the target possesses the sneak attack ability, his sneak attack damage ts applied to the action's damage roll.
+
+Even if the target survives this attack's damage, he must succeed with a Fortitude save (DC 10 + the damage inflicted) or die from the shock of the blow.
+
+The coup de grace action may be used with any type of attack, including ranged and unarmed attacks. A character may not use a coup de grace action against a target who's immune to critical hits.
+
+When a character uses a weapon with ammunition, a coup de grace action uses up 1 shot.
+
+\phantomsection\label{cmb:coverfirefullaction}\textbf{\textit{Cover Fire (Full Action)}}\par
+\begin{figure}[!htbp]\centering\includegraphics[width=0.95\columnwidth]{rules-images/coverfire.jpg}\caption*{Cover Fire}\end{figure}
+This action allows a character to protect one target with a spread of gunfire, harrying all opponents with line of sight to the target.
+
+When a character takes a cover fire action, he chooses one target character within his line of sight. A character may not provide cover fire for a target who is engaged in melee combat (i.e. adjacent to an enemy).
+
+The target character gains a +4 dodge bonus to his Defense for 1 round (i.e. until the start of the acting character's initiative count during the following round). This dodge bonus applies against all attacks from enemies also within the character's line of sight---the character must be able to shoot at them to force them to keep their heads down, or this action doesn't work (see the diagram below for some examples).
+
+When more than one character takes a cover fire action to protect the same target against the same enemies, the target gains an additional +1 dodge bonus for each character providing cover fire beyond the first.
+
+A cover fire action uses up 5 shots.
+
+\phantomsection\label{cmb:disarmhalfaction}\textbf{\textit{Disarm (Half Action)}}\par
+This action allows a character to attempt to take away your opponent's weapon.
+
+When a character takes a disarm action, he selects one of his standard methods of attack.
+
+\begin{itemize}
+\item When the character attempts a disarm action with an unarmed or melee attack (i.e. he tries to physically seize the target's weapon), the target must be located within the character's reach (see \hyperref[cmb:faceandreach]{Face and Reach}).
+\item When the character attempts a disarm action with a ranged weapon (i.e. he tries to shoot the weapon out of his target's hands), the target must be located within 1 range increment.
+\end{itemize}
+The character makes a standard attack with his weapon, opposed by a standard attack made by the target using the targeted weapon. If the character and his target wield different-sized melee weapons, then the character with the larger weapon gains a +4 circumstance bonus per category of size difference with his attack check. Further, if the character's target holds his weapon in both hands, he gains a+4 circumstance bonus with his attack check.
+
+Ties are resolved as follows,
+
+\begin{itemize}
+\item When an opposed melee disarm check results in a tie, the character with the highest Strength wins.
+\item When an opposed ranged disarm check results in a tie, the attacking character's Dexterity is compared to the target character's Strength to determine who wins.
+\end{itemize}
+If neither of these methods resolves a tie, both characters roll idz0 to determine who wins the opposed attack check,
+
+If the character wins the opposed attack check, his target is disarmed, and the weapon lands in a random unoccupied square adjacent to the target. The target must move into that square before he can retrieve his weapon, a task which requires one half action.
+
+If the character scores a threat with the opposed attack check, the target is disarmed and the weapon is thrown 1d4 squares in a random direction. Alternately, if the character's disarm action was made with an unarmed or melee attack and he has a free hand, the character may choose to hold the weapon following the successful disarm action.
+
+\phantomsection\label{pg:core:367}If the character loses an opposed attack check made with a melee weapon, his target may immediately, as a free action, take a disarm action against the character in return, using the same method,
+
+Adisarm action never inflicts any damage to the target or his weapon.
+
+When a character uses a weapon with ammunition, a disarm action uses up 1 shot.
+
+\phantomsection\label{cmb:grapplefullaction}\textbf{\textit{Grapple (Full Action)}}\par
+This melee attack allows a character to wrestle with his target. It's useful when the character wants to immobilize his foe instead of killing him. Grappling is more complicated than most actions and is completely described under Special Attacks and Damage (see \hyperref[cmb:specialattacksanddamage]{Special Attacks and Damage}).
+
+\phantomsection\label{cmb:strafeattackfullaction}\textbf{\textit{Strafe Attack (Full Action)}}\par
+\begin{figure}[!htbp]\centering\includegraphics[width=0.95\columnwidth]{rules-images/strafing.jpg}\caption*{Strafing}\end{figure}
+This action allows a character to fire a long burst of ammunition in an attempt to take down several opponents at once.
+
+When a character takes a strafe action, he chooses to target a number of adjacent 5-ft. squares up to \textonehalf{} the ammunition remaining in his weapon (rounded down). The character must have line of sight to each of the target squares, and none of the target squares may be directly in front of the others (see the diagram on \hyperref[sec:Attacking]{Attacking} for Aome examples). The character may not target the same square more than once, nor may he alternate between two or more target squares.
+
+\phantomsection\label{pg:core:364}The character then makes one attack check with which he suffers a -2 penalty per targeted square beyond the first (in addition to all standard attack check modifiers). The character's attack check result is separately compared to the Defense of each combatant in each targeted square, and the success of each attack is determined as standard. If at least one of these attacks is successful, the character makes one damage roll and separately applies the result to each combatant hit. Sneak attack damage may not be applied to combatants targeted by a strafe attack.
+
+A character may not benefit from sneak attack damage (or any other sneak attack benefit) while making a strafe attack, Further, the character may not use shot ammunition to increase the number of targets during a strafe attack (though he may use shot ammunition to make a strafe attack per the rules described here).
+
+When the character scores a critical hit with a strafe action, only the damage inflicted against the combatant in the first target square is applied directly to wounds; the damage inflicted against the combatants in the second and all subsequent target squares are applied to remaining vitality first, as standard.
+
+When the character rolls a natural 20 with a strafe attack, he automatically hits the combatant in the first target square. A natural 20 does not indicate that more than one target square combatant is hit---the attack check result must still be compared to the Defense of each other combatant.
+
+\textit{Example:} Lt. Wilson faces 3 opponents who stand adjacent to each other---1 special NPC (Defense 19) and 2 standard NPCs (Defense 12). He takes a strafe action to attack all three of them with one full action. He makes one attack check with which he suffers a -4 penalty. His attack check result is a 14, hitting the two standard NPCs, but not the special NPC. Wilson rolls damage only once, applying the result to each of the standard NPCs. He uses up 6 shots.
+
+\textit{Special Note:} In the event that one particularly large combatant occupies more than one target square, the character compares his attack check result to the combatant's Defense only once, without additional modifiers. If the attack is successful, the character gains a +2 bonus with his damage roll for every target square the combatant occupies beyond the first.
+
+\textit{Example:} Lt. Wilson faces off against an alien creature whose sprawling bulk occupies a 15-ft. x 5-ft. area (three squares). Wilson has line of sight to all three of these Squares, and targets all of them. He makes one attack check against the creature and scores a hit, after which rolls and applies damage once. Wilson gains a +4 bonus with this damage roll.
+
+A strafe action uses up 2 shots per targeted square.
+
+A character may only take a strafe action when using a weapon that may be fired in strafe mode (see the \hyperref[chap:gear]{Gear and Equipment} chapter).
+
+\phantomsection\label{cmb:strikeanobjecthalfaction}\textbf{\textit{Strike an Object (Half Action)}}\par
+\begin{table}[!htbp]
+\caption{Base Breaking DCs}\label{tab:break-dcs}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c}
+\textbf{Construction Quality} & \textbf{Break DC*}\\
+Shoddy & 5\\
+Standard & 10\\
+Good & 15\\
+Excellent & 20\\
+Formidable & 25\\
+Military Grade & 30\\
+Cutting Edge/Alien Construction & 35--40\\
+\end{tabularx}
+\par\smallskip\footnotesize * If the object possesses less than \textonehalf{} its maximum wounds (rounded down), its Break DC is reduced by 4.
+\end{table}
+\begin{table}[!htbp]
+\caption{Object Hardness and Wound Points}\label{tab:object-hardness}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c l}
+\textbf{Object} & \textbf{Hardness} & \textbf{Wound Points}\\
+Paper & 0 & 2/inch of thickness\\
+Cloth & 0 & 2/inch of thickness\\
+Rope & 0 & 2/inch of thickness\\
+Ice & 0 & 3/inch of thickness\\
+Glass & 1 & 1/inch of thickness\\
+Pottery & 1 & 1/inch of thickness\\
+Leather & 2 & 1/inch of thickness\\
+Drywall & 3 & 6/inch of thickness\\
+Hard Plastic & 4 & 8/inch of thickness\\
+Wood & 5 & 10/inch of thickness\\
+Bone or Ivory & 6 & 12/inch of thickness\\
+Concrete & 7 & 14/inch of thickness\\
+Stone & 8 & 15/inch of thickness\\
+Reinforced Concrete & 9 & 20/inch of thickness\\
+Metal (Iron, etc.) & 10 & 30/inch of thickness\\
+Strong Metal (Steel, etc.) & 15 & 35/inch of thickness\\
+Super Strong Material & 20 & 40/inch of thickness\\
+\end{tabularx}
+\end{table}
+\begin{table}[!htbp]
+\caption{Sample Objects}\label{tab:sample-objects}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c c c}
+\textbf{Object} & \textbf{Hardness} & \textbf{Wound Points} & \textbf{DC to Break}\\
+Drywall (1 in. thick) & 3 & 6 & 10\\
+Sandbags (12 in. thick) & 5 & 120 & 13\\
+Wooden door (1 in. thick) & 5 & 10 & 13\\
+DDO & 5 & 10 & 12\\
+Computer & 5 & 15 & 14\\
+Cue ball & 6 & 36 & 21\\
+Rope (1 in. diameter) & 0 & 2 & 23\\
+Chain & 10 & 5 & 26\\
+Handcuffs & 10 & 10 & 26\\
+Metal bars & 10 & 15 & 30\\
+Metal door (5 in. thick) & 10 & 150 & 35\\
+Concrete wall (24 in. thick) & 7 & 336 & 40\\
+Blast door (24 in. thick) & 15 & 840 & 45\\
+\end{tabularx}
+\end{table}
+
+This action allows a character to attempt to hit and/or damage an inanimate object. It comes in handy when the character must tag a button with a hurled knife, split a rope with a bullet, or break a remote control in an opponent's hand.
+
+When a character takes a strike an object action, he chooses one object within his line of sight and makes one attack check, applying all standard modifiers. The object's Defense is determined by its size and whether it's in motion, as follows.
+
+\textbf{Immobile Object:} The object's Defense is 5 + its size modifier (see \hyperref[cmb:dexteritymodifierdefense]{Dexterity Modifier (Defense)}). The character's attack is further modified by the type of weapon he's using and the type of attack he makes, as follows.
+
+\textbf{Melee Weapon:} With a standard half action attack, the character gains a +4 circumstance bonus with his attack check. With a full action attack (`lining up his short), the character automatically hits the object.
+
+\textbf{Ranged Weapon:} With a standard half action attack, the character's attack check is unchanged. With a full action attack (`lining up his shot'), the character gains a +5 circumstance bonus with his attack check.
+
+\textbf{Mobile/Worn Object:} The object's Defense is 10 + its size modifier (see \hyperref[cmb:dexteritymodifierdefense]{Dexterity Modifier (Defense)}) + the wielder's class bonus to Defense and Dexterity modifier (if applicable).
+
+\textbf{Held/Carried Object:} The object's Defense is 15 + its size modifier (see \hyperref[cmb:dexteritymodifierdefense]{Dexterity Modifier (Defense)}) + the wielder's class bonus to Defense and Dexterity modifier (if applicable).
+
+An object has wound points, but no vitality, and is immune to critical hits. When the character successfully hits an object, he rolls damage as standard. After the damage is reduced by the object's hardness (if any), the remaining damage is subtracted from the object's wounds. When an object's wound points drop to o or less, it's ruined, Fora hardness/wound point scale and sample objects, see Table 10.6; Object Hardness and Wound Points and Table 10.7:
+
+Sample Objects (\hyperref[sec:Attacking]{Attacking}).
+
+The GM may determine that certain objects are immune to or particularly vulnerable to certain types of damage. For example, while it's easy to shoot through asbestos, it's almost impossible to burn it,
+
+Finally, when an immobile object must make a saving throw, it automatically fails. When a mobile, worn, held, or carried object must make a saving throw, however, the wielder's saving throw applies to the object as well (i.e. if the wielder's saving throw succeeds, so does the object's),
+
+\textbf{Break an Object (Full Action):} This action allows a character to attempt to destroy an object using brute force. This differs from striking an object in that
+
+When the character takes a break an object action, he makes one Strength check. His DC is determined by the object's construction quality, as shown on Table 10.5: Base Breaking DCs (see \hyperref[tab:sample-objects]{Sample Objects}).
+
+These DCs are only a general guideline, and the GM may modify them for large, tough, fragile, or hard-to-grip objects.
+
+For a list of Break DCs for sample objects, see Table 10.7: Sample Objects (\hyperref[tab:sample-objects]{Sample Objects}).
+
+\phantomsection\label{cmb:suppressivefirefullaction}\textbf{\textit{Suppressive Fire (Full Action)}}\par
+\phantomsection\label{pg:core:365}This action allows a character to use a firearm to pin down an opponent with heavy gunfire, forcing the target to seek cover and making it difficult for him to fire back.
+
+When a character takes a suppressive fire action, he chooses one opponent within his line of sight. The character may not choose an opponent who's currently engaged in melee combat (see \hyperref[cmb:meleeattacks]{Melee Attacks}).
+
+So long as the target remains within the character's line of sight, he suffers a -4 penalty with all attack and skill checks for 1 round (i.e. until the start of the character's initiative count during the following round),
+
+Additionally, unless the target leaves the character's line of sight or possesses at least one-quarter cover at the start of the character's initiative count during the following round, the character gains one bonus single attack against the target as a free action. The character does not gain this bonus single attack if the target has not had an opportunity to act since the character took the suppressive fire action.
+
+When more than one character targets the same opponent with a suppressive fire action, the opponent's penalty is increased by -1 for each character providing suppressive fire beyond the first. Each character targeting the opponent with suppressive fire gains one bonus single attack on his initiative count during the following round, unless the target roves out of his line of sight or takes one-quarter cover.
+
+A suppressive fire action uses up 5 shots.
+
+\phantomsection\label{cmb:triphalfaction}\textbf{\textit{Trip (Half Action)}}\par
+This action allows a character to attempt to knock an opponent prone.
+
+When a character takes a trip action, he chooses one adjacent opponent up to one size category larger or smaller than him, then follows these steps, 1. First, the character makes a melee touch attack against the target.
+
+2. If the melee touch attack is successful, the character makes a Strength check opposed by either the target's Strength or Dexterity (whichever is higher). If the target is larger than the character, he gains a +4 circumstance bonus with his ability check. If the character is larger than his target, he gains a +4 circumstance bonus with his Strength check.
+
+Additionally, the target gains a +2 circumstance bonus with his ability check if he's braced or otherwise more stable than the attacking character.
+
+If the character wins this opposed check, his target is knocked prone (see \hyperref[sec:Injury and Death]{Injury and Death}).
+
+If the character loses this opposed check, his target may immediately, as a free action, take a bonus trip action against the character, using the same method,
+
+\oldsubsubsection*{Attack Modifiers}\phantomsection\label{cmb:attackmodifiers}
+\begin{table}[!htbp]
+\caption{Attack Modifiers}\label{tab:attack-modifiers}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c c c}
+\textbf{Condition} & \textbf{Melee and Unarmed} & \textbf{Ranged} & \textbf{Loses Dex Bonus?}\\
+Attacker takes an aim action (see \hyperref[cmb:aimhalfaction]{Aim}) & +0 & +1 & No\\
+Attacker takes a brace action (see \hyperref[cmb:bracehalfaction]{Brace}) & +0 & +2 & No\\
+Attacker flanking defender & +2 & +0 & No\\
+Attacker on higher ground than defender & +1 & +0 & No\\
+Attacker prone & -2 & -2$\diamond$ & No\\
+Attacker moving twice his speed or faster* & +0 & -2\dag & No\\
+Defender sitting or kneeling & +2 & -2 & No\\
+Defender stunned, cowering, or off balance & +2 & +2 & Yes\\
+Defender climbing & +2 & +2 & Yes\\
+Defender in crouching position & +0 & -1 & No\\
+Defender in high crawl position & +3 & -3 & No\\
+Defender in low crawl position & Per prone & Per prone & Per prone\\
+Defender surprised or flat-footed & +0 & +0 & Yes\\
+Defender running & +0 & -2\dag & No\\
+Defender grappling (attacker not) & +0 & +0\ddag & No\ddag\\
+Defender pinned & +4 & -4 & Yes\\
+Defender prone & +4 & -4** & No\\
+Defender has cover & \multicolumn{3}{l}{Per \hyperref[cmb:coverfirefullaction]{Cover} rules}\\
+Defender concealed or unseen & \multicolumn{3}{l}{Per \hyperref[cmb:concealment]{Concealment} rules}\\
+Defender helpless & \multicolumn{3}{l}{Per \hyperref[cmb:helplessdefenders]{Helpless Defenders} rules}\\
+\end{tabularx}
+\par\smallskip\footnotesize * This condition applies if the character moved twice his speed or faster during his last initiative count.\par ** This penalty does not apply when the attacker is adjacent to the defender.\par \dag{} If both the attacker and defender are running, each suffers a -4 circumstance penalty to attack the other.\par \ddag{} If this ranged attack hits, then randomly determine which grappling combatant is struck. That defender loses his Dexterity bonus to Defense (if positive).\par $\diamond$ This penalty does not apply when the attacker's weapon is braced (see \hyperref[cmb:bracehalfaction]{Brace}).
+\end{table}
+
+This section describes many bonuses and penalties that unusual circumstances may impose upon combat. Basic circumstance modifiers applied during combat are located on Table 10.8: Attack Modifiers (see below). Additional modifiers are described under Using the Stargate (see core rulebook page 400),
+
+\phantomsection\label{cmb:favorableandunfavorableconditions}\textbf{\textit{Favorable and Unfavorable Conditions}}\par
+The GM may impose any or all of the following circumstance bonuses or penalties when a character attacks, depending on the circumstances. Additionally, he may impose blanket modifiers for conditions not listed here. These modifiers are usually applied in 2-point increments (i.e. -4, -2, +2, +4, etc.).
+
+\phantomsection\label{cmb:cover}\textbf{\textit{Cover}}\par
+\begin{table}[!htbp]
+\caption{Cover and Concealment}\label{tab:cover}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}p{.13\linewidth} >{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{.1\linewidth} >{\centering\arraybackslash}p{.1\linewidth} >{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{.12\linewidth}}
+\textbf{Degree} & \textbf{Cover Examples} & \textbf{Cover Defense Bonus} & \textbf{Cover Reflex Bonus} & \textbf{Concealment Examples} & \textbf{Concealment Bonus}\\
+One-quarter & Standing behind a short wall & +2 & +1 & Hail, light fog/rain/foliage; moderate darkness & +1\\
+One-half & Fighting from around a corner; standing at an open window; behind character of same size & +4 & +2 & Moderate fog/rain; sleet; precipitation & +2\\
+Three-quarters & Peering around a corner & +7 & +3 & Heavy rain; dense foliage & +3\\
+Nine-tenths & Standing at a narrow opening; behind a slightly open door & +10 & +4* & Storm; near darkness & +4\\
+Total & Entirely behind a solid wall & -- & -- & Total darkness; dense fog; attacker blind & +6\\
+\end{tabularx}
+\par\smallskip\footnotesize * Character suffers no damage if his save is successful, or \textonehalf{} damage if his save fails (rounded down).
+\end{table}
+
+When a character finds himself under enemy fire, the best thing he can do is take cover. Crouching behind a vehicle, a wall. or a doorframe provides a bonus to a character's Defense. The more complete a character's cover, the better the bonus he receives, as described on Table 10.9: Cover and Concealment (see below).
+
+Cover provides two bonuses, as follows.
+
+\textbf{Cover Defense Bonus:} This bonus is applied to the character's Defense when he's attacked by an opponent on the other side of the cover. The GM may rule that this bonus doesn't stack with other modifiers, such as the bonus for kneeling (e-g. when the character kneels behind cover, his profile may not change).
+
+When an attack would hit the character if not for a cover Defense bonus, the cover is hit instead---damage is rolled as standard and applied to the cover, per the rules for striking an object (see \hyperref[cmb:strikeanobjecthalfaction]{Strike an Object (Half Action)}), Ifthe damage destroys the cover, any remaining damage punches through the cover and is applied to the character.
+
+Cover Defense bonuses stack with concealment Defense bonuses. A character may only ever benetit from the highest applicable cover Defense bonus.
+
+\textbf{Cover Reflex Bonus:} This bonus is applied to the character's Reflex saving throws when the cover partially shields him from the blast or effect he's trying to avoid.
+
+Using a Hostage as Cover: A character who has pinned an opponent may use the opponent as cover, gaining the one-half cover Defense bonus (see Grappling, \hyperref[sec:Attacking]{Attacking}). When an attack would hit the character if not for this cover Defense bonus, the hostage is hit instead---damage is rolled as standard and applied to the hostage, per the standard Injury and Death rules (see \hyperref[sec:Injury and Death]{Injury and Death}). If the damage kills the hostage, any remaining damage punches through the hostage and is applied to the character.
+
+\textit{Special Note:} If a hostage somehow benefits from either a Dexterity or dodge bonus to his Defense when the pinning character is attacked, he may make a Dexterity check opposed by the character's Strength in order to slip out of the line of fire. With success, the pinning character loses the cover Defense bonus typically provided by the hostage.
+
+\phantomsection\label{cmb:concealment}\textbf{\textit{Concealment}}\par
+If a character can't take cover, then the next best thing he can do is hide from sight (e.g. behind a tree line or in dense smoke). Conditions such as these---where nothing physically stops attacks aimed at a character, but something interferes with the attacker's accuracy---are referred to as concealment.
+
+\textbf{Concealment Defense Bonus:} This modifier operates like a cover Defense bonus (see \hyperref[cmb:dexteritymodifierdefense]{Dexterity Modifier (Defense)}), except that incoming attacks can never hit or otherwise affect the character's concealment---they either hit the character or they don't.
+
+Concealment Defense bonuses stack with cover Defense bonuses. A character may only ever benefit from the highest applicable concealment Defense bonus.
+
+\textit{Special Note:} The effectiveness of a character's concealment is dependent upon his attacker. If the attacker can see the character's body heat (e.g. when he's using a thermal imager), or otherwise visualize the character through the concealment, then the character loses his concealment Defense bonus.
+
+\phantomsection\label{cmb:degreeofcoverorconcealment}\textbf{\textit{Degree of Cover or Concealment}}\par
+The GM subjectively assesses all cover and concealment, using Table 10.9: Cover-and Concealment as a guideline (see below). Ultimately, the situation determines the effectiveness of a character's cover or concealment---after all, standing behind a low wall is much more effective against a short er prone opponent than it is against a sniper on a nearby roof.
+
+\phantomsection\label{cmb:fightingdefensively}\textbf{\textit{Fighting Defensively}}\par
+\phantomsection\label{pg:core:368}At the start of his initiative count during any round, before he takes any actions, a character may choose to fight defensively. When fighting defensively, a character sutfers a-4 penalty with all his-attack and skill checks and gains a +2 dodge bonus to Defense. These modifiers last for 1 round (i.e. until the start of the character's initiative count during the following round), eSoie
+
+\phantomsection\label{cmb:flanking}\textbf{\textit{Flanking}}\par
+When a character and one of his teammates or allies are located on adjacent and opposite sides of one opponent, they are considered to be flanking that opponent. When a character makes an unarmed or melee attack against an opponent he's flanking, he gains a +2 bonus with his attack check. Further, if a character possesses the sneak attack ability, he may use it against an opponent he's flanking.
+
+\phantomsection\label{cmb:helplessdefenders}\textbf{\textit{Helpless Defenders}}\par
+When a character makes a melee attack against a helpless target (an opponent who is bound, sleeping, unconscious, or otherwise unable to defend himself---see \hyperref[cmb:combatconditions]{Combat Conditions}), he gains a +4 circumstance bonus with his attack check. A character gains no bonus when he makes a ranged attack against a helpless target.
+
+Further, a character may target a helpless opponent with a coup de grace action (see \hyperref[cmb:coupdegracefullaction]{Coup de Grace (Full Action)}).
+
+\textit{Special Note:} A helpless character's Dexterity bonus is always considered to be -5 (as though his Dexterity is 0).
+
+\phantomsection\label{cmb:shootingorthrowingintoamelee}\textbf{\textit{Shooting or Throwing into a Melee}}\par
+\phantomsection\label{pg:core:369}As described on \hyperref[cmb:meleeattacks]{Melee Attacks}, a character who's adjacent to at least one conscious and mobile enemy is considered to be engaged in melee combat (whether the two have attacked one another or not). When someone makes a hurled or ranged attack against a character engaged in melee combat, he suffers a -4 circumstance penalty with his attack check. This penalty applies even when the attacker is adjacent to his target (i.e. he's making a hurled or ranged attack against an adjacent target),
+
+Further, a character engaged in melee combat may not benefit from cover fire (see \hyperref[cmb:coverfirefullaction]{Cover Fire (Full Action)}).
+
+\oldsubsubsection*{Special Attacks and Damage}\phantomsection\label{cmb:specialattacksanddamage}
+This section describes several unusual types of attacks and damage that deserve special attention,
+
+\phantomsection\label{cmb:blastdamage}\textbf{\textit{Blast Damage}}\par
+\begin{figure}[!htbp]\centering\includegraphics[width=0.95\columnwidth]{rules-images/blastradius.jpg}\caption*{Blast Damage (Radius)}\end{figure}
+\begin{figure}[!htbp]\centering\includegraphics[width=0.95\columnwidth]{rules-images/blastcone.jpg}\caption*{Blast Damage (Cone)}\end{figure}
+Some weapons affect every character and object within an area. These weapons inflict blast damage. Blast damage has a base area of effect (called a blast increment) that's measured in squares and expands outward from one or more target squares (called ground zero). This area of effect may take the shape of a go-degree cone or a radius, and expands out from ground zero as depicted on the diagram seen below.
+
+Everyone and everything within the ground zero squares suffers the blast's full damage. This damage is reduced to \textonehalf{} (rounded down) within each blast increment out from ground zero, until the damage drops below point, at which point it has no effect.
+
+\phantomsection\label{pg:core:370}\textit{Example:} Lt. Wilson is located inside the third blast increment of an explosion with a blast damage value of 24. He suffers 6 points of damage (24, halved to 12 within the second increment, then halved again to 6 within the third increment).
+
+When a character suffers blast damage, he may make a Reflex save (DC 15 +1 per damage die rolled). With success, he manages to dive for cover, reducing the blast damage he suffers to H (rounded down). When a character succeeds with this Reflex save, he is automatically moved to the nearest square located within the next outermost blast inerement.
+
+\textit{Example:} Following the previous example, the explosion's blast damage is 4d6, so Lt. Wilson's Reflex save DC is 19 (15 + 4). He rolls a 21, which reduces the damage he suffers from 6 to 3 and moves him to the nearest square within the next outermost blast increment.
+
+\phantomsection\label{cmb:attackingwithlargescaleblastweapons}\textbf{\textit{Attacking with Large-Scale Blast Weapons}}\par
+When a character attacks with a grenade or explosive that has a blast increment of 2 or more squares (10 or more ft.), he chooses the target square and the explosion's center radius of effect. With a hit, the effect is applied as the character declared. With a miss, the GM randomly determines the attack's deviation and chooses the explosion's center radius of effect.
+
+\phantomsection\label{cmb:grapplefullaction2}\textbf{\textit{Grapple (Full Action)}}\par
+This action allows a character to wrestle with an enemy, usually with the hope of pinning him.
+
+In order to take a grapple action, the character must either have two hands free or be wielding a weapon that may be used when grappling (such as a garrote).
+
+When a character takes a grapple action, he chooses one adjacent opponent who is no more than one size category larger than him, then follows these steps.
+
+1. Enter the target's square: The character must move into his target's square to take a grapple action. This is an exception to the square occupancy rules (see Movement, \hyperref[cmb:diagonalmovementanddistancethe510rule]{Diagonal Movement and Distance (the ``5/10 Rule'')}).
+
+\textbf{2. Make a Grab Check:} The character makes one melee touch attack. In place of the standard size modifier, the character gains a +4 circumstance bonus per category of size difference between he and his target (if the character is larger than his target) or suffers a -4 circumstance penalty per category of size difference between he and his target (if the character is smaller than his target). With success, the character moves on to Step 3; otherwise, his grapple action ends. Special Note: If the target is already grappling someone else, then the character's grab check automatically succeeds.
+
+\textbf{3. Make a Hold Check:} Once a character grabs his opponent, he makes a second melee touch attack---this one opposed by the target's melee touch attack---in order to start grappling. The alternate size modifier described in Step 2 applies to this check as well. With success, the character and the target are considered to be grappling and the character may, as a free action, immediately inflict his standard unarmed damage upon the target; otherwise, his grapple action ends.
+
+\phantomsection\label{cmb:multiplegrapplers}\textbf{\textit{Multiple Grapplers}}\par
+Multiple characters may attempt to grapple one target, assuming they may act during the same initiative count and before the target. In this case, the grab and hold checks are made following the Cooperation rules (see \hyperref[sec:Skill Basics]{Skill Basics}), and if the grapple action is successful, all involved characters are considered to be grappling.
+
+\textit{Special Note:} No more than four combatants may attempt to grapple one target of the same size, while no more than eight combatants may attempt to grapple a larger target, and no more than two combatants may attempt to grapple a smaller target.
+
+\phantomsection\label{cmb:grappleactiontiming}\textbf{\textit{Grapple Action Timing}}\par
+All of these steps occur during the character's initiative count; they do not carry over into other initiative counts or rounds. Either the character successfully grapples his target during his initiative count or he doesn't.
+
+\phantomsection\label{cmb:duringagrapple}\textbf{\textit{During a Grapple}}\par
+While grappling, a character may not move and loses his Dexterity and dodge bonuses to Defense (if positive),
+
+Also, the only action any character involved in a grapple may take is a full action hold check. The character chooses one opponent with whom he's currently grappling and one of the following grapple moves, then makes a melee touch attack opposed by his target's melee touch attack. The alternate size modifier described in Step 2 applies to this check. With success, the character performs the grapple move and gains the listed benefit; otherwise, his action is wasted and the grapple continues.
+
+\textbf{Inflict Damage:} The character inflicts his standard unarmed damage upon the target.
+
+\textbf{Pin*:} The character pins the target for1 round (i.e. until / the start of his initiative count during the following round). For more about the pinned condition, see \hyperref[cmb:combatconditions]{Combat Conditions}.
+
+Break a Pin**; The character breaks free of the target's pin or frees the target character from a pin (though he or the target character is still considered to be grappling).
+
+Escape**; The character slips out of the grapple and may take one standard half action move (see \hyperref[sec:Combat]{Combat}).
+
+\textbf{Attack With a Light Weapon:} The character inflicts damage with one light weapon. The character must be holding a light weapon to perform this grapple move.
+
+\begin{itemize}
+\item While pinned, a character is held immobile and the only grapple move he may choose is break a pin. Further, all opponents gain a +4 circumstance bonus with melee attack checks made against a pinned character (including melee attack checks made to perform hold checks), though they also suffer a -4 circumstance penalty with ranged attack checks made against a pinned character.
+\end{itemize}
+** If the character possesses 5 or more ranks in the \linkskill{Escape Artist} skill, he gains a +2 bonus with his hold check to perform this grapple move.
+
+\phantomsection\label{cmb:grenadelikedeviation}\textbf{\textit{Grenade-Like Deviation}}\par
+\begin{table}[!htbp]
+\caption{Deviation by Range}\label{tab:deviation}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c c c c c}
+\textbf{Range Increments to Target} & \textbf{1--2} & \textbf{3--4} & \textbf{5--6} & \textbf{7--8} & \textbf{9--10}\\
+Deviation Distance (5-ft. squares) & 1d2 & 1d4 & 1d6 & 1d8 & 1d10\\
+\end{tabularx}
+\end{table}
+\begin{figure}[!htbp]\centering\includegraphics[width=0.95\columnwidth]{rules-images/grenadedeviation.jpg}\caption*{Grenade-Like Weapon Deviation}\end{figure}
+Most hurled and projectile weapons---such as thrown knives, grenades, and rockets---stray from the target when an attack with them misses. These weapons are referred to grenade-like weapons.
+
+\phantomsection\label{pg:core:371}When the character uses a grenadetike weapon, he targets one square within his line of sight and within the weapon's range. The square's Defense is determined as follows.
+
+When the character targets an occupied square, its Defense is equal to the occupant's Defense (i.e. a character may not target an occupied square and make an attack check against a fixed Defense). If more than one occupant is present within the square, the square's Defense is equal to the highest Defense among all the square's occupants.
+
+When a character targets an unoccupied square, its DC is 15 (the GM may determine that some squares have a higher Defense if they are hard to reach or contain complex scenery).
+
+As usual, all range and other combat modifiers apply to attacks made with a grenade-like weapon,
+
+When an attack with a grenade-like weapon misses, it's subject to grenade-like deviation. The weapon or ammunition scatters a random number of 5-ft. squares from the target square determined by the number of range increments between the attacker and his target, as shown on Table 10.10; Deviation by Range (see above).
+
+The result is the number of squares the weapon travels away from the intended target, in a direction determined by rolling 1d8 and consulting the Grenade-Like Deviation diagram (see \hyperref[cmb:grenadelikedeviation]{Grenade-Like Deviation}).
+
+With the GM's permission, when a character uses a grenade-like weapon that doesn't burst or explode on contact, he may attempt to bounce the weapon around corners, ricocheting off of hard surfaces to get to a hard to reach target square. In this case, the character declares one square as his target and determines the square's Defense as described. The target's Defense is then increased by +2 per surface the weapon must ricochet against in order to reach its destination, Further, unless the character has line of sight to the target, there's a 50\% chance the attack automatically deviates from the intended destination (after any successful non-critical hit, the GM rolls 1d20---with a result of 1-10, the attack in fact deviates),
+
+\phantomsection\label{cmb:unarmedattacksdamage}\textbf{\textit{Unarmed Attacks (Damage)}}\par
+Kicks, punches, and martial arts moves are all unarmed attacks. Typically, when a Medium-sized character successfully hits with an unarmed attack, he inflicts 1d3 points of subdual damage (see \hyperref[cmb:subdualdamage]{Subdual Damage}). However, a character may voluntarily accept a -4 circumstance penalty with his attack check to inflict normal damage instead,
+
+Additionally, several class abilities and feats increase the effectiveness of a character's unarmed attacks, allowing him to inflict bonus damage, make bonus attacks, and use other special abilities (see Chaptera 5 and 7 for more information).
+
+\section{Movement}
+Aside from attacking your opponents, most of your time in combat is spent moving around---either to get into position for a better shot, or to take cover from your opponents' fire. This section explains when and how far you can move.
+
+\oldsubsubsection*{General Movement Rules}\phantomsection\label{cmb:generalmovementrules}
+To accurately represent movement and position, it's easiest to use miniature figures to represent the characters and their opponents. By placing these miniatures on a grid of 1-in. squares, you can easily eliminate arguments about line of sight, cover, and range. The standard scale used in this book is 5 ft. per1-in, square.
+
+\phantomsection\label{cmb:howfarcanyoumove}\textbf{\textit{How Far Can You Move?}}\par
+A Medium-sized character possesses a base speed of 30 ft., meaning that he can move 30 ft. during each standard half action move, or a total of 60 ft, if he spends both his half actions durmg a round performing standard moves (see \hyperref[cmb:roundsandduration]{Rounds and Duration} for more about standard half action moves).
+
+Encumbrance and wearing armor often reduce the distance a character may move during a standard half action move (see \hyperref[sec:Combat]{Combat}).
+
+\phantomsection\label{cmb:diagonalmovementanddistancethe510rule}\textbf{\textit{Diagonal Movement and Distance (the ``5/10 Rule'')}}\par
+\phantomsection\label{pg:core:372}When a character moves diagonally for the first time during any one movement action, the distance traversed is considered 5 ft. of his total move. Similarly, when a character moves only with his bonus 5-ft. step during a round, he may move diagonally into any adjacent unoccupied square.
+
+When a character moves diagonally for the second time during any one movement action, however, the distance traversed is considered 10 ft. of his total move.
+
+The third and all subsequent odd-numbered diagonal movements again count as 5 ft. of the character's total move for the round, while all even-numbered diagonal movements count as to ft. of his total move for the round.
+
+These rules apply even when the character takes one or more diagonal moves in any direction, whether they're taken along with straight moves or not. A character may combine straight and diagonal moves to reposition around around obstacle or to circle around an opponent, so long as every other diagonal move taken counts as 10 ft.
+
+\textit{Example:} Lt, Wilson possesses a speed of 30 and performs a standard half action move. He could move six 5-ft. squares in a straight line, following a row or column of the map grid (6 5 ft.) or he could move up to four squares diagonally (5 ft. +10 ft, + 5 ft. + 10 ft,). He could also move one square diagonally and then move five squares in a straight line (6 x 5 ft.) or he could move one square diagonally, then three squares in a straight line, then another square diagonally (5 ft. 415 ft. +10 ft.),
+
+When a character takes two separate movement actions during the same round, this rule is applied to each movement action separately.
+
+\textit{Example:} Lt. Wilson makes three diagonal moves.as his first standard half action move during a round, the last square of which counts as 5 ft. of his total move. He then takes a second standard half action move during the same round, also taking diagonal moves. The first diagonal move of his second movement action is considered to be 5 ft., even though it's taken immediately after another 5-ft. diagonal move, since it happens as part of a new movement action.
+
+Distance between characters and points on the map grid are likewise calculated using this rule (for an example of how it's applied to circular effects, see the Blast Diagram.on \hyperref[cmb:blastdamage]{Blast Damage}).
+
+Unless otherwise specified, this ``5/10 Rule'' applies to all actions that involve movement.
+
+\phantomsection\label{cmb:squareoccupancy}\textbf{\textit{Square Occupancy}}\par
+
+Unless otherwise specified, only one character of Medium or greater size may occupy any one square at any
+
+\begin{center}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c}
+\textbf{Character Size} & \textbf{Maximum Characters per Square}\\
+Small & 2\\
+Tiny & 4\\
+Diminutive & 8\\
+Fine & 16\\
+\end{tabularx}
+\end{center}
+
+\phantomsection\label{cmb:passingthrough}\textbf{\textit{Passing Through}}\par
+A character may move through an occupied square only when one of the following conditions applies.
+
+. The square's occupant is a teammate or an ally.
+
+--- 2. The square's occupant is stunned, helpless, or dead, 3, The character is Fine-, Diminutive-, or Tiny-sized.
+
+4. The character is three or more size categories larger or smaller than the square's occupant.
+
+5. The character successfully uses the \linkskill{Tumble} skill to make a tumble through check (see \linkskill{Tumble}).
+
+\phantomsection\label{cmb:faceandreach}\textbf{\textit{Face and Reach}}\par
+\begin{table}[!htbp]
+\caption{Face and Reach}\label{tab:face-reach}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}p{.17\linewidth} >{\raggedright\arraybackslash}p{.15\linewidth} >{\centering\arraybackslash}p{.1\linewidth} >{\raggedright\arraybackslash}p{.12\linewidth} >{\raggedright\arraybackslash}p{.13\linewidth} >{\raggedright\arraybackslash}X}
+\textbf{Opponent Size} & \textbf{Example of Size} & \textbf{Defense Modifier} & \textbf{Reach} & \textbf{Face} & \textbf{Maximum Attackers*}\\
+Fine (F) & Fly & +8 & Same square & 100/square & 1 (in same square)\\
+Diminutive (D) & Gecko & +4 & Same square & 25/square & 1 (in same square)\\
+Tiny (T) & Opossum & +2 & Same square & 4/square & 1 (in same square)\\
+Small (S) & Child & +1 & 1 square & 1 square & 8\\
+Medium (M) & Adult human & 0 & 1 square & 1 square & 8\\
+Large (L), tall & Gorilla & -1 & 2 squares & 1 square & 8\\
+Large (L), long & Polar bear & -1 & 1 square & 1$\times$2 squares & 10\\
+Huge (H), tall & Giraffe & -2 & 3 squares & 2$\times$2 squares & 12\\
+Huge (H), long & Elephant & -2 & 2 squares & 2$\times$4 squares & 16\\
+Gargantuan (G), tall & Office building & -4 & 4 squares & 4$\times$4 squares & 20\\
+Gargantuan (G), long & Humpback whale & -4 & 2 squares & 4$\times$8 squares & 30\\
+Colossal (C), tall & Skyscraper & -8 & 5 squares & 8$\times$8 squares & 36\\
+Colossal (C), long & Blue whale & -8 & 3 squares & 8$\times$16 squares & 52\\
+\end{tabularx}
+\par\smallskip\footnotesize * This number assumes that the combatant is completely surrounded, with one Small or Medium attacker in every adjacent square. To determine the maximum number of other-sized attackers, use a 1-in. (5-ft.) hex map or graph paper and plot out each combatant's location, using his face.
+\end{table}
+
+Combatants who are larger or smaller than average humans present special concerns during combat. Larger opponents, for instance, may be attacked by more people at once, but their reach enables them to attack targets who are further away. Tiny or smaller opponents may gang up on a single target in larger numbers, but they can only attack targets located in their own square.
+
+These considerations are handled with two statistics:
+
+\textbf{Face:} A combatant's face determines the maximum number of opponents who may attack him. It also comes into play when the combatant is targeted with a strafe attack (see \hyperref[cmb:strafeattackfullaction]{Strafe Attack (Full Action)}).
+
+\textbf{Reach:} A combatant's reach determines the maximum number of squares away from his current location that he may make an unarmed or melee attack.
+
+\textbf{See Table 10.11:} Face and Reach for details.
+
+\oldsubsubsection*{Movement Actions}\phantomsection\label{cmb:movementactions}
+Movement actions generally allow a character to reposition himself in some way, often in an effort to find cover, close with the enemy, or flee. In keeping with the fast-paced action of Stargate SG-1, even a 1st-level character can make two half-action moves during one combat round.
+
+When a character takes any movement action during a combat round, he may not use his bonus 5-ft. step (see \hyperref[cmb:bonus5ftstep]{Bonus 5-ft. Step}).
+
+The following is a list of standard moyement options.
+
+\phantomsection\label{cmb:standardmovehalfaction}\textbf{\textit{Standard Move (Half Action)}}\par
+When a character takes a standard move action, he may move up to a number of feet equal to his speed, following the General Movement Rules (see \hyperref[cmb:generalmovementrules]{General Movement Rules}). Other types of personal movement are covered by appropriate skill checks (see \linkskill{Climb}, and \linkskill{Swim} for details), and are also subject to the General Movement Rules.
+
+When a character moves into a Square adjacent to an opponent, he must stop moving.
+
+While adjacent to an aware and standing opponent, a character cannot move more than his bonus 5-ft. step unless he makes a withdraw action (see \hyperref[cmb:withdrawfullaction]{Withdraw (Full Action)}) or possesses the \linkfeat{Mobility} feat (see \linkfeat{Mobility}). Stunned, helpless, and dead opponents do not restrict a character's movement in any way.
+
+\phantomsection\label{cmb:chargefullaction}\textbf{\textit{Charge (Full Action)}}\par
+This action allows a character to rush toward an opponent and attack him.
+
+When a character takes a charge action, he may move up to twice his speed in a straight line, following the General Movement Rules (see \hyperref[cmb:generalmovementrules]{General Movement Rules}), and perform one standard half action melee or unarmed attack against the first opponent to whom he becomes adjacent during his charge. The character gains a +2 bonus with this attack check.
+
+The character's charge ends as soon as he enters a square that's adjacent to an opponent---he cannot run past one opponent to charge another.
+
+Due to the reckless behavior inherent in a charge, the character suffers a -2 dodge penalty to his Defense for 1 round (i.e. until the start of his initiative count during the following round),
+
+A character may not use a charge action in conjunction with a hurled or ranged attack.
+
+\phantomsection\label{cmb:crouchhalfaction}\textbf{\textit{Crouch (Half Action)}}\par
+This action allows a character to stand or walk in a crouch, providing his opponents with a smaller target. A crouching character is slightly hunched over, with his legs deeply bent, but still upright and ready to spring into action.
+
+When a character takes a crouch action, he may reposition no more than io ft. per standard half action move, but all non-adjacent attackers suffer a -1 penalty with all ranged attacks made against him. This attack penalty persists even after the character stops moving, as he's assumed to remain in a crouching position until he performs a different movement action.
+
+\phantomsection\label{cmb:highcrawlhalfaction}\textbf{\textit{High Crawl (Half Action)}}\par
+This action allows a character to move on his hands and knees. This action is generally best used when the character is in close proximity to an opponent but isn't under direct observation or attack. The high crawl action offers greater speed than the low crawl action (see below), but still grants the character the benefit of a small silhouette.
+
+When a character takes a high crawl action, he may reposition no more than 5 ft. per standard half action move, and may take his bonus 5-ft step in addition to any other movement actions (i.e. he can move up to a total of 10 ft. with one standard half action move or 15 ft. with two standard half action moves). All non-adjacent attackers suffer a -3 penalty with all ranged attacks made against the character, though all attackers within reach gain a +3 bonus with all melee attacks made against him. These effects persist even after the character stops moving, as he's assumed to remain in a high crawl position until he performs a different movement action,
+
+\phantomsection\label{cmb:lowcrawlhalfaction}\textbf{\textit{Low Crawl (Half Action)}}\par
+This action allows a character to wiggle about in a prone posture, like a snake. This action is generally best used when the character is under direct observation or attack---when it's necessary to give the enemy as small a target as possible.
+
+\phantomsection\label{pg:core:374}When a character takes a low crawl action, he is considered to be prone (see \hyperref[sec:Injury and Death]{Injury and Death}), and gains all the benefits of that position, but he may still take his bonus 5-ft. step during each round (he slides along the ground, never getting up). A low-crawling character may not move in any way other than his bonus 5-ft. step.
+
+\phantomsection\label{cmb:runfullaction}\textbf{\textit{Run (Full Action)}}\par
+This action allows a character to dedicate himself entirely to movement, covering the maximum ground possible.
+
+When a character takes a run action, he may move up to four times his speed in a straight line (or three times if he's wearing heavy armor), following the General Movement Rules (see \hyperref[cmb:generalmovementrules]{General Movement Rules}). While running, the character loses his Dexterity bonus to Defense (if positive), since he can't avoid attacks while moving so quickly.
+
+A character may run for a number of rounds equal to his Constitution score. Thereafter, at the start of his initiative count during each round that he continues to run, the character must succeed with one Constitution check (DC 10 +1 per round since the first Constitution check to continue running). Once a character fails one of these checks, he must stop running and rest for a minimum of 1 minute (10 rounds) before he may start running again. While resting, a character may move no further than his speed in feet during each round, unless he's in a vehicle or someone's carrying him.
+
+\phantomsection\label{cmb:totaldefensefullaction}\textbf{\textit{Total Defense (Full Action)}}\par
+This action allows a character to focus exclusively on defending himself from harm.
+
+\phantomsection\label{pg:core:375}When a character takes a total defense action, he may move up to his speed in feet, following the General Movement Rules (see \hyperref[cmb:generalmovementrules]{General Movement Rules}), and gains a+4 dodge bonus to Defense for 1 round (i.e. until the start of his initiative count during the following round).
+
+\phantomsection\label{cmb:withdrawfullaction}\textbf{\textit{Withdraw (Full Action)}}\par
+This action allows a character to break away from adjacent opponents (see \hyperref[sec:Attacking]{Attacking}).
+
+When a character takes a withdraw action, he may move up to twice his speed in feet, following the General Movement Rules (see \hyperref[cmb:generalmovementrules]{General Movement Rules}), provided that he moves away from all opponents and that the first 5 ft. of his move does not leave him adjacent to an opponent (unless the character possesses the \linkfeat{Mobility} feat, in which case he can continue to withdraw regardless).
+
+\oldsubsubsection*{Other Common Actions}\phantomsection\label{cmb:othercommonactions}
+The following is a list of standard actions that aren't attacks or movement.
+
+\phantomsection\label{cmb:aimhalfaction}\textbf{\textit{Aim (Half Action)}}\par
+This action allows a character to aim a ranged weapon at a specific opponent, improving his chance of scoring a hit,
+
+When a character takes an aim action, he chooses one opponent within his line of sight and within his weapon's maximum range. So long as the character does nothing to disturb his aim and the target doesn't move more than 5 ft. from his current location, the character gains a +1 bonus with all attack checks made against the target.
+
+Unless otherwise indicated, when a character aims as his first half action during one combat round and then immediately attacks with his second half action during the same round (with no delay in-between), his target is not considered to have moved between the aim action and the attack. If, however, a character aims as his last action during a round, or his attack thereafter is somehow delayed and his opponent moves more than 5 ft. during this time, the benefits of the aim action are lost.
+
+This bonus stacks with the effects of a brace action (see next) though the aim and brace actions may be taken independently of one another. Unless otherwise specified, the aim and brace actions may not be combined in any way, and must be taken as two separate half actions (though these two separate half actions may be taken during the same combat round, if the character has two available half actions).
+
+\phantomsection\label{cmb:bracehalfaction}\textbf{\textit{Brace (Half Action)}}\par
+This action allows a character to brace a ranged weapon against a stable surface, preventing it from shifting unexpectedly and improving the character's chance of scoring a hit.
+
+When a character takes. a brace action, he chooses one opponent within his line of sight and within his weapon's maximum range. So long as the character does nothing to upset his weapon's brace and does not move more than 5 ft. from his current location, he gains a +2 bonus with all attack checks made against the target.
+
+This bonus stacks with the effects of an aim action (see previous), though the aim and brace actions may be taken independently of one another. Unless otherwise specified, the aim and brace actions may not be combined in any way, and must be taken as two separate half actions (though these two separate half actions may be taken during the same combat round, if the character has two available half actions).
+
+\phantomsection\label{cmb:draworholsteraweaponhalfaction}\textbf{\textit{Draw or Holster a Weapon (Half Action)}}\par
+This action allows a character to draw or holster one weapon. A character may draw or holster light two weapons at once.
+
+If the character possesses the \linkfeat{Quick Draw} feat (see \linkfeat{Mobility}), this becomes a free action (though the character may still take it no more than twice per round).
+
+\phantomsection\label{cmb:feintdiversionhalfaction}\textbf{\textit{Feint/Diversion (Half Action)}}\par
+
+Two actions---feint and diversion---operate identically, but yield different effects. A feint action allows a character to use various skills to mislead an opponent so that he can't dodge the character's next attack, while a distraction averts an opponent's attention long enough for the character's team to withdraw.
+
+When a character takes a feint or diversion action, he makes his choice of one of the following opposed skill checks.
+
+\textbf{Bluff vs. Sense Motive:} This type of feint or diversion uses body language, eye shifts, and other false cues to draw an opponent off guard. When a'character makes a feint or diversion of this type, he targets one opponent within 30 ft. to whom he has line of sight.
+
+\textbf{Tumble vs. Concentration:} This type of feint or diversion uses abrupt motions and sudden changes in direction to throw off or wear dawn an opponent. When a character makes a feint or diversion of this type, he targets one opponent within 20 ft. to whom he has line of sight.
+
+\textbf{Sleight of Hand vs. Spot:} This type of feint or diversion uses a calculated distraction to lead an opponent to believe the character's next attack is coming from a different direction (e.g. throwing sand in someone's eyes). The character must have at least one hand free in order to take this type of feint of diversion. When a character makes a feint or diversion of this type, he targets one opponent within 10 ft. to whom he has line of sight.
+
+The following modifiers apply to the character's skill check.
+
+\begin{center}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c}
+\textbf{Condition} & \textbf{Check Modifier*}\\
+You appear to be helpless & +4\\
+Opponent has another target & -2\\
+Opponent has INT of 6 or less & -4\\
+Opponent has INT of 2 or less & -8\\
+\end{tabularx}
+\par\smallskip\footnotesize * These modifiers are \textit{not} cumulative.
+\end{center}
+
+With successful feint action, the character's target loses his Dexterity bonus to Defense (if positive) against the character's next attack. This effect lasts until the character attacks the target or the end of the character's next action, whichever comes first.
+
+With successful diversion action, the character and each adjacent teammate and ally may---as their next action---take one standard half action moye to reposition away from the target by up to \textonehalf{} their speed (rounded down). The target is ignored for the purposes of square occupancy during these move actions (see \hyperref[cmb:squareoccupancy]{Square Occupancy}). Each character's move must him away from the diversion's target by as direct a route as possible (per the GM's discretion). Each approved character may only take this standard half action move as his next available action; thereafter, the option is lost.
+
+If the character scores a critical success with either a diversion or a feint action, one of the following effects applies, in addition to the action's standard effect.
+
+\textbf{Bluff vs. Sense Motive:} The character renders the opponent flat-footed.
+
+\textbf{Tumble vs. Concentration:} The character exhausts the target, inflicting 1d6 subdual damage.
+
+\textbf{Sleight of Hand vs. Spot:} The character may immediately take one additional bonus 5-ft. step, in addition to and separate from his standard bonus 5-ft. step for the current round. This bonus 5-ft. step is unaffected by the character's other movement during the current round.
+
+A character may only target the same opponent with a feint or diversion once every other round. Further, each time the character performs a feint or diversion check, the GM may spend one action die to declare the target immune to further feint and diversion attempts made by the same character for the duration of the current scene (whether the character's action was successful or not).
+
+\phantomsection\label{cmb:manipulateanobjectvaries}\textbf{\textit{Manipulate an Object (Varies)}}\par
+This action allows a character to activate a trigger, move a heavy object, open a door, pick up an item, retrieve a stored item, or perform a similar task. The GM may rule that a particularly easy or quick activity (e.g. pressing a button) requires one free action, or that a difficult or time consuming activity (e.g, moving an extremely heavy or awkward item) requires one full action or longer. All other actions should generally require one half action.
+
+\phantomsection\label{cmb:refreshfullaction}\textbf{\textit{Refresh (Full Action)}}\par
+This action allows a character to rest for a moment and find his bearings.
+
+\phantomsection\label{pg:core:376}When a character takes a refresh action, he forfeits his chance to act during the current round in the hope that he will be left unmolested and may recover some vitality or wound points. Unless the character is targeted by one or more attacks before the start of his initiative count during the following round, he may at that time spend one action die and add its result to his vitality, or recover 2 wounds (without rolling the action die). If the character is targeted by one or more attacks before the start of his initiative count during the following round, however (whether the attacks are successful or not), he may not spend the action die to heal, and still loses his chance to act.
+
+The character may never recover more than one action die's result in vitality per successfully performed refresh action. The character may not spend additional action dice to increase the number of vitality recovered using this action.
+
+\phantomsection\label{cmb:reloadhalfaction}\textbf{\textit{Reload (Half Action)}}\par
+This action allows a character to replenish one weapon's ammunition,
+
+When a character takes a reload action, he may fully reload one weapon that usés magazines or cylinders, or load up to three shots into one weapon that must be manually loaded. Alternately, the character may replace one item's battery or power cell.
+
+If the character possesses the \linkfeat{Quick Reload} feat (see \linkfeat{Quick Reload}, this becomes a free action (though the character may still take it no more than twice per round).
+
+\phantomsection\label{cmb:stabilizeadyingcharacterhalfaction}\textbf{\textit{Stabilize a Dying Character (Half Action)}}\par
+\phantomsection\label{pg:core:210}With a successful \linkskill{First Aid} check (DC 15), a character may stabilize one dying character at his current wound points (e.g. a person at -8 wound points remains at -8 wound points when stabilized). If this \linkskill{First Aid} check beats the DC by 10 or more (i.e. if the character succeeds with a DC of 25), the target character is restored to o wound points (unconscious).
+
+\phantomsection\label{cmb:standuphalfaction}\textbf{\textit{Stand Up (Half Action)}}\par
+Unless otherwise specified, rising from a prone position requires one half action.
+
+If the character possesses the \linkfeat{Jump Up} feat (see \linkfeat{Jump Up}), this becomes a free action (which the character may perform as many times per round as he wishes),
+
+\phantomsection\label{cmb:taunthalfaction}\textbf{\textit{Taunt (Half Action)}}\par
+This action allows a character to goad an opponent into attacking him,
+
+When a character takes a taunt action, he makes one \linkskill{Bluff} skill check opposed by his target's \linkskill{Sense Motive} skill. The following modifiers apply to the character's \linkskill{Bluff} skill check.
+
+\begin{center}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c}
+\textbf{Condition} & \textbf{Check Modifier}\\
+Target's disposition toward the character is adversary* & +6\\
+Character appears to be helpless & +4\\
+Target's disposition toward the character is hostile* & +3\\
+Target is angry with the character & +2\\
+Character appears to be unarmed & +2\\
+Target's disposition toward the character is unfriendly* & +1\\
+Target has line of sight to one or more other opponents & -2\\
+Target is withdrawing** & -3\\
+Target has Int of 14 or higher & -4\\
+Target is retreating** & -6\\
+Target has Int of 2 or less & -8\\
+Target has surrendered or is routing** & -9\\
+Target is non-intelligent & Impossible\\
+\end{tabularx}
+\par\smallskip\footnotesize * See Disposition (page \hyperref[pg:core:420]{\pageref*{pg:core:420}}).\quad ** See Morale (page \hyperref[pg:core:422]{\pageref*{pg:core:422}}).
+\end{center}
+
+With success, the target must attack the character with his next action.
+
+With a critical success, the target may not move away from the character in any way, even with a withdraw action or by using his bonus 5-ft. step, for 1d4 rounds.
+
+\phantomsection\label{cmb:threatenhalfaction}\textbf{\textit{Threaten (Half Action)}}\par
+This action allows a character to intimidate an opponent, gaining an edge from the target's emotional imbalance.
+
+When a character takes a threaten action, he chooses one opponent within his line of sight. The target must also be adjacent (if the character wields an unarmed or melee weapon), within 1 range increment (if the character wields a hurled weapon), or within 30 ft. (if the character wields a ranged weapon).
+
+In order for the character to benefit from a threaten action, his target must be aware of him, and he must either be visibly armed or have succeeded with an unarmed attack against the target or another opponent within the target's line of sight during the current combat.
+
+The character and the target make opposed \linkskill{Intimidate} checks. If the character wins this opposed check, he may choose one of the following consequences.
+
+Target suffers a -2 morale penalty with all attack checks.
+
+\begin{itemize}
+\item Target suffers a -2 morale penalty with all melee and unarmed damage rolls.
+\end{itemize}
+Target suffers a -1 morale penalty with all saves.
+
+Target suffers a -4 morale penalty with all initiative checks.
+
+Target may not attack the character (target must be a standard NPC).
+
+The target suffers the chosen effect for a number of rounds equal to \textonehalf{} the difference between the opposed skill heck results (rounded up).
+
+If the character scores a critical success with this pposed check, the target must take the withdraw action at east once during each round in which the character may ittack him, for a number of rounds equal to \textonehalf{} the difference between the opposed skill check results (rounded up).
+
+The character may use the threaten action against one `pponent multiple times, imposing a new morale penalty vith each successful opposed \linkskill{Intimidate} check.
+
+\phantomsection\label{cmb:trickhalfaction}\textbf{\textit{Trick (Half Action)}}\par
+This action allows a character to wear down and eventually subdue an opponent.
+
+When a character takes a trick action, he chooses one adjacent opponent and makes either a \linkskill{Balance} or \linkskill{Jump} check (his choice), opposed by his target's \linkskill{Concentration} skill. Ifthe character wins this opposed skill check, the target suffers an amount of subdual damage equal to 1d6 + the character's Dexterity modifier. This damage is not reduced by damage reduction or hardness,
+
+If the character scores a critical suecess with this opposed skill check, the amount of subdual damage inflicted is increased to 2d6 +the character's Dexterity modifier.
+
+\phantomsection\label{pg:core:377}If the character loses this opposed skill check, he suffers 1 point of subdual damage (which is not reduced by damage reduction or hardness).
+
+\phantomsection\label{cmb:useaskillorfeatperskillorfeat}\textbf{\textit{Use a Skill or Feat (per Skill or Feat)}}\par
+Each skill check or feat ability describes the amount of time required to use it, as well as the particular rules that apply to its use,
+
+This section describes conditions that your character or your enemies may acquire and the many ways to gain and lose vitality and wound points.
+
+\section{Injury and Death}
+
+\oldsubsubsection*{Combat Conditions}\phantomsection\label{cmb:combatconditions}
+Unless otherwise specified, the effects of these conditions stack. Additional effects are caused by vitality and wound point loss (see Normal Damage, \hyperref[cmb:thedamageroll]{The Damage Roll}).
+
+\textbf{Ability Damaged:} The character has lost 1 or more ability points. Unless otherwise specified by the effect which caused the damage, all temporary losses return at a rate of i per day per ability. If a character's Strength or Dexterity drops to 0, he falls to the ground and becomes helpless. If a character's Constitution drops to o, he dies. If a character's Intelligence, Wisdom, or Charisma drops to o, he falls unconscious. For more about ability damage, see \hyperref[sec:Fleshing Out Your Character]{Fleshing Out Your Character}.
+
+\textbf{Blinded:} A blinded character is unable to see anything, and so everything and everyone gains the benefits of full concealment. Further, the character's attacks miss 50\% of the time (after any successful non-critical hit, he rolls 1d20---with a result of 1-10, he in fact missed), he loses his bonus to Dexterity (if positive), and his enemies gain a +2 circumstance bonus with attack checks made against him. Also, the character may not move farther during any round than \textonehalf{} his speed (rounded down), and he suffers a -4 circumstance penalty with all Strength or Dexterity-based skill checks requiring eye-hand coordination. Finally, the character may not make any Spot, Search, or other visual skill checks.
+
+\textbf{Deafened:} A deafened character cannot hear and suffers a -4 circumstance penalty with all initiative checks and any skill check requiring audio feedback (e.g. using Sense Motive to ``read'' the tone of someone's voice), Further, the character may not make any \linkskill{Listen} skill checks,
+
+\textbf{Entangled:} An entangled character suffers a -2 circumstance penalty with attack checks and a-4 circumstance penalty with all Dexterity-based skill checks. Further, if the character's bonds are anchored, he can't move; otherwise, he may not run, charge, or move farther during any round than \textonehalf{} his speed (rounded down).
+
+\phantomsection\label{pg:core:378}\textbf{Fatigued:} When a character's vitality points drop to 0, he becomes fatigued. A fatigued character may not run or charge, and his Strength and Dexterity scores are each reduced by 2. Further, the character must make a Fortitude saving throw (DC 10) or become stunned for 1d6 rounds. Once a character's vitality points rise above o, he recovers from being fatigued,
+
+\textbf{Flat-footed:} A flat-footed character loses his Dexterity bonus to Defense (if positive), Every character is flat-footed at the start of each combat until he acts for the first time, or until he's successfully attacked. For more about flat-footedness, see \hyperref[cmb:step1flatfootedness]{Step 1: Flat-Footedness}.
+
+\textbf{Grappled:} A grappled character may not move and loses his Dexterity bonus to Defense (if positive) against anyone not involved in the grapple. For more about grappling, including a list of the only actions a grappled character may take, see \hyperref[sec:Attacking]{Attacking}.
+
+\textbf{Helpless:} A character is considered helpless when he's bound, sleeping, or unconscious. Melee attacks targeting a helpless character gain a +4 cireéumstance bonus. Ranged attacks gain no bonus. Further, when a character is helpless, he may be attacked with a coup de grace action (see Page 362). For more about helpless characters, see \hyperref[cmb:helplessdefenders]{Helpless Defenders}.
+
+\textbf{Pinned:} A pinned character is held immobile by a grappling opponent and may not move or even act except to attempt to break the pin (see \hyperref[sec:Attacking]{Attacking}). Further, each of the pinning opponent's teammates and allies gains a +4 circumstance bonus with attack checks made against the pinned character. For more about pinned characters, see \hyperref[sec:Attacking]{Attacking}.
+
+\textbf{Prone:} A prone character is lying on the ground. A prone character may not take any movement actions other than a low crawl until he stands up. Also, he suffers a -2 circumstance penalty with all melee and unarmed attack checks. He also suffers a -2 circumstance penalty with all ranged attack checks, unless his weapon is braced (see \hyperref[cmb:draworholsteraweaponhalfaction]{Draw or Holster a Weapon (Half Action)}). Further, ranged attack checks made against him suffer a -4 circumstance penalty unless the attacker is adjacent, and melee attack checks made against him gain a +4 circumstance bonus. Further, unless he possesses the \linkfeat{Jump Up} feat (see \linkfeat{Jump Up}), he must spend one half action to rise to his feet.
+
+\textit{Special Note:} When a character is forcibly knocked prone (i.e. as the result of another character's action rather than willingly lying down), he becomes flatfooted (see \hyperref[sec:The Sequence of Combat]{The Sequence of Combat}).
+
+\textbf{Staggered:} A staggered character may take only one half action each turn and loses his Dexterity modifier to Defense (if positive). Further, at the end of each combat round, the character must succeed with a Fortitude save (DC 15 + the number of rounds he's been staggered) or fall unconscious. Finally, opponents gain a +2 circumstance bonus with attack checks made against a staggered character.
+
+\textbf{Stunned:} A stunned character may take no actions and loses his Dexterity bonus to Defense (if positive).
+
+\oldsubsubsection*{Damage Reduction and Hardness (Injury)}\phantomsection\label{cmb:damagereductionandhardnessinjury}
+Certain gear and abilities allow a target to absorb some or all damage without effect.
+
+Unless otherwise specified, when a character successfully attacks a target with an attack that inflicts normal damage, his damage result is reduced by his combined damage reduction and hardness total (if any). The target's damage reduction and hardness are applied after all the character's damage modifiers and multipliers.
+
+\textit{Example:} Lt. Wilson wears an assault vest, which grants 8 points of damage reduction. When a successful hit intlicts 12 points of normal damage, he only suffers 4.
+
+When a character successfully attacks a target with an attack that inflicts subdual damage, his damage result is reduced by twice his target's combined damage reduction and hardness total (if any). Once again, the target's damage reduction and hardness are applied after all the character's damage modifiers and multipliers.
+
+\textit{Example:} Lt. Wilson wears an assault vest, which grants 8 points of damage reduction. When a successful hit inflicts 12 points of subdual damage, he suffers no damage.
+
+Damage reduction and hardness reduce all damage a target suffers, even wound damage applied by a critical hit.
+
+Unless otherwise stated, whenever damage reduction reduces damage to 0, it also negates any special effects that accompany the damage.
+
+\textit{Example:} Lt. Wilson is hit with a poison knife, but his armor's damage reduction reduces the attack's damage to o, Wilson not only brushes off the damage, but also the effects of the poison.
+
+\phantomsection\label{cmb:bruising}\textbf{\textit{Bruising}}\par
+Whenever a character's damage reduction and hardness reduce the damage from any one source of injury to o or less points of damage, the character suffers either 1 or 2 points of subdual damage, as follows.
+
+\begin{itemize}
+\item Tf the original damage was 2 or higher (before damage reduction and hardness were applied), then the character suffers 2 points of subdual damage.
+\item Ifthe original damage was 1 (before damage reduction and hardness were applied), then the character suffers 1 point of subdual damage.
+\end{itemize}
+This subdual damage is cumulative with all other subdual damage the character has suffered, including subdual damage caused by previously absorbed damage.
+
+For more information about subdual damage, see \hyperref[cmb:subdualdamage]{Subdual Damage}.
+
+\phantomsection\label{cmb:penetratingdamage}\textbf{\textit{Penetrating Damage}}\par
+Certain types of damage ignore damage reduction and hardness. Collectively, these types of damage are referred to as penetrating damage. Penetrating damage includes (but is not limited to) falling damage, damage suffered from poison (and anything inhaled or ingested), and damage suffered from touch attacks (such as tasers).
+
+\phantomsection\label{cmb:subdualdamage}\textbf{\textit{Subdual Damage}}\par
+Most attacks inflict normal damage (see \hyperref[cmb:thedamageroll]{The Damage Roll}). Some typically non-lethal attacks (e.g. unarmed attacks and tasers) inflict subdual damage. This type of damage generally incapacitates enemies without killing them.
+
+\phantomsection\label{pg:core:379}Subdual damage is not deducted from your vitality or wounds. Instead, it rises as a separate number, tracked in the character sheet's subdual damage box.
+
+Subdual damage may have two effects, as follows.
+
+When a character's subdual damage equals or exceeds his current vitality points, he becomes staggered (see above).
+
+When a character's subdual damage equals or exceeds his combined current vitality and wound points, he falls unconscious and becomes helpless (see \hyperref[sec:Injury and Death]{Injury and Death}).
+
+\textit{Example:} Lt. Wilson inflicts 29 points of subdual damage on a standard NPC, The NPC has 25 vitality points and 12 wound points, so the subdual damage causes him to become staggered, but doesn't knock him unconscious. The NPC's current vitality and points remain at 25 and 12, respectively, and the GM jots down ``29'' in the subdual box of the NPC's character sheet.
+
+When a character scores a threat with an attack that causes subdual damage, he may spend one action die to compare the damage to his target's current wound points. If the subdual damage exceeds the target's current wound points, the target immediately falls unconscious. Whether the subdual damage exceeds the target's current wound points or not, it's still added to the target's running subdual damage total./
+
+\textit{Example:} In the previous example, if Lt. Wilson scored a critical hit, the 29 points of subdual damage would have surpassed the NPC's 12 wounds and the NPC would have fallen unconscious.
+
+Subdual damage heals independently of normal damage (i.e. they heal at the same time). Every time a character heals vitality damage, he also heals the same amount of subdual damage. If a character's vitality points are at maximum, his subdual damage heals at the rate of 1 point per character level per hour of rest. Medical facilities, trained professionals, and healing aids can increase this rate, as described on \hyperref[cmb:healing]{Healing}.
+
+A character may suffer an unlimited amount of subdual damage, and cannot die from taking it (though the coup de grace attack option may be used to kill a character once he's unconscious). It's entirely possible, however, that a character may be laid up for extended periods of time to reduce his subdual damage to a number at which he wakes up.
+
+\textit{Example:} At 1st level, Lt, Wilson suffers a shocking 60 points of subdual damage. His vitality and wounds are untouched at 36. and 11, respectively. He sleeps for 13 hours before his subdual damage drops below his combined current vitality and wounds (47).
+
+Additional rules for subdual damage follow.
+
+\begin{itemize}
+\item One or more action dice may be spent to increase subdual damage in the same way that they're spent to increase normal damage (i.e. the action die's result is added to the damage inflicted).
+\item Damage reduction is twice as effective as usual against subdual damage (e.g. 2 points of damage reduction reduces each instance of subdual damage by 4).
+\end{itemize}
+At any time and with any attack that causes normal damage, a character may voluntarily accept a -4 circumstance penalty with his attack check to inflict subdual damage instead, and vice versa. Damage converted in this fashion is reduced to H (rounded down) before it's applied to the target (e.g. 22 points of subdual damage becomes i1 points of normal damage).
+
+\phantomsection\label{cmb:normaldamage}\textbf{\textit{Normal Damage}}\par
+When a character suffers normal damage, he loses either vitality or wound points.
+
+\oldsubsubsection*{What Are Vitality Points?}\phantomsection\label{cmb:whatarevitalitypoints}
+Vitality points are a mixture of endurance, luck, and experience, and represent a character's ability to avoid injury. Losing vitality points is less a representation of actual physical damage than it is combat fatigue, as it gradually becomes more difficult for the character to: avoid being physically injured. As a character's vitality points drop, he's edging closer to exhaustion and the possibility of a nasty wound.
+
+\oldsubsubsection*{What Are Wound Points?}\phantomsection\label{cmb:whatarewoundpoints}
+Wound points represent a character's capacity to absorb physical trauma, and his ability to. sustain injury. As a character's wound points drop, he acquires abrasions, cuts, and eventually broken bones and worse.
+
+\oldsubsubsection*{Effects of Damage}\phantomsection\label{cmb:effectsofdamage}
+A character suffers no ill effects from damage unless either his vitality or his wound points drop to 0, or he suffers 50 or more points of vitality or wound damage in a single hit,
+
+When a character's vitality points are reduced to 0, he becomes fatigued.
+
+When a character's wound points are reduced to o, he falls unconscious.
+
+When a character suffers 50 or more points of damage in a single hit, he must make a Fortitude save (DC 15). With failure, he dies (his wound points immediately drop to -10).
+
+\phantomsection\label{cmb:fatigued0vitalitypoints}\textbf{\textit{Fatigued (0 Vitality Points)}}\par
+When a character's vitality points drop to 0, he becomes fatigued. A fatigued character may not run or charge, and his Strength and Dexterity scores are each reduced by 2. Further, the character must make a Fortitude saving throw (DC 10) or become stunned for 1d6 rounds, Finally, when a character possesses no vitality points, all damage is subtracted from his current wound points,
+
+Once a character's vitality points rise above o, he recovers from being fatigued,
+
+A character's vitality points may never drop below o.
+
+\phantomsection\label{cmb:unconscious0woundpoints}\textbf{\textit{Unconscious (0 Wound Points)}}\par
+When a character's wound points drop to 0, he falls unconscious, becomes helpless, and may take no actions.
+
+Once a character's wound points rise above o, he wakes up and recovers from being helpless.
+
+\phantomsection\label{cmb:dying1to9woundpoints}\textbf{\textit{Dying (-1 to -9 Wound Points)}}\par
+When a character's wound points drop to between -1 and -g, he falls unconscious, becomes helpless, and may take no actions (if these conditions don't already apply). At the end of each round during which the character's wounds are between -1 and -9, he must roll d\%. If the roll is equal to or less than his Constitution score, he stabilizes; otherwise he loses 1 wound point.
+
+With a successful \linkskill{First Aid} check (DC 15), a character may stabilize one dying character at his current wound points (e.g. a person at -8 wound points remains at -8 wound points when stabilized). If this \linkskill{First Aid} check beats the DC by 10 or more (i.e. if the character succeeds with a DC of 25), the target character is restored to o wound points (unconscious).
+
+\phantomsection\label{pg:core:381}A character is likewise stabilized when he's healed of even 1 wound point (though the character may not spend any action dice to heal himself during combat).
+
+Once a character's wound points rise above o, he wakes up and recovers from dying.
+
+\phantomsection\label{cmb:dead10woundpointsorless}\textbf{\textit{Dead (-10 Wound Points or Less)}}\par
+When a character's wound points drop to -10, he's dead. Without a sarcophagus, death is a one-way trip.
+
+\phantomsection\label{cmb:destroyed25woundpointsorless}\textbf{\textit{Destroyed (-25 Wound Points or Less)}}\par
+When a character's wound points drop to -25 or lower, his remains are destroyed, leaving nothing of consequence behind except traces of DNA, Even a sarcophagus cannot bring a destroyed character back from this fate.
+
+\phantomsection\label{cmb:extremelydeadlysituations}\textbf{\textit{Extremely Deadly Situations}}\par
+When a character finds himself in an extremely perilous situation, such as when he takes a gunshot to the head or falls from an atmospheric transport, the GM may spend one action die to rule that any attack or instance of damage inflicted during an obviously lethal situation is an automatic critical hit, and therefore applied directly to the character's wound points.
+
+Of course, this can work to the character's benefit when the situation is reversed. When one of the character's opponents finds himself in such a situation, the character may---with the GM's approval---spend one action die to activate one successful attack as a critical hit, regardless of his natural roll.
+
+Most extremely deadly situations take place outside of combat. Within combat, the coup de grace action covers most, if not all, such circumstances.
+
+\oldsubsubsection*{Healing}\phantomsection\label{cmb:healing}
+\phantomsection\label{pg:core:382}There are several ways to regain lost vitality and wound points---natural healing, hospital care; and special gear among them. No form of healing may raise your vitality or wound points above their standard maximums, however.
+
+\phantomsection\label{cmb:naturalhealing}\textbf{\textit{Natural Healing}}\par
+A character regains 1 vitality point per character level per hour of rest, and 1 wound point per day of rest, so long as he restricts himself to light activities during that time (i.e. no combat).
+
+\textit{Example:} While resting, a 2nd-level soldier recovers 2 vitality points per hour and 1 wound point per day.
+
+\textit{Special Note:} Higher-level characters do not recover vitality points faster because they actually heal faster---they recover them faster because each vitality point is proportionally less of their total vitality.
+
+\phantomsection\label{cmb:assistedhealing}\textbf{\textit{Assisted Healing}}\par
+While a character benefits from long-term care skill checks (see \linkskill{First Aid}), he regains lost vitality and wound points at double the standard rate.
+
+\phantomsection\label{cmb:gearhealing}\textbf{\textit{Gear (Healing)}}\par
+Certain gear can assist a character's healing process. A stimulant shot can stabilize a dying character, for instance, and a liquid skin patch can quickly restore some lost vitality points. See specific entries in the \hyperref[chap:gear]{Gear and Equipment} chapter for more.
+
+\phantomsection\label{cmb:spendingactiondicetoheal}\textbf{\textit{Spending Action Dice to Heal}}\par
+Outside combat, a character may spend any number of action dice to regain vitality or wound points. For each action die the character spends outside combat, he recovers either a number of vitality points equal to the action die's result or 2 wound points.
+
+During combat, a character must take the refresh action before he may spend action dice to regain vitality or wound points (see \hyperref[sec:Movement]{Movement}).
+
+\phantomsection\label{cmb:healinglimitations}\textbf{\textit{Healing Limitations}}\par
+A character may never regain more vitality or wound points than he's lost, and his current vitality and current wound points may never rise higher than their standard maximums.
+
+\oldsubsubsection*{Action Dice in Combat}\phantomsection\label{cmb:actiondiceincombat}
+A character may call upon inner reserves of luck and experience in the form of action dice. Sometimes, spending an action die at the proper moment can mean the difference between success and failure, or life and death. A character may Apend action dice during or after combat in any of the ways described on \hyperref[sec:Action Dice]{Action Dice}.
+
+SGis investigating a Aeemingly abandoned series of Goauld ruins within a Amall forest. Teal''c and Colonel O'Neill stand watch at the entrance while Major Carter and Daniel Jackson examine the interior. Moments later, Teal'c and O'Neill spot a Jaffa force aa it emerges through the woods from the Stargate's direction. Cut off and outnumbered, they fall back into the ruins to warn the others. Inside, the team plans to ambush the approaching Jaffa, while Jackson Aearchea for another way out...
+
+O'Neill is a 6th-level soldier with the Air Force officer specialty (Str 14, Dex 13, Con 13, Int 10, Wis 12, Cha 13, v/wp 53/13). He wears a tactical deployment vest and a ballistic helmet, which grant him 3 points of damage reduction. His class abilities increase this to 4 points of damage reduction, with a Defense of 14 (+ 2 armor, +1 Dex, and +1 armor use). O'Neill's initiative bonus is +6, his ranged attack bonus is +6, and he's armed with a standard-issue FN P90 (Dmg 1d10+1, error 1-2, threat 19-20, range 30 ft.). He also possesses the \linkfeat{Perfect Stance}, \linkfeat{Point Blank Shot}, and \linkfeat{Precise Shot} feats.
+
+Major Carter is a 3rd-level pointman/2nd-level scientist with the Airforce officer specialty (Stra, Dex 14, Con 1, Int 17, Wis 13, Cha 14, vp/w 32/11). She wears no armor, so she benefits from her class bonus to Defense, for a total Defense of 15 (+3 class, +2 Dex). Carter's initiative bonus is +4, her ranged attack bonus is +1, and she's also armed with an FN P90. She possesses the \linkfeat{Fortunate} feat, providing her with 1 extra action die, and she can share her action dice with her teammates per her generous class ability. She also possesses the \linkfeat{Point Blank Shot} feat.
+
+Daniel Jackson is a 4th-level scientist with the civilian specialist specialty (Str 10, Dex 10, Con 11, Int 17, Wis 15, Cha 14, v/wp 23/11). He wears no armor, so he benefits from his class bonus to Defense, for a total Defense of 13. Daniel's initiative bonus is +2, his ranged attack bonus is +1, and he's also armed with an FN P90, Where he really shines is skill use---he possesses a +10 skill bonus with \linkskill{Search} checks and a +5 skill bonus with \linkskill{Xeno-Languages} checks.
+
+Teal'c is a 6thtevel guardian with the Serpent Guard species (Str 17, Dex 13, Con 16, Int 10, Wis 13, Cha 9, v/wp go/18). He wears no armor, so he benefits from his class bonus to Defense, for a total Defense of 15 (+4 class, +1 Dex). Teal'c's initiative bonus is +3, his ranged attack bonus is +6, and he's armed with a staff weapon (Dmg 6d6, error 1-2, threat 18-20, range 75 ft.). He possesses the \linkfeat{Point Blank Shot} feat.
+
+For the SG-1 team's full statiatics, see Appendix 2.
+
+The approaching Jaffa are lead by Adra'c, a 6th-level guardian with the Serpent Guard species (Str 16, Dex 13, Con 16, Int 11, Wis 14, Cha 8, v/wp 85/18). He wears a chain shirt, which grants him 5 points of damage reduction, with a Defense of 11 (+1 Dex). Adra'c''s initiative bonus is +3, his ranged attack bonus is +5, and he's armed with a staff weapon. He possesses the \linkfeat{Stone Cold} feat and a total \linkskill{Intimidate} skill bonus of +14.
+
+Adra'c's Jaffa squad consists of twelve 2nd-level Goa'uld guards with the Jaffa Serpent Guard species (Str 14, Dex 10, Con 14, Int 10, Wis 1, Cha 8, v/wp 14/14). They wear no armor, so they benefit from their class bonus to Defense, for 4 total Defense of 11. The Jaftas' initiative bonuses are +t, their ranged attack bonuses are +2, and they're armed with zat guns (Dmg 3d6, error 1-2, threat 20, range to ft.). Each also possesses a total \linkskill{Spot} skill bonus of +1.
+
+\section{Combat Example}
+
+\oldsubsubsection*{Start of Combat}\phantomsection\label{cmb:startofcombat}
+O'Neill and Carter wait on either side of an archway facing out into a wide corridor. Teal'c hides behind a bit of rubble in the room. As the corridor fills with curious Jaffa, O'Neill whispers, ``Now!'' and the team springs into action...
+
+All combatants enter combat flat-footed, losing their Dexterity and dodge bonuses to Defense (if positive). Consequent Defense values are: O'Neill 13, Carter 13, Daniel 13, Teal'c 14, Adra'c 10, Jaffa 11.
+
+Each SG-1 character makes an initiative check, with O'Neill's scoring an initiative count of 20, Carter scoring an 18, Daniel scoring a 17, and Teal'c scoring a 12. Daniel needs to quickly find a way out, so he spends 1 action die to increase his initiative. He rolls a natural 4, so the die explodes and he rolls again, scoring a second 4, and then a 3, for a total action die result of 11, boosting his initiative count to 28.
+
+The GM makes an initiative check for Adra'c (who scores a count of 12) and one for his troops (who score a count of 9).
+
+The Jaffa are located 40 ft. from the door. O'Neill makes a \linkskill{Hide} check for SG-1's ambush, scoring a 20. The GM makes a \linkskill{Spot} check for Adra'c, rolling an 11. Even with his +6 \linkskill{Spot} bonus, Adra'c is left surprised (and therefore, so are all the Jaffa troops within his line of sight).
+
+\oldsubsubsection*{Round 0: Surprise Round}\phantomsection\label{cmb:round0surpriseround}
+Each SG-1 character gains one half action during the surprise round, Daniel has the highest initiative count (28), and therefore acts first. He uses his half action to regroup, increasing his initiative count by 5 to 33.
+
+O'Neill has the next highest initiative count (20), and uses his \linkfeat{Perfect Stance} feat to brace and aim as one half action, designating his target as Jaffa \#1. His initiative count is increased from 20 to 23 for taking these actions (+2 for aiming and +1 for bracing).
+
+Carter acts third, with an initiative count of 18. She performs a narrow burst attack against Jaffa \#2. The Jaffa is between 1 and 2 range increments away, so Carter suffers a -2 penalty for range, plus an additional -3 penalty for the narrow burst. She rolls a 15, which is increased by her attack bonus to 16, then reduced to 11 by her penalties---enough to hit against the Jaffa's Defense of 11. She rolls 1d10+1 for damage, scoring a 7. This reduces the Jaffa's vitality from 14 to 7. Carter's ammunition is reduced from 50 to 47.
+
+Teal'c acts last, with an initiative count of only 10. He fires his staff weapon at Adra'c, who is within the weapon's first range increment (no attack penalty for range). He rolls a 3, which is increased by his attack bonus to 9 and by his \linkfeat{Point Blank Shot} feat to 16---just barely a miss. Teal'c's ammunition is reduced from 20 to 19. His initiative count is reduced from 12 to 10 for taking this action (-2 for firing a tactical weapon).
+
+The staccato wail of gunfire mixes with the sizzle of plasma ripping through the air. A muffled boom follows as the plasma blast strikes a pillar at the far end of the hall and dust rains down on the advancing Jaffa. Carter's target is most seriously phased, shaken by a volley of 5.7x28mm bullets sailing all too close over his shoulder...
+
+\oldsubsubsection*{Round 1}\phantomsection\label{cmb:round1}
+\textbf{Daniel (initiative count 33):} Daniel begins to Search the rear of the room for another exit. The GM determines process will take two full actions; so Daniel will make his skill check at the end of his initiative count during Round 2.
+
+\textbf{O'Neill (initiative count 23):} O'Neill performs two narrow burst attacks against Jaffa \#1. The Jaffa is between 1 and 2 range increments away, so O'Neill suffers a -2 penalty for range (and he doesn't benefit from his \linkfeat{Point Blank Shot} feat), plus an additional -3 penalty for the narrow burst.
+
+O'Neill's first attack roll is a 9, which is increased by his attack bonus to 15 and then to 18 for his aim and brace bonuses, then reduced to 13 by his penalties---enough to hit against the Jaffa's Defense of 11. He rolls 1d10+1 for damage, scoring a 6, which is increased to 8 for the narrow burst. This reduces the Jaffa's vitality from 14 to 6.
+
+His second attack roll is a 12, which is increased by his attack bonus to 18 and then to 21 for his aim and brace bonuses, then reduced to 16 by his penalties---another hit. He rolls 1d10+1 for damage, scoring a 11, which is increased to 13 for the narrow burst. This reduces the Jaffa's vitality from 6 to 0, with the remaining 7 points of damage reducing his wounds from 14 to 7. The Jaffa immediately becomes fatigued---his Strength score is reduced from 14 to 12 and his Dexterity score is reduced from 10 to 8 (which lowers his ranged attack bonus from +2 to +1). The Jaffa must also immediately make a Fortitude save against a DC of 10 or become stunned for 1d6 rounds. He rolls a 3, which is increased to 8 by his total Fort save bonus (including his Constitution bonus and his class Fort bonus)---coming up 2 short. The GM spends 1 of his action dice to increase the roll by the action die's result of 10 (to a Fort save result of 18). The Jaffa is not stunned. Finally, the Jaffa's initiative count is reduced from 9 to 4 (-3 for becoming fatigued and -2 for losing 1 or more wounds).
+
+O'Neill's ammunition is reduced from 50 to 44.
+
+\textbf{Carter (initiative count 18):} Carter fires at Jaffa \#2 again, this time with two standard half action attacks. The Jaffa is still between 1 and 2 range increments away, so Carter suffers a -2 penalty for range.
+
+Carter's first attack roll is a 3, which is increased by her attack bonus to 4, then reduced to 2 by her penalties---a miss.
+
+Her second attack roll is a 19, a threat. She spends 1 action die to activate the threat as a critical hit, and since the Jaffa is a standard NPC, he's immediately reduced to 0 wounds, and falls unconscious (if he was a special NPC, the attack's damage would have reduced his wound points directly and his initiative count would have been reduced by 5).
+
+Carter's ammunition is reduced from 47 to 45.
+
+\textbf{Adra'c (initiative count 12):} Adra'c uses his bonus 5-ft. step to move behind a pillar in the entry hall, then uses one full action to fire his staff weapon at Teal'c, who is within the weapon's first range increment (no attack penalty for range). Teal'c benefits from one-quarter cover, however, for the rubble behind which he's crouched. This grants Teal'c a +2 cover Defense bonus, boosting his Defense up to 17.
+
+His attack roll is a 13, which is increased by his attack bonus to 18---enough to hit against Teal'c's increased Defense. He rolls 6d6 for damage, scoring a 6, 6, 4, 4, 4, and 3, for a damage result of 27! This reduces Teal'c's vitality from 90 to 63.
+
+Adra'c's initiative count is reduced from 12 to 10 for firing a tactical weapon, and his ammunition is reduced from 20 to 19.
+
+\textbf{Teal'c (initiative count 10):} Teal'c fires back at Adra'c, who is within the weapon's first range increment (no attack penalty for range). Since Adra'c just moved behind a pillar, however, he benefits from one-half cover, which grants him a +4 cover Defense bonus, boosting his Defense up to 15.
+
+His attack roll is a 10, which is increased by his attack bonus to 16---enough to hit against Adra'c's increased Defense. He rolls 6d6 for damage, scoring a 6, 6, 5, 4, 4, and 4, for a damage result of 29! Adra'c's 5 points of damage reduction are subtracted from this result, and the remaining 24 points of damage reduces Adra'c's vitality from 85 to 61.
+
+Teal'c's initiative count is reduced from 10 to 8 for firing a tactical weapon, and his ammunition is reduced from 19 to 18.
+
+\textbf{Jaffa \#s 3-6 (initiative count 9):} Jaffa \#s 3 and 4 take one standard half action move to close the gap with the SG team from 40 ft. to 20 ft. and then take one standard half action attack to fire on them. Jaffa \#3 fires on O'Neill and Jaffa \#4 fires on Carter. In both cases, the SG team members are between 1 and 2 range increments away, so the Jaffa suffer a -2 penalty for range. Further, both O'Neill and Carter benefit from three-quarters cover behind the archway. This grants each of them a +7 cover Defense bonus, boosting O'Neill's Defense up to 21 and Carter's Defense up to 22.
+
+Jaffa \#3's attack roll is a 15, which is increased by his attack bonus to 17, then reduced to 15 by his range penalty---not even close to O'Neill's Defense.
+
+Jaffa \#4's attack roll is a 19, which is increased by his attack bonus to 21, then reduced to 19 by his range penalty---close to Carter's Defense, but not enough to hit.
+
+Jaffa \#s 3 and 4's ammunitions are each reduced from 50 to 49.
+
+Jaffa \#s 5 and 6 use their bonus 5-ft. steps to approach the SG team and then each fires twice on Teal'c, who is also between 3 and 4 range increments away (-6 penalty for range), but who only benefits from one-quarter cover as described earlier.
+
+Jaffa \#5's first attack roll is a 17, which is increased by his attack bonus to 19, then reduced to 13 by his range penalty---4 short of what he needs to hit Teal'c. The GM spends 1 action die to increase the Jaffa's attack roll by the die's result of 3 (to 20, for a total attack check result of 16)---still not enough. The GM spends a second action die to increase the attack roll by the die's result of 5 (to 25, for a total attack check result of 21)---a hit. The Jaffa rolls 3d6 for damage, scoring a 6, 3, and 3, for a damage result of 12. This reduces Teal'c's vitality from 63 to 51. Since zats possess the zat takedown quality (see \hyperref[quality:TD]{Takedown}), Teal'c must also immediately make a Fortitude save against a DC of 12 or be knocked prone and become unconscious for 4d10 rounds. He rolls a 15, which is increased to 23 by his total Fort save bonus (including his Constitution bonus and his class Fort bonus)---enough to shrug off the attack.
+
+Jaffa \#5's second attack roll is a 16, which is increased by his attack bonus to 18, then reduced to 12 by his range penalty---not enough to hit Teal'c.
+
+Jaffa \#6's first attack roll is a 3, which is increased by his attack bonus to 5, then reduced to -1 by his range penalty---another wild shot.
+
+Jaffa \#6's second attack roll is a 12, which is increased by his attack bonus to 14, then reduced to 8 by his range penalty---not enough to hit Teal'c.
+
+Jaffa \#s 5 and 6's ammunitions are each reduced from 50 to 48.
+
+\textbf{Jaffa \#1 (initiative count 4):} Following the other Jaffas' lead (yet a little slow on the uptake since O'Neill's attack on him earlier during this round), Jaffa \#1 also takes one standard half action move to approach the SG team and then takes one standard half action attack to fire on O'Neill. The range penalty and cover modifiers described under Jaffa \#3-4 apply here as well.
+
+The Jaffa's attack roll is a 4, which is increased by his attack bonus to 16, then reduced to 4 by his range penalty---an extreme miss. The Jaffa is likely still reeling from O'Neill's attack.
+
+Jaffa \#1's ammunition is reduced from 50 to 49.
+
+One Jaffa falls to gunfire as Teal'c and the Jaffa commander land near hits that explode into showers of debris and stone fragments, clouding the battlefield! ``Now would be a good time to find a cellar or something, Daniel...,'' O'Neill quips over his shoulder...
+
+\oldsubsubsection*{Round 2}\phantomsection\label{cmb:round2}
+\textbf{Daniel (initiative count 33):} Daniel completes his \linkskill{Search} and makes his skill check, rolling a 9, for a total of 19---not enough to succeed against the GM's secret DC. Daniel's out of action dice, but Carter is sure that he's missing something, and uses her generous class ability to increase his roll by the die's result of 2 (to 11, for a total skill check result of 21)---enough to beat the GM's secret DC of 20. Daniel spots a ring transportation device carefully concealed in the chamber's floor, surrounded by inscriptions he doesn't immediately recognize. He takes a free action to call out ``Get back here, guys! I think I've found our way out.''
+
+\textbf{O'Neill (initiative count 23):} O'Neill performs a standard half action attack against Jaffa \#1, who is now within 1 range increment, close enough to inflict no range penalty and let O'Neill benefit from his \linkfeat{Point Blank Shot} feat. His attack roll is a 14, which is increased by his attack bonus to 20 and then to 21 for his \linkfeat{Point Blank Shot} feat and finally to 24 for his aim and brace bonuses---enough to hit against the Jaffa's Defense of 10. He rolls 1d10+1 for damage, scoring a 9. This reduces the Jaffa's vitality from 7 to -2, causing him to collapse and start dying.
+
+O'Neill then performs a narrow burst attack against Jaffa \#3, who is also now within 1 range increment. O'Neill retains his brace bonus (as he hasn't moved or upset his weapon), but loses his aim bonus because he's changed targets. His attack roll is a 13, which is increased by his attack bonus to 19 and then to 20 for his \linkfeat{Point Blank Shot} feat and finally to 22 for his brace bonus, then reduced to 19 by his narrow burst penalty---enough to hit against the Jaffa's Defense of 10. He rolls 1d10+1 for damage, scoring a 11, which is increased to 13 for the narrow burst and to 14 for \linkfeat{Point Blank Shot}. This reduces the Jaffa's vitality from 14 to 0. The Jaffa immediately becomes fatigued and suffers the effects described under O'Neill's attacks during Round 1. The Jaffa makes his Fortitude save and rolls a 4, which is increased to 9 by his total Fort save bonus (including his Constitution bonus and his class Fort bonus)---a failure. The GM rolls 1d6 to determine the number of rounds the Jaffa will be stunned and scores a 3.
+
+O'Neill's ammunition is reduced from 44 to 40.
+
+\textbf{Carter (initiative count 18):} Carter uses her bonus 5-ft. step to move toward Daniel and the ring transporter. She then targets Adra'c with suppressive fire. As Adra'c already benefits from one-quarter cover, Carter won't receive a single attack against him, but she does inflict a -4 penalty with all attack and skill checks upon the Jaffa commander until the start of her initiative count during the following round.
+
+Carter's ammunition is reduced from 45 to 40.
+
+\textbf{Adra'c (initiative count 10):} Adra'c fires his staff weapon at Teal'c regardless of Carter's suppressive fire. Range and cover are unchanged since Adra'c's attack during Round 1.
+
+His attack roll is a 14, which is increased by his attack bonus to 19, then reduced to 15 by Carter's suppressive fire---2 shy of Teal'c's increased Defense. Because Adra'c's attack would have hit if not for Teal'c's cover, the attack hits the cover. The GM rules that the rubble has a hardness of 8, but only has 15 wound points. Adra'c rolls 6d6 for damage, scoring a 6, 6, 5, 3, 3, and 1, for a damage result of 24! The rubble's 8 points of hardness are subtracted from this result, and the remaining 16 points of damage reduces the rubble's wound points from 15 to -1, destroying it. Teal'c loses his cover.
+
+Adra'c's initiative count is reduced from 10 to 7 (-2 for firing a tactical weapon and -1 for being targeted by suppressive fire), and his ammunition is reduced from 19 to 18.
+
+\textbf{Jaffa \#s 3-6 (initiative count 9):} Jaffa \#3 is stunned and loses his chance to act during this round. The number of rounds he's stunned is reduced from 3 to 2.
+
+Jaffa \#4 uses his bonus 5-ft. step to crowd into the chamber (any movement deeper into the chamber would force him into melee combat with either O'Neill or Carter). Jaffa \#4's new location circumnavigates O'Neill's and Carter's cover, however.
+
+Thereafter, Jaffa \#4 performs a standard half action attack against Carter, who is now within 1 range increment, close enough to inflict no range penalty. His attack roll is a 7, which is increased by his attack bonus to 9---not enough to hit against Carter's Defense of 10 (even without the cover Defense Bonus).
+
+Finally, Jaffa \#4 performs a standard half action attack against O'Neill, who is also now within 1 range increment. His attack roll is a 13, which is increased by his attack bonus to 15---a hit. The GM rolls 3d6 for damage, scoring a 14, and spends his last action die to increase this by the die's result of 7 (for a total damage result of 21). O'Neill's 4 points of damage reduction are subtracted from this result, and the remaining 17 points of damage reduces O'Neill's vitality from 53 to 36. O'Neill must also immediately make a Fortitude save against a DC of 17 or be knocked prone and become unconscious for 4d10 rounds. Herolls a 3, which is increased to 9 by his total Fort save bonus (including his Constitution bonus and his class Fort bonus)---less than he needs. The GM rolls 4d10 and scores an 18---O'Neill will be unconscious for 18 rounds (just under 2 minutes).
+
+Jaffa \#4's ammunition is reduced from 49 to 47.
+
+Jaffa \#s 5 and 6 take one standard half action move to approach the chamber, closing to 10 ft. from the team's position. Then Jaffa \#5 takes one standard half action attack to fire on Teal'c and Jaffa \#6 uses his second half action to fire on Carter. In both cases, the SG team members are now 10 ft. away---within 1 range increment (no penalty for range). Teal'c has lost his cover (Defense 15), but Carter still benefits from three-quarters cover (Defense 18).
+
+Jaffa \#5's attack roll is a 12, which is increased by his attack bonus to 14---not enough to hit Teal'c.
+
+Jaffa \#6's attack roll is a 4, which is increased by his attack bonus to 6---not enough to hit Carter.
+
+Jaffa \#s 5 and 6's ammunitions are each reduced from 48 to 47.
+
+\textbf{Teal'c (initiative count 8):} Hoping that he can thin the enemy's ranks to reduce enemy fire as the team makes its escape, Teal'c fires on Jaffa \#4, one of 3 Jaffa still standing. The Jaffa is within 1 range increment, close enough to inflict no range penalty.
+
+His attack roll is a1, however---an error. The GM spends 1 action die to activate the error as a critical miss, and Teal'c's staff weapon fails to fire.
+
+Teal'c's initiative count is reduced from 8 to 6 for firing a tactical weapon, but his ammunition remains at 18 (as no shot was fired).
+
+\textbf{Jaffa \#1 (initiative count 0):} At the end of Round 2, Jaffa \#1---who is dying--- rolls \%, scoring a 74. As this is not equal to or less than his Constitution score, his wound points are reduced from -2 to -3.
+
+\textbf{Jaffa \#s 7-12 (out of combat):} The GM rules that the remaining 6 Jaffa arrive at the far end of the hall at the end of this round. Because they're joining the combat rather than being overtaken by it, they do not enter the combat flat-footed.
+
+Brushing away a concealing layer of sand, Daniel discovers a ring platform. His pulse spikes and he rises to call out, ``Get back here, guys! I think I've found our way out.'' But as the field of battle comes into view over the intervening rubble, his blood runs cold. Col. O'Neill lies still on the chamber floor...
+
+\oldsubsubsection*{Round 3}\phantomsection\label{cmb:round3}
+The GM makes an initiative count for Jaffa \#s 7-12, who score a count of 19.
+
+\textbf{Daniel (initiative count 33):} Knowing that things are getting desperate, and finding the transporter's common activation trigger missing, Daniel presses for 1 extra action, reducing his initiative count from 33 to 13. He uses the extra half action to make the \linkskill{Xeno-Languages} check (DC 15) required to read the inscription surrounding the rings. He rolls a 12, which is increased by his skill bonus to 17---a success. Daniel deciphers the inscription, which explains an alternate trigger method.
+
+\textbf{O'Neill (initiative count 23):} O'Neill is unconscious and loses his chance to act during this round. The number of rounds he's unconscious is reduced from 18 to 17.
+
+\textbf{Jaffa \#s 7-12 (initiative count 19):} The newly arrived Jaffa take one standard move action to rush toward the chamber, but their entry past Jaffa \#4 is blocked by Carter and Teal'c. Jaffa \#s 7-9 each perform one standard half action attack against Teal'c, while Jaffa \#s 10-12 each perform one standard half action attack against Carter. In all cases, the targets are within 1 range increment (no range penalty). All their attack check results are below 19---none high enough to hit Teal'c's increased Defense.
+
+Jaffa \#s 7-12's ammunitions are each reduced from 50 to 49.
+
+\textbf{Carter (initiative count 18):} Carter takes one standard move action to pull back from the archway, arriving at Daniel's side, takes a regroup action, increasing her initiative count from 18 to 23.
+
+\textbf{Daniel (initiative count 13):} Jackson takes his standard actions for the round. He spends one full action providing cover fire for Teal'c, granting him a +4 dodge bonus to Defense until the start of initiative count 13 during the following round.
+
+Daniel's ammunition is reduced from 50 to 45.
+
+\textbf{Jaffa \#s 3-6 (initiative count 9):} Jaffa \#3 is stunned and loses his chance to act during this round. The number of rounds he's stunned is reduced from 2 to 1.
+
+Jaffa \#s 4-6 perform two standard half action attacks each, all targeting Teal'c, who is within 1 range increment (no range penalty). All their attack check results are below 19---none high enough to hit Teal'c's increased Defense---except for one, which scores an attack check of 20. The GM rolls 3d6 for damage, scoring a 12, reducing Teal'c's vitality from 51 to 39. Teal'c immediately makes a Fortitude save (DC 12), rolling a 7, which is increased to 16 by his total Fort save bonus (including his Constitution bonus and his class Fort bonus)---he manages to keep going despite the zat's effects.
+
+Jaffa \#s 4-6's ammunitions are each reduced from 47 to 45.
+
+\textbf{Adra'c (initiative count 7):} Despite his troops' presence between he and Teal'c, Adra'c uses his bonus 5-ft. step to move out into the corridor and fires on the shol'va. The GM determines that the intervening Jaffa constitute three-quarters cover, which increases Teal'c's Defense from 19 to 26.
+
+His attack roll is a 16, which is increased by his attack bonus to 21---not enough to hit Teal'c's increased Defense, but within the range required to hit one of his Jaffa troops (19-25). The GM rolls 1d10, ignoring results of 10, to randomly determine which of the Jaffa is hit (\#4-12). He rolls a 7, indicating that Jaffa \#10 is hit. Adra'c rolls 6d6 for damage, scoring a 6, 6, 6, 6, 4, and 1, for a damage result of 29! This reduces the Jaffa's vitality from 14 to 0, with the remaining 15 points of damage reducing his wounds from 14 to -4, causing him to collapse and start dying.
+
+Adra'c's initiative count is reduced from 7 to 5 for firing a tactical weapon, and his ammunition is reduced from 18 to 17.
+
+\textbf{Teal'c (initiative count 6):} Teal'c drops his malfunctioning staff with one free action, then moves to a square adjacent to O'Neill's with one half action, and finally picks O'Neill up with one half action.
+
+\textbf{Jaffa 1 (initiative count 0):} At the end of Round 3, Jaffa \#1---who is still dying---rolls \%, scoring a 9. This is less than his Constitution score, and he stabilizes at -3 wound points (though he remains unconscious).
+
+Daniel's eyes race across the inscription, desperately searching for that key character that will unlock its meaning, and as the gunfire behind him gives way entirely to staff weapon and zat gun blasts... he finds it! He rises once again, raises his weapon, and unleashes a spray of cover fire across the front end of the chamber as Teal'c---casting his weapon aside---slides to O'Neill's side and lifts him over his shoulder...
+
+\oldsubsubsection*{Round 4}\phantomsection\label{cmb:round4}
+\textbf{Carter (initiative count 23, Dexterity 14):} Carter targets Adra'c with suppressive fire again. Adra'c no longer benefits from one-quarter cover, so Carter will receive a single attack against him unless he gains at least one-quarter cover before the start of her initiative count during the following round.
+
+Carter's ammunition is reduced from 40 to 35.
+
+\textbf{O'Neill (initiative count 23, Dexterity 13):} O'Neill is unconscious and loses his chance to act during this round. The number of rounds he's unconscious is reduced from 17 to 16.
+
+\textbf{Jaffa \#s 7-9 and 11-12 (initiative count 19):} No longer blocked from entering the chamber, all these Jaffa take one standard half action move to enter and spread out, \#s 7-9 on one side and \#s 11-12 on the other. Then Jaffa \#7 performs one standard half action attack, targeting Daniel, Jaffa \#s 8-9 perform one standard half action attack each, targeting Teal'c, and Jaffa \#s 11-12 perform one standard half action attack each, targeting Carter. In all cases, the targets are between 1 and 2 range increments away (-2 range penalty). None of their attack check results are high enough to hit.
+
+Jaffa \#s 7-9 and 11-12's ammunitions are each reduced from 49 to 48.
+
+\textbf{Daniel (initiative count 13):} Daniel is ready to activate the rings, but Teal'c isn't there yet, so he takes a delay action to reduce his initiative count by 1. He can delay up to 11 more times.
+
+\textbf{Daniel (initiative count 12):} Daniel reduces his initiative count by 1 (10 delays remaining).
+
+\textbf{Daniel (initiative count 11):} Daniel reduces his initiative count by 1 (9 delays remaining).
+
+\textbf{Daniel (initiative count 10):} Daniel reduces his initiative count by 1 (8 delays remaining).
+
+\textbf{Daniel (initiative count 9, delay action):} Daniel reduces his initiative count by 1 (7 delays remaining).
+
+\textbf{Jaffa \#s 3-6 (initiative count 9):} The number of rounds Jaffa \#3 is stunned is reduced from 1 to 0. He begins to stir. Next round, he will be able to act (though he must rise from being prone).
+
+Meanwhile, following the others, Jaffa \#s 4-6 each take one standard half action move to enter and take up strategic positions within the chamber. Then each performs one standard half action attack, all targeting Teal'c, who is now between 1 and 2 range increments away (-2 range penalty). None of their attack check results are high enough to hit Teal'c's Defense of 15.
+
+Jaffa \#s 4-6's ammunitions are each reduced from 45 to 44.
+
+\textbf{Daniel (initiative count 8):} Daniel reduces his initiative count by 1 (6 delays remaining).
+
+\textbf{Daniel (initiative count 7):} Daniel reduces his initiative count by 1 (5 delays remaining).
+
+\textbf{Daniel (initiative count 6, delay action):} Daniel reduces his initiative count by 1 (4 delays remaining).
+
+\textbf{Teal'c (initiative count 6):} Teal'c takes two standard half action moves (each reduced to 20 ft. because he's carrying a heavy load) and enters the ring platform.
+
+\textbf{Daniel (initiative count 5, delay action):} Daniel finally acts---before all others during initiative count 5. He takes one half action to activate the ring transporter, then regroups, increasing his initiative count from 5 to 10.
+
+The rings drop from the ceiling, granting each SG team member one-half cover against attacks made by the Jaffa, and vice-versa. Because of this cover, Carter loses her suppressive fire single attack against Adra'c.
+
+\textbf{Adra'c (initiative count 5):} Adra'c fires at Teal'c one last time. His attack roll is a 17, which is increased by his attack bonus to 22---not enough to hit Teal'c's increased Defense of 19 (+4 for cover from the rings), but within the range required to hit the rings (20-23). Knowing that even a blast from a staff weapon will be largely ineffective against a ring transporter, the GM rules that the blast is harmlessly absorbed and doesn't bother to roll damage.
+
+Adra'c's initiative count is reduced from 5 to 3 for firing a tactical weapon, and his ammunition is reduced from 17 to 16.
+
+Jaffa \#10 (initiative count 0); At the end of Round 4, Jaffa \#10---who is dying---rolls \%, scoring a 79. As this is not equal to or less than his Constitution score, his wound points are reduced from -1 to -2.
+
+As Teal'c reaches the platform with O'Neill in tow and Daniel activates the transporter, the corridor clears, its occupants pouring out into the chamber around the SG explorers. With a metallic hum, the rings drop out of the ceiling and the familiar, momentary disorientation sweeps over the team. Through the rings, they spot Adra'c---his line of fire now clear---raising his staff weapon for one last attack.
+
+``You know what they say about the frying pan,'' Daniel mutters as the staff weapon's plasma blends with the flash of the transporter.
+
+``No,'' Teal'c replies, his tone characteristically dry. ``What does this situation have to do with cooking?''

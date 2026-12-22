@@ -18,51 +18,17 @@ After centuries of service to the System Lords, the Jaffa have developed a uniqu
 
 \end{multicols}
 
-\begin{table}[htb]
-\rowcolors{1}{white}{stargateblue}
-\raggedright
-\begin{tabular}{l c}
-\textbf{Class Skill} & \textbf{Key Ability}\\
-
-Balance & Dex\\
-Climb & Str\\
-Concentration & Wis\\
-Craft & Int\\
-Escape Artist & Dex\\
-First Aid & Wis\\
-Hide & Dex\\
-Intimidate & Str/Cha\\
-Jump & Dex\\
-Move Silently & Dex\\
-Pilot & Dex\\
-Sport & Str/Dex\\
-Spot & Wis\\
-Survival & Wis\\
-Tumble & Dex\\
-
-\multicolumn{2}{l}{\cellcolor{white}}\\
-\multicolumn{2}{l}{\cellcolor{white}\textbf{Skills/Level:} 4 + Intelligence Bonus}\\
-\end{tabular}
-\end{table}
-
-\pagebreak
 
 \goodbab{}
 \goodfor{}
 \poorref{}
 \goodwil{}
-\gooddefb{}
+\modedefb{}
 \poorinit{}
 \poorgear{}
 \moderes{}
 
-\begin{table}[ht]
-\caption{The \currentclassname}
-\begin{adjustbox}{width=\columnwidth,center}
-\rowcolors{1}{white}{stargateblue}
-\begin{tabular}{l c c c c c c c c l}
-
-\textbf{Level} & \textbf{BAB} & \textbf{Fort} & \textbf{Reflex} & \textbf{Will} & \textbf{Defense} & \textbf{Initiative} & \textbf{Gear Picks} & \textbf{Res Pts} & \textbf{Special}\\
+\begin{baseclasstable}
 \levelone{Starting Feats, Enforcer (Basic), Unbreakable \textsuperscript{*}}
 \leveltwo{Soak 1/Session}
 \levelthree{Toughness}
@@ -83,30 +49,45 @@ Tumble & Dex\\
 \leveleighteen{Enforcer (Perfect)}
 \levelnineteen{Soak 3/Session, Toughness}
 \leveltwenty{Bonus Feat, Superior Conditioning}
+\end{baseclasstable}
 
-\multicolumn{10}{l}{\cellcolor{white}}\\
-\multicolumn{10}{l}{\cellcolor{white}\textbf{\textsuperscript{*} Core Ability} - A character only ever gains the core abilities of the first base dass and the first prestige class he chooses.}\\
-\end{tabular}
-\end{adjustbox}
-\end{table}
-
+% keep Class Features and the skills table on the same page
+\needspace{20\baselineskip}
 \classfeatures
 
+\classskills{
+\linkskill{Balance} & Dex\\
+\linkskill{Climb} & Str\\
+\linkskill{Concentration} & Wis\\
+\linkskill{Craft} & Int\\
+\linkskill{Escape Artist} & Dex\\
+\linkskill{First Aid} & Wis\\
+\linkskill{Hide} & Dex\\
+\linkskill{Intimidate} & Str/Cha\\
+\linkskill{Jump} & Dex\\
+\linkskill{Move Silently} & Dex\\
+\linkskill{Pilot} & Dex\\
+\linkskill{Sport} & Str/Dex\\
+\linkskill{Spot} & Wis\\
+\linkskill{Survival} & Wis\\
+\linkskill{Tumble} & Dex\\
+\skillsperlevel{4 + Intelligence Bonus}
+}
 \textbf{Starting Feats:} The Guardian begins play with the following feats:
 
-Armor Group Proficiency (Light)
+\linkfeat{Armor Group Proficiency} (Light)
 
-Armor Group Proficiency (Medium)
+\linkfeat{Armor Group Proficiency} (Medium)
 
-Armor Group Proficiency (Heavy)
+\linkfeat{Armor Group Proficiency} (Heavy)
 
-Weapon Group Proficiency (Hurled)
+\linkfeat{Weapon Group Proficiency} (Hurled)
 
-Weapon Group Proficiency (Melee)
+\linkfeat{Weapon Group Proficiency} (Melee)
 
-Weapon Group Proficiency (Handgun)
+\linkfeat{Weapon Group Proficiency} (Handgun)
 
-Weapon Group Proficiency (Rifle)
+\linkfeat{Weapon Group Proficiency} (Rifle)
 
 \textbf{Unbreakable:} The guardian may spend 1 action die to ignore any and all morale penalties for a number of minutes equal to ·the highest face on his current action dice type (for example, spending 1d6 in this fashion grants immunity for 6 minutes).
 Further, the guardian may spend his action dice to increase the result of any saving throw to resist fear made by an ally or teammate within verbal or visual contact.
@@ -114,13 +95,13 @@ Further, the guardian may spend his action dice to increase the result of any sa
 \vspace*{5pt}
 \tagline{\textbf{This is the \currentclassname's core ability.}}
 
-\textbf{Enforcer:} The guardians have long served the Goa'uld as enforcers, controlling occupied worlds through fear and oppression. At 1sst level, the guardian gains a virtual basic skill feat called "Enforcer." This feat grants a + 2 bonus with Concentration and Intimidation checks, and increases the guardian's threat range with these skills to 19-20.
+\textbf{Enforcer:} The guardians have long served the Goa'uld as enforcers, controlling occupied worlds through fear and oppression. At 1st level, the guardian gains a virtual basic skill feat called "Enforcer." This feat grants a + 2 bonus with \linkskill{Concentration} and Intimidation checks, and increases the guardian's threat range with these skills to 19-20.
 
-At 6th level, the guardian gains the Advanced Skill Mastery feat for his Enforcer feat.
+At 6th level, the guardian gains the \linkfeat{Advanced Skill Mastery} feat for his Enforcer feat.
 
-At 12th level, the guardian gains the Grand Skill Mastery feat for his Enforcer feat.
+At 12th level, the guardian gains the \linkfeat{Grand Skill Mastery} feat for his Enforcer feat.
 
-Finally, at 18th level, the guardian gains the Perfect Skill Mastery feat for his Enforcer feat.
+Finally, at 18th level, the guardian gains the \linkfeat{Perfect Skill Mastery} feat for his Enforcer feat.
 
 All prerequisites for these feats - including minimum character level - are waived.
 
@@ -128,9 +109,9 @@ All prerequisites for these feats - including minimum character level - are waiv
 
 The guardian may use this ability up to twice per session at 11th level and up to three times per session at 19th level. This ability may not be used more than once during any one round.
 
-lf the guardian also possesses this ability from levels gained with another class (such as Prime), the number of uses per session stack, but the ability may still not be used more than once during any one round.
+If the guardian also possesses this ability from levels gained with another class (such as Prime), the number of uses per session stack, but the ability may still not be used more than once during any one round.
 
-\textbf{Toughness:} At 3rd level and for every 4 class levels gained thereafter, the guardian gains the Toughness feat.
+\textbf{Toughness:} At 3rd level and for every 4 class levels gained thereafter, the guardian gains the \linkfeat{Toughness} feat.
 
 \textbf{Bonus Feat:} At 4th level, the guardian gains 1 bonus feat from any combat tree (basic, melee, ranged, or unarmed). He must meet alI prerequisites for this feat before choosing it.
 At 8th level and for every 4 class levels gained thereafter, the guardian gains 1 additional bonus combat feat , with the same restrictions.

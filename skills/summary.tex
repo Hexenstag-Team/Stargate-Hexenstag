@@ -1,0 +1,273 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Skill Basics}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Rebuilt from the scan of the core rulebook, pages 180-185.
+
+\input{skills/skills-table}
+
+\begin{multicols}{2}
+
+This section contains rules that apply to all skills. The following section provides rules for using individual skills.
+
+\subsection{Standard Skill Checks}
+
+Skill checks are made against a set difficulty unless you're opposing or competing against someone. Typically, before you make a skill check, your Gamemaster rates the task you're attempting and assigns it a Difficulty Class (DC). DCs usually fall between 5 and 30. Then you roll 1d20 and add your skill bonus (see Skill Bonus, below). This is referred to as making a skill check.
+
+If your skill check result equals or exceeds the DC for the task you're attempting, you succeed. Otherwise, you fail.
+
+\textbf{Special Note:} A DC of 10 + the character's skill bonus results in success approximately 50\% of the time, while a DC of 5 + the character's skill bonus results in success approximately 75\% of the time.
+
+\textbf{Example 1:} Lt. Wilson tries to bypass the electronic lock securing a Goa'uld installation door. His GM decides that the lock has a fairly stubborn bypass DC of 20. The result of Lt. Wilson's \linkskill{Electronics} check must be 20 or higher for him to penetrate the base through this entry point (at least using conventional means).
+
+\textbf{Example 2:} Lt. Wilson's GM instead decides that the lock is almost impossible to open (DC 35). In this case, Lt. Wilson's \linkskill{Electronics} check must be 35 or more to bypass the installation security.
+
+\subsection{Opposed Skill Checks}
+
+When you oppose or compete against someone else with a skill, it's called an opposed skill check. Each person involved rolls 1d20, adding his appropriate skill bonuses, and the highest check result wins the competition. Equal results are considered a tie unless this provides no clear result, in which case they are re-rolled. Everybody involved in the check uses his most relevant skill.
+
+A critical success with an opposed skill check may only be beaten by a critical success with a higher check result (see Critical Successes, below).
+
+\textbf{Example 1:} Lt. Wilson and five others are racing X-301 prototypes. Each makes a \linkskill{Pilot} skill check. The participant with the highest result wins the race, the participant with the second-highest result comes in second place, the participant with the third-highest result comes in third place, and so on. If two or more of the participants' results are equal, the tied participants make it back to the X-303 at the same time.
+
+\textbf{Example 2:} Lt. Wilson tries to sneak past a Jaffa sentry. He makes a \linkskill{Move Silently} check and the sentry makes a \linkskill{Listen} check. If Lt. Wilson's result exceeds the sentry's result, he sneaks by unnoticed; otherwise, the guard hears him. In this case, since equal results produce an unclear result, a tie requires Lt. Wilson and the sentry to repeat their skill checks.
+
+When a character is forced into an opposed skill check by the actions of another character, and required to use a skill that cannot be used untrained to oppose the other character's actions, he may make the check as if the skill can be used untrained. The character still suffers the penalties associated with making an untrained skill check, as described under Untrained Checks.
+
+\subsection{Complex Skill Checks}
+
+Certain tasks are reliable in nature but require a long and variable period to complete. These occasions call for a complex skill check. This type of check comes in two parts---a DC and an interval. The DC serves the same purpose as it does for a standard skill check---it's the minimum skill check result required in order to succeed. The interval indicates when you make each skill check (each check coming at the end of one interval).
+
+What makes complex checks different is that the skill check results are cumulative. If your first skill check result doesn't equal or exceed the DC (and it usually won't due to the very high DCs of most complex skill checks), you continue to work toward that goal, making another check after a new interval elapses and adding it to your previous total to produce a progress result. You may continue to work toward the DC until the task is accomplished, you give up, or you're interrupted for a period equal to \textonehalf{} of one interval (after which you must begin again, with a progress result of 0).
+
+Threats, errors, critical successes, and critical failures affect a complex skill check in the following ways.
+
+\begin{itemize*}
+\item \phantomsection\label{pg:core:181}If you score a critical success during a standard complex skill check, your skill check result is added to the progress result (as standard) and the interval before your next skill check is reduced to \textonehalf{} (rounded up).
+\item If you score a critical success during an opposed complex skill check, your skill bonus is doubled for the purposes of calculating your current check result.
+\item If you suffer an error during a complex skill check, your skill check result is subtracted from the progress result (to a minimum progress result of 0).
+\item If you suffer a critical failure during a complex skill check, the complex skill check is canceled and all involved materials and resources are consumed,
+\end{itemize*}
+
+Unless otherwise noted in a skill check's description, a complex skill check requires dedicated attention (some complex skill checks with an interval of 1 day or more only require a specified number of hours each day be spent performing the check). This has several effects.
+
+When (actively) making a complex skill check, you're considered to be flat-footed.
+
+\begin{itemize*}
+\item If you're injured while making a complex skill check, the effort is interrupted (though you may return to it as your next action if the interval is longer than 1 round). If the interval is 1 round or less, any interruption ends the check and requires that you begin again with a progress result of 0 unless you succeed with a \linkskill{Concentration} check (DC 10 + the damage suffered).
+\end{itemize*}
+
+You may not take 10 or 20 when making a complex skill check.
+
+\textbf{Example:} Lt. Wilson---trapped on a planet where the Stargate can't dial out---builds a makeshift pen to contain several prisoners while he awaits the rescue mission. This is a complex check involving the \linkskill{Craft} (Carpentry) skill. The Gamemaster determines that the DC for this complex check is 75 and the interval is 1 day. Lt. Wilson collects wood and begins lashing it together using his militarygrade rope.
+
+After 8 hours of this (the \linkskill{Craft} skill only calls for 8 hours of work per day devoted to a complex skill check), he makes a \linkskill{Craft} (Carpentry) check, generating a result of 27. This isn't enough to successfully build the pen, so he continues for 2 more days, rolling first a 32 (for a progress result of 59) and then a 26 (for a progress result of 85).
+
+After 3 days, Lt. Wilson's progress result beats the complex skill check DC and the pen is completed.
+
+\subsection{Skill Bonus}
+
+Your skill bonus with a particular skill is:
+
+\begin{center}
+Skill rank + ability modifier + miscellaneous modifiers
+\end{center}
+
+\oldsubsubsection*{Skill Rank}
+
+Unless otherwise specified, when you make a skill check, your rank with the skill is applied to the skill check result. If you possess \textonehalf{} a rank with a skill, it's ignored for this purpose.
+
+\oldsubsubsection*{Ability Modifier}
+
+Each skill is most closely related to only one of your abilities, as shown on the Skills table. You add that ability's modifier to all skill checks made using the skill unless otherwise specified,
+
+\textbf{Example:} Climb is most heavily dependent upon a character's Strength, so Lt. Wilson adds his Strength modifier to all \linkskill{Climb} checks. If his Strength score were 17, he would adds +3 to all his \linkskill{Climb} check results,
+
+\oldsubsubsection*{Miscellaneous Modifiers}
+
+Equipment, the situation within which a skill is used, and armor check penalties are all common skill check modifiers.
+
+\subsection{Retries}
+
+Usually, you may retry failed skill checks indefinitely, Sometimes, however, a skill has consequences for failure that must be taken into account, Some skills only give you one chance at a particular task. Likewise, it's commonly useless to repeat a check after achieving success. For more information, see each skill description's Retry entry.
+
+\subsection{Untrained Checks}
+
+If the Skills table indicates that you may use a skill untrained, you may make checks with the skill even if you possess no ranks with it. You simply make the skill check as though you had a skill rank of 0. However, your error range increases by 2 (e.g. from 1 to 1--3 or 1--2 to 1--4).
+
+In order to use a skill that cannot be used untrained, you must have at least 1 full rank with it. \textonehalf{} ranks do not allow the use of a skill that requires training.
+
+\subsection{Ability Checks}
+
+Sometimes you do things that no listed skill covers, such as trying to break down a door. There's no Break Door skill, and none of the other skills are even close. In this case, the GM chooses one of your abilities to apply to the check (for this example, Strength), and you make an ability check.
+
+An ability check works just like an untrained skill check---you're considered to have a skill rank of 0. Breaking doors and other items is the most common ability check, and is covered in more detail in Chapter Ten of the core rulebook.
+
+\subsection{Conditional Modifiers}
+
+Generally speaking, your Gamemaster may apply a +2 circumstance bonus with a skill check for each favorable condition that makes it easier for you to succeed. Conversely, your GM might also apply a $-$2 circumstance penalty with a skill check for each unfavorable condition that makes it harder for you to succeed.
+
+\textbf{Example:} Lt. Wilson's climbing a cliff in a stiff wind. His GM applies a $-$2 circumstance penalty to his \linkskill{Climb} check as a result.
+
+\subsection{Time and Skill Checks}
+
+Each skill's description explains how long it takes to use the skill for various tasks.
+
+\subsection{Automatic Success/Failure}
+
+A natural 20 (an actual roll of 20 on a d20) is always a success, while a natural 1 (an actual roll of 1 on a d20) is always a failure. A natural 20 might also be a critical success, while a natural 1 might also be a critical failure (see below for details about both these outcomes).
+
+\subsection{Critical Successes}
+
+Whenever you roll a natural 20 when making a skill check (the d20 actually shows a 20), you automatically succeed and you score a threat---a potential critical success. In order to activate a threat as a critical success, you must spend 1 action die. If you choose not to do so, then your skill check is just a standard success.
+
+You may sometimes score a threat with a roll lower than 20 (usually because of a feat or special ability). Any roll lower than a 20 is not an automatic success, and if the skill check fails because its result doesn't equal or exceed the DC, then you may not activate the threat as a critical success.
+
+The effects of a critical success vary from skill to skill, and are subject to the GM's discretion, but suggestions are listed within each skill's description.
+
+\subsection{Critical Failures}
+
+Whenever you roll a natural 1 when making a skill check (the d20 actually shows a 1), you automatically fail and you score an error---a potential critical failure. In order to activate the error as a critical failure, your GM must spend 1 action die. If your GM chooses not to do so, then your skill check is just a standard failure.
+
+You may sometimes suffer an error with a roll higher than 1 (usually because you're using experimental or shoddy gear). Any roll higher than a 1 is not an automatic failure, and if the skill check succeeds because its result equals or exceeds the DC, then the GM may not activate the error as a critical failure.
+
+The effects of a critical failure vary from skill to skill, and are subject to the GM's discretion, but suggestions are listed within each skill's description.
+
+\subsection{Taking 10}
+
+If you're reasonably confident in your abilities and not under any immediate pressure or being distracted (i.e., you have ten times the amount of time you would typically spend for a skill check), you may choose to take 10. Instead of rolling 1d20 when making your skill check, you calculate it as though you'd rolled a 10. (Thus, if your skill bonus is +5 and you take 10, your result is 15.)
+
+For many simple tasks, taking 10 makes it impossible to fail, but you may not take 10 if you're being distracted or threatened (per the GM's discretion).
+
+You may not score a threat when taking 10.
+
+\subsection{Taking 20}\label{sk:taking20}
+
+If you have plenty of time (20 times the amount of time you would typically spend for a skill check), and the skill you're attempting carries no penalty for failure, then you may choose to take 20. Instead of rolling 1d20 when making your skill check, you calculate it as though you had rolled a 20. (Thus, if your skill bonus is +5 and you take 20, your result is 25.)
+
+Taking 20 multiplies the skill check's standard required time by 20 (e.g. a skill that typically takes 1 minute requires 20 minutes when you take 20).
+
+You cannot take 20 if failing the skill check carries a penalty, and you may not score a threat when taking 20.
+
+\subsection{Multitasking}
+
+Sometimes you're under pressure must complete multiple tasks at once---such as performing two computer-related tasks simultaneously, opening a lock while standing on a precarious surface, or defusing a bomb while fleeing a squad of angry Serpent Guard. In these situations, you may choose to perform up to two actions during the same time period. At least one of these two skill checks must require at least 1 full round to complete, and you mut be able to plausibly complete both tasks together, per the GM's discretion (e.g. you may not attempt two skill checks that each require both hands, nor may you drive two vehicles at once).
+
+\phantomsection\label{pg:core:183}While multitasking, you may make 1 additional half action skill check per round, albeit with numerous penalties. All skill checks you make while multitasking---including the two skill checks that prompt the use of the multitasking rules---suffer a -10 penalty, and their error ranges are increased by 3 each (e.g, an error range of 1 becomes 1-4). Further, if you score a threat with any skill check made while multitasking, you must spend 1 additional action die to activate the critical success.
+
+Characters with a strong ability to focus are usually more adept at multitasking; for every 2 ranks you possess in the \linkskill{Concentration} skill, the multitasking skill check penalty is reduced by 1 (to a minimum penalty of -5).
+
+\subsection{Cooperation Checks}
+
+If multiple characters work together to perform one task, one or more cooperation checks are called for. One character among those performing the task must be chosen as the leader of the attempt. All others make a cooperation check---a skill check to complete the task with a DC of 10 (no one involved may take 10 or take 20 with this check),
+
+For every assistant who succeeds with his cooperation check, the leader gains a +2 cooperation bonus with his skill check to complete the task. The success or failure of the leader's check determines whether the overall effort succeeds or not.
+
+Often, the GM may limit the number of assistants who can help with one skill check, since after a certain point they just get in each other's way (for example, the GM might rule that only 3 or 4 people can attempt to break down 1 door). See \hyperref[cmb:diagonalmovementanddistancethe510rule]{Diagonal Movement and Distance (the ``5/10 Rule'')} for Aupporting rules concerning the number of characters who can occupy a given apace,
+
+\subsection{Skill Synergy}
+
+When you possess two skills that work well together, such as \linkskill{Jump} and Tumble, your knowledge of one may assist you when you make skill checks with the other. In general, when you possess 5 or more ranks with one related skill, you gain a +2 synergy bonus with skill checks made using another related skill. Common synergy bonuses are noted in each skill description.
+
+Synergy bonuses do not stack, so only the best synergy bonus applies to a skill check (see Stacking Bonuses, below).
+
+\subsection{Action Dice and Skill Use}
+
+You may spend action dice to increase most die rolls and activate critical successes or opponent critical failures (see Critical Successes and Critical Failures, above).
+
+\oldsubsubsection*{Increase a Skill Check}
+
+You may spend one or more action die after any skill check to increase your skill check result. You may declare that you're doing so after your standard skill check result is determined, but you must declare that you're doing so before the GM determines the outcome of the Skill check.
+
+\textbf{Example:} Lt. Wilson makes a \linkskill{Climb} check to scale a wall. He knows his DC is 15 and his skill check result is 12. He knows his skill check is a failure, but he does not know how that failure will play out (save the information provided in the skill description)---the GM has yet to describe the outcome in play. If Lt. Wilson wants to spend 1 or more action dice to increase his skill check result, he must do so before the GM describes this outcome.
+
+For each action die you spend in this fashion, you roll 1 action die of the type determined by your character level (see \hyperref[sec:Action Dice]{Action Dice} and below). If you roll the highest number possible on the die (such as a-6 on a d6), the action die ``explodes'' and you re-roll the die, adding the second number you roll to the previous result.
+
+The total value of the action die is added to your skill check result.
+
+You may continue to spend action dice to increase a skill check result so long as you possess action dice to spend. You may spend 1 action die and inspect the modified skill check result before you spend another action die to increase the result, but you must spend all action dice to increase the skill check result before the GM describes the outcome, as discussed above.
+
+\begin{coltable}{Action Dice}{>{\centering\arraybackslash}X>{\centering\arraybackslash}X}
+\textbf{Level} & \textbf{Action Dice}\\
+1--5 & 3 (d4)\\
+6--10 & 4 (d6)\\
+11--15 & 5 (d8)\\
+16--20 & 6 (d10)\\
+\end{coltable}
+
+\begin{sidebox}{Stacking Bonuses}
+There are a lot of bonuses in Stargate, but all of them fall into one of two categories---named bonuses and unnamed bonuses. The category of bonus determines whether it stacks with other bonuses---that is, whether the bonuses are added together before they're applied to your attack check, skill check, statistic, etc.
+
+\textbf{Named Bonuses}
+
+When you benefit from more than one named bonus of the same type (armor, circumstance, synergy, etc.), only the best of the bonuses with the same name applies.
+
+\textbf{Example:} Lt. Wilson gains a +1 armor bonus from a feat, and later gains a +2 armor bonus froma piece of gear. His Defense is increased only by the superior bonus granted by his gear.
+
+Further, like-named bonuses gained from the same source (such as two or more armor bonuses gained from wearing protective gear) do not stack with one another.
+
+If two like-named or same-source bonuses with time limits affect you at the same time, the best of the bonuses apply until its duration ends, after which the best of the bonuses with duration remaining takes its place. This process continues until no bonuses with durations remain.
+
+\textbf{Example:} Lt. Wilson is attacked by ranged fire in moderate darkness (which grants him a +1 concealment bonus) while inside a dense fog bank (which grants him a+6 concealment bonus). He benefits from the +6 bonus until the fog lifts. If, when the fog lifts and the lighting conditions persist (and no other conditions apply that grants higher concealment bonuses), then the +1 bonus replaces the +6 bonus.
+
+\textbf{Unnamed Bonuses}
+
+Unnamed bonuses stack with all other bonuses all the time, unless otherwise stated in their description.
+
+Circumstance and dodge bonuses always stack, unless otherwise noted.
+\end{sidebox}
+
+\subsection{Activating Critical Successes}
+
+When you score a threat, you may spend 1 action die to activate the threat as a critical success. The effects of a critical success vary depending on the skill used and the current circumstances. Because of this, your GM must ultimately decide upon the effects of each critical success, but suggestions are provided within each skill description.
+
+In some cases, your GM may decide that a critical success has no effect. In that case, you get your action die back, if you spent one.
+
+\subsection{Key to Skill Descriptions}
+
+All skill descriptions follow this format.
+
+\oldsubsubsection*{Skill Name (Key Ability; Armor Check Penalty; Disposition; Focus; Trained Only)}
+
+The skill name line includes the following information.
+
+\textbf{Key Ability:} Unless otherwise specified within the skill description or another rule, this ability's modifier is always applied to checks made using this skill (skill uses that rely upon unusual ability modifiers are usually broken oft into separate skill descriptions, combat actions, and the like).
+
+\textbf{Armor Check Penalty:} When this tag is included in a skill description's header line, you suffer the highest armor check penalty listed for any armor you wear when making the skill check (see \hyperref[sec:Weapon Basics]{Weapon Basics} for more about armor check penalties).
+
+\textbf{Disposition:} When this tag is included in a skill description's header line, one or more uses of the skill may be affected by the target's disposition toward you (see page \hyperref[pg:core:420]{\pageref*{pg:core:420}}).
+
+\textbf{Focus:} When this tag is included in a skill description's header line, each rank acquired with the skill must be dedicated to one focused category of use for the skill. For instance, the \linkskill{Sport} skill is a focus skill for which each rank acquired must be dedicated to a separate sport activity, such as Basketball, Football, or Jai Alai (age Focused Skills, \linkskill{Balance}).
+
+\textbf{Trained Only:} When this tag is included in a skill description's header line, then you must possess at least 1 rank with the skill in order to attempt skill checks using it unless the GM grants you special approval (see Untrained Check, \hyperref[sec:Skill Basics]{Skill Basics}).
+
+Additionally, most skill descriptions include the following sections, Most skill descriptions contain more than one set of the following entries, each set describing a separate use for the skill.
+
+\textbf{Check (Time, Complex, Secret DC/Result, Bribe, Kit, Kit Only):} This section describes the skill's uses in play, the conditions under which each use may be undertaken, the time required for each of these uses, and the DC and modifiers for each use. All checks are named for clarity, as éach skill description commonly includes multiple skill uses, each a different skill check.
+
+When the ``Complex'' trait is included here, the check is handled using the complex skill check rules (see Complex Skill Checks, above). This trait is immediately followed by the complex skill check's interval.
+
+When the ``Secret'' trait is included here, it's recommended (though not required) that the GM keep the skill check's DC and/or result a secret. Unless the check's result is kept secret, the GM simply asks you if you're content with your skill check result---Le. whether you want to spend any action dice to increase the result---before announcing the outcome. This option is best utilized when it's reasonable that you won't immediately know whether you've succeeded (as in the case when estimating the value of something, or convincing a third party of something).
+
+When the ``Bribe'' trait is included here, a bribe may facilitate the check (see Bureaucracy).
+
+When the ``Kit'' trait is included here, one or more kits and/or tools are required to perform the check properly.
+
+Unless otherwise specified, attempting the skill check without the appropriate items increases the error range by 1, and imposes a -4 circumstance penalty to the check result.
+
+\phantomsection\label{pg:core:185}When the ``Kit Only'' trait is included here, the skill check may not be attempted without the proper tools. All required tools are included in the check description.
+
+\textbf{Retry:} This entry describes the conditions under which you may retry the skill check.
+
+\textbf{Threat:} This entry describes special results that may be achieved simply by scoring a threat when making the skill check. All threat effects are subject to GM approval.
+
+\textbf{Critical Success:} This entry describes some possible effects that may be applied by activating a critical success when making the skill check.
+
+\textbf{Error:} This entry describes special results that may be achieved by scoring an error when making the skill check: All error effects are subject to GM approval.
+
+\textbf{Critical Failure:} This entry describes some possible effects that may be applied by activating a critical failure when making the skill check.
+
+\textbf{Normal:} This entry describes rules that the skill check bends or breaks, for the purposes of comparison.
+
+\textbf{Special:} This entry describes other important notes about the skill, including potential synergy bonuses (see Skill Synergy, above).
+
+\end{multicols}

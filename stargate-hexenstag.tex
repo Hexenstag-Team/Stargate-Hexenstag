@@ -8,11 +8,14 @@
 \setulmarginsandblock{1.3cm}{1.3cm}{*}
 \checkandfixthelayout
 
+% LaTeX 2026 has its own \immediateaddtocontents; multitoc defines it too,
+% so clear the built-in one first or multitoc stops with "already defined".
+\let\immediateaddtocontents\undefined
 \usepackage[toc,lot,lof]{multitoc}
 \usepackage{graphicx} \graphicspath{{./images/}}
 \usepackage{longtable}
 \usepackage{mdwlist}
-\usepackage{microtype} \DisableLigatures{encoding = *, family = *}
+\usepackage{microtype} \DisableLigatures[f]{encoding = *, family = *}
 \usepackage{multicol}
 \usepackage{multirow}
 \usepackage{textcomp}
@@ -39,10 +42,8 @@
 \usepackage{placeins}
 \usepackage{floatflt}
 \usepackage{anyfontsize}
-\usepackage{colortbl}
 \usepackage{tabularx}
 \usepackage{mdframed}
-\usepackage{longtable}
 \usepackage{tabu}
 \usepackage{afterpage}
 \usepackage{caption}
@@ -86,7 +87,7 @@
 \centering
 \end{figure}
 
-\the\intextsep
+%\the\intextsep
 
 \vfill
 %\normalsize{\today}
@@ -115,11 +116,27 @@
 %% Primary Chapters Here
 
 \clearpage
+\input{chapter-heads/character-creation}
+\pagebreak
 \input{chapter-heads/specialty-species}
 \pagebreak
 \input{chapter-heads/classes}
 \pagebreak
+\input{chapter-heads/skills}
+\pagebreak
+\input{chapter-heads/feats}
+\pagebreak
+\input{chapter-heads/finishing-touches}
+\pagebreak
+\input{chapter-heads/equipment}
+\pagebreak
 \input{chapter-heads/weapons}
+\pagebreak
+\input{chapter-heads/combat}
+\clearpage
+\input{chapter-heads/vehicles}
+\clearpage
+\input{chapter-heads/special-rules}
 \pagebreak
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -144,8 +161,9 @@
 
 \clearpage
 
-%% Appendix Chapters Here'
+%% Appendix Chapters Here
 %%\input{storyline/bolthole}
+\input{chapter-heads/needs-review}
 
 \clearpage
 \phantomsection

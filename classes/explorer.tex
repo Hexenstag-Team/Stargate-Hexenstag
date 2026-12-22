@@ -13,39 +13,6 @@ Since the Stargate has offered bold adventurers and daring academics a chance to
 
 \end{multicols}
 
-\begin{table}[htb]
-\rowcolors{1}{white}{stargateblue}
-\raggedright
-\begin{tabular}{l c}
-\textbf{Class Skill} & \textbf{Key Ability}\\
-
-Balance & Dex\\
-Boating & Dex\\
-Climb & Str\\
-Cryptography & Int\\
-Cultures & Wis\\
-Driver & Dex\\
-First Aid & Wis\\
-Gather Information & Cha\\
-Handle Animal & Cha\\
-Jump & Str\\
-Knowledge & Int\\
-Languages & Int\\
-Listen & Wis\\
-Mechanics & Int\\
-Open Locks & Dex\\
-Search & Int\\
-Spot & Wis\\
-Survival & Wis\\
-Swim & Str\\
-Tumble & Dex\\
-
-\multicolumn{2}{l}{\cellcolor{white}}\\
-\multicolumn{2}{l}{\cellcolor{white}\textbf{Skills/Level:} 6 + Intelligence Bonus}\\
-\end{tabular}
-\end{table}
-
-\pagebreak
 
 \modebab{}
 \modefor{}
@@ -56,13 +23,7 @@ Tumble & Dex\\
 \poorgear{}
 \poorres{}
 
-\begin{table}[ht]
-\caption{The \currentclassname}
-\begin{adjustbox}{width=\columnwidth,center}
-\rowcolors{1}{white}{stargateblue}
-\begin{tabular}{l c c c c c c c c l}
-
-\textbf{Level} & \textbf{BAB} & \textbf{Fort} & \textbf{Reflex} & \textbf{Will} & \textbf{Defense} & \textbf{Initiative} & \textbf{Gear Picks} & \textbf{Res Pts} & \textbf{Special}\\
+\begin{baseclasstable}
 \levelone{Starting Feats, All Over the World, Direction Sense +2, Obsessive \textsuperscript{*}}
 \leveltwo{Bookworm (1/2)}
 \levelthree{Bonus Feat}
@@ -83,41 +44,61 @@ Tumble & Dex\\
 \leveleighteen{All Over the World (Perfect)}
 \levelnineteen{Bonus Feat, Bookworm (1/10)}
 \leveltwenty{Direction Sense +7, Rugged (+4), Uncanny Dodge (Traps +3)}
+\end{baseclasstable}
 
-\multicolumn{10}{l}{\cellcolor{white}}\\
-\multicolumn{10}{l}{\cellcolor{white}\textbf{\textsuperscript{*} Core Ability} - A character only ever gains the core abilities of the first base dass and the first prestige class he chooses.}\\
-\end{tabular}
-\end{adjustbox}
-\end{table}
-
+% keep Class Features and the skills table on the same page
+\needspace{25\baselineskip}
 \classfeatures
 
+\classskills{
+\linkskill{Balance} & Dex\\
+\linkskill{Boating} & Dex\\
+\linkskill{Climb} & Str\\
+\linkskill{Cryptography} & Int\\
+\linkskill{Cultures} & Wis\\
+\linkskill{Driver} & Dex\\
+\linkskill{First Aid} & Wis\\
+\linkskill{Gather Information} & Cha\\
+\linkskill{Handle Animal} & Cha\\
+\linkskill{Jump} & Str\\
+\linkskill{Knowledge} & Int\\
+\linkskill{Languages} & Int\\
+\linkskill{Listen} & Wis\\
+\linkskill{Mechanics} & Int\\
+\linkskill{Open Lock} & Dex\\
+\linkskill{Search} & Int\\
+\linkskill{Spot} & Wis\\
+\linkskill{Survival} & Wis\\
+\linkskill{Swim} & Str\\
+\linkskill{Tumble} & Dex\\
+\skillsperlevel{6 + Intelligence Bonus}
+}
 \textbf{Starting Feats:} The explorer begins play with the following feats:
 
-Armor Group Proficiency (Light)
+\linkfeat{Armor Group Proficiency} (Light)
 
-Weapon Group Proficiency (Melee)
+\linkfeat{Weapon Group Proficiency} (Melee)
 
-Weapon Group Proficiency (Pistol)
+\linkfeat{Weapon Group Proficiency} (Pistol)
 
 \textbf{Obsessive:} The explorer makes his way through determination and the occasional flash of brilliance. Whenever the explorer spends 1 or more action dice to increase an Intelligence-based skill check, his threat range with that skill check is increased by 1/4 his class level (rounded up).
 
 \vspace*{5pt}
 \tagline{\textbf{This is the explorer's core ability.}}
 
-\textbf{All Over the World:} Even after joining the SGC, the explorer never ceases to wander the globe, honing his skills and nosing around in new places. At 1st level, he gains the World Traveler feat.
+\textbf{All Over the World:} Even after joining the SGC, the explorer never ceases to wander the globe, honing his skills and nosing around in new places. At 1st level, he gains the \linkfeat{World Traveler} feat.
 
-At 6th level, the explorer gains the Advanced Skill Mastery feat for the World Traveler feat.
+At 6th level, the explorer gains the \linkfeat{Advanced Skill Mastery} feat for the \linkfeat{World Traveler} feat.
 
-At 12th level, the explorer gains the Grand Skill Mastery feat for the World Traveler feat.
+At 12th level, the explorer gains the \linkfeat{Grand Skill Mastery} feat for the \linkfeat{World Traveler} feat.
 
-At 18th level, the explorer gains the Perfect Skill Mastery feat for the World Traveler feat.
+At 18th level, the explorer gains the \linkfeat{Perfect Skill Mastery} feat for the \linkfeat{World Traveler} feat.
 
 All prerequisites for these feats - including minimum skill ranks and character level - are waived.
 
 \textbf{Direction Sense:} At 1st level, the explorer gains a +2 competence bonus with all skill checks made to navigate from place to place, regardless of the skill being used. Further, he does not need to spend an action die to convert a threat to a critical success when making navigation checks. These bonuses also apply when navigating through space. This bonus increases by an additional +1 at 4th level and for every 4 class levels gained thereafter.
 
-\textbf{Bookworm:} The explorer has unparalleled research skills and can frequently just walk up to the right part of any library or flip open a book to the right page with spooky accuracy. Starting at 2nd level, the explorer may reduce the amount of time required to conduct any research- whether using books, a computer, or other means. This ability only affects researches that would otherwise take 5 minutes or longer.
+\textbf{Bookworm:} The explorer has unparalleled research skills and can frequently just walk up to the right part of any library or flip open a book to the right page with spooky accuracy. Starting at 2nd level, the explorer may reduce the amount of time required to conduct any research --- whether using books, a computer, or other means. This ability only affects researches that would otherwise take 5 minutes or longer.
 
 At 2nd level, this ability reduces the research time required to 1/2 standard (rounded up).
 
@@ -137,9 +118,9 @@ These two bonuses increase to +2 at 16th level and to +3 at 20th level.
 
 A character who gains the uncanny dodge ability from two or more classes may combine his class levels from all such classes in a limited fashion to determine this ability's effectiveness. The character's class levels in each class are rounded down to the nearest multiple of 4 and then added together to determine the character's uncanny dodge abilities.
 
-Example: A 9th-level explorer/7th-level Prime possesses the uncanny dodge benefits of a 12th-level character (8class levels from the 9th-level explorer and 4 class levels from the 7th-level explorer).
+Example: A 9th-level explorer/7th-level Prime possesses the uncanny dodge benefits of a 12th-level character (8 class levels from the 9th-level explorer and 4 class levels from the 7th-level explorer).
 
-\textbf{Danger Sense:} At 9th level, the explorer may use his keen wits to avoid harm. So long as he is no more than lightly encumbered and either wearing no armor or light armor, the explorer may add his lntelligence modifier to his Dexterity modifier when determining his Defense against melee and unarmed attacks.
+\textbf{Danger Sense:} At 9th level, the explorer may use his keen wits to avoid harm. So long as he is no more than lightly encumbered and either wearing no armor or light armor, the explorer may add his Intelligence modifier to his Dexterity modifier when determining his Defense against melee and unarmed attacks.
 
 At 15th level, this bonus extends to attacks with hurled weapons, firearms, and all other ranged attacks.
 

@@ -1,0 +1,556 @@
+% Environment and special rules: First Steps (PDF 109-114), Season 2 (PDF 155-164) and Living Gods (PDF 150-151) miscellaneous rules.
+% Built by work/misc/build_misc.py and misc_final.py; the tables were done by hand.
+
+\section{Outer Space Rules}
+The following rules are intended for use in starships and other locations in the void of space. Unless otherwise specified, all space vessels capable of holding more than four crewmembers contain standard artificial gravity (1.0 G, unless the GM wishes to alter it). Combat and other activities take place as normal within their confines. The following modifications may be applied to reflect particular circumstances, or for situations which occur away from either a ship or an inhabitable planetoid.
+
+\oldsubsubsection*{Atmospheric Entry}\phantomsection\label{env:atmosphericentry}
+If a vehicle enters the atmosphere of a planet, it runs a risk of burning up. The following system may be used if the GM wishes to play out such a circumstance (otherwise, he can assume that all atmospheric entries with appropriate vessels take place without difficulties). The pilot must make complex Pilot skill check in order to guide the craft down safely. The DC is equal to 150 X the planet's atmosphere rating, rounded up (see the Stargate SG-1 core rulebook, pages 402 and 443 for more information) plus 75 for each damage threshold the vehicle has reached.
+
+\textit{Example:} A vessel entering a planet with 13 atmospheres would require a complex skill check with a DC of 195 (150 X 1.3). If the same vessel were crippled, the DC would be 270 ((150 X 1.3) + 75).
+
+The interval is two minutes and the pilot has a total of sixteen minutes to succeed at the check; after that, the ship burns up or crashes on the surface. The error range is increased by +3 during this check. If the vehicle has the TPS quality, the Pilot gains a +10 gear bonus to each check; the bonus increases to +20 if the vehicle has shields active ((i.e., it has not suffered a critical hit against generators or had them deactivated). These bonuses do not stack. If the pilot scores a critical failure with any of these checks, the vehicle suffers 1 critical per action dice spent to convert the error,
+
+The pilot may abort the re-entry at any time up to six minutes into the check; the vessel is still high enough in the atmosphere to return to outer space. After that, the planet's gravity takes over and the vessel is committed---it must either land or burn up.
+
+If the final Pilot check succeeds, the vessel lands without incident. If it is unsuccessful, then one of two things happens. If final check is within 20 of the required DC, then the vehicle strikes the surface of the planet and suffers damage as if it had failed a crash check as per the chase rules (see \hyperref[chs:step7crashchecks2]{Step 7: Crash Checks}) (assume the vehicle is traveling at \textonehalf{} its cruising speed---or base damage if the vessel has no listed cruising speed---and the crash check result missed the DC by the same margin by which the DC for the re-entry check was missed). Otherwise, the vessel burns up in the atmosphere, suffering detonation as if the vehicle had the self-destruct modification (see \hyperref[veh:selfdestructcharge]{Self-Destruct Charge} for more information). All systems and onboard characters not occupying escape pods suffer damage appropriately,
+
+\textit{Example:} Lt. Wilson is attempting to pilot an undamaged death glider into a 1.0 atmosphere planet. The final result of his Piloting check is 143 (7 less than the 150 he required). The glider slams into the ground at half its cruising speed---400 MPH---and suffers 4d6+70 damage (id6 for every 100 MPH of velocity, plus 7---the number by which he failed the save---times 10).
+
+\textit{Example 2:} Lt. Wilson is attempting to pilot an undamaged Asgard mother ship into a 1.0 atmosphere planet. The final result of his Piloting check is 143 (7 less than the 150 he required). The mother ship slams into the ground the base speed for the crash check---and suffers 1d6+3500 damage (1d6 base damage, plus 7---the number by which he failed the save---times 500).
+
+Escape pods which are occupied when the vessel burns up are assumed to be jettisoned. Jettisoned escape pods (and their occupants) automatically survive re-entry intact; no skill check is required and the pods suffer no damage from re-entry (though they take damage as normal from weapons fire and the like).
+
+\oldsubsubsection*{Hull Breaches During Combat}\phantomsection\label{env:hullbreachesduringcombat}
+Goa'uld, Asgard, and other advanced species have technological safeguards in place to prevent hull breaches during onboard combat. If such safeguards are overcome (or do not exist for some reason), any missed shot from a non-energy weapon stands a chance of breaching the hull. Roll damage as normal, subtracting the vessel's hardness value from the result (see the \hyperref[cmb:damagereductionandhardnessinjury]{page~\pageref*{cmb:damagereductionandhardnessinjury}}). If the shot inflicts any damage, it has breached the hull and begins pulling air from the section (ie, every part of the ship not protected from the breach by an airlock or other suitable protection). Consult the decompression rules (see \hyperref[chs:decompression]{Decompression}) for a description of further effects (hull breaches caused by firearms or similar devices generally follow the rules for sudden decompression, unless the GM rules otherwise).
+
+\oldsubsubsection*{Vacuum}\phantomsection\label{env:vacuum}
+Environments with hard vacuum (such as open space) are considered the equivalent of a world with no atmosphere. Consult Table 11.30 in the \textit{Stargate SG-1} core rulebook (page 443) of the Stargate SG-1 core rulebook for the appropriate effects. Space suits, as described in the \textit{Stargate SG-1} core rulebook (page \hyperref[pg:core:319]{\pageref*{pg:core:319}}) of the Stargate SG-1 core rulebook and page \hyperref[pg:s2:146]{\pageref*{pg:s2:146}} of the Season Two sourcebook, mitigate these effects.
+
+\oldsubsubsection*{Zero-G}\phantomsection\label{env:zerog}
+Rules for a zero-gravity environment were printed in the Season Two sourcebook. They are reprinted here for your convenience,
+
+More properly referred to as microgravity, zero gravity is the absence of a noticeable gravitational field (less than 0.01 G or so), Functioning in microgravity has its own unique set of complications:
+
+\begin{itemize}
+\item All Strength, Dexterity, Balance, Climb, Escape Artist, Jump, Move Silently, and Tumble checks suffer a -4 circumstance penalty. If a character rolls an error on any such check, he begins spinning (see next page).
+\item Anytime a character fires a firearm without bracing, he must make a Reflex save with a DC equal to the weapon's maximum damage. If he fails the save, he has knocked himself loose from any mooring and begins spinning.
+\item Any time a character makes a hurled, melee, or unarmed attack without bracing, he suffers a -2 penalty to damage rolls with that attack. Further, if the attack check results in an error, the character begins spinning.
+\item Any trip attack suffers a -6 penalty to the attack check.
+\item Any action (including a trip) that would result in the character being knocked prone instead causes him to spin.
+\item A spinning character is out of control, unable to maintain his orientation without gravity. When a character begins spinning, roll id4+i; this is the number of half actions he must spend to regain control and stop spinning. Alternately, he may attempt to stabilize himself with a half action and a successful Tumble check (DC 20). While spinning, a character may take no move actions, loses his Dexterity bonus to Defense, and suffers an additional -4 penalty to all attack checks.
+\end{itemize}
+
+\section{Radiation}\label{env:radiation}
+Of the many hazards encountered by SG teams, radiation is one of the most feared. Undetectable without specialized instruments, its effects on the human body are painful, potentially fatal, and often irreversible even with advanced alien healing technology.
+
+Whenever a character is exposed to a radiation hazard, he must make a Fortitude save. The DC of this save depends on the intensity of the hazard. If the character succeeds in his save, he suffers no ill effects. If he fails, the degree of failure determines the degree of radiation sickness he suffers.
+
+\begin{table}[!htbp]
+\phantomsection\label{tab:radiation-failure}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{l l}
+\textbf{Margin of Failure} & \textbf{Radiation Sickness}\\
+10 or less & minor\\
+11 to 20 & major\\
+21 to 30 & critical\\
+31 to 40 & terminal\\
+more than 40 & instantly fatal\\
+\end{tabularx}
+\end{table}
+
+\oldsubsubsection*{Minor Radiation Sickness}\phantomsection\label{env:minorradiationsickness}
+Within 4d6 hours, the character begins experiencing nausea, weakness, fatigue and vomiting. He suffers 1d6 points of temporary Constitution damage and 1 point of temporary damage to each other ability.
+
+These symptoms and ability penalties persist for at least 12 hours. After each 12-hour period, the character may make a Fortitude save (DC 10). Once he succeeds, his symptoms pass and he begins recovering lost ability points normalty.
+
+\oldsubsubsection*{Major Radiation Sickness}\phantomsection\label{env:majorradiationsickness}
+Within 1d4+2 hours, the character begins experiencing the symptoms of minor radiation sickness, with the same mechanical effects. However, 3d6 days after the onset of minor radiation sickness, the character---who has most likely recovered from his minor radiation sickness by now---suffers a relapse, with all of the same symptoms plus diarrhea, hair loss, and a weakened immune system. When this strikes, the character suffers 2d6 points of temporary Constitution damage and 1d6 points of temporary damage to each other ability.
+
+These symptoms and ability penalties persist for at least 24 hours. After each 24-hour period, the character may make a Fortitude save (DC 15). Once he succeeds, his symptoms pass and he begins recovering lost ability points normally.
+
+\oldsubsubsection*{Critical Radiation Sickness}\phantomsection\label{env:criticalradiationsickness}
+Within 1d3 hours, the character begins experiencing the symptoms of minor radiation sickness, with the same mechanical effects. However, 1d8 days later, the character begins to experience internal bleeding and a compromised immune system. He suffers 3d6 points of temporary Constitution damage and 1d8 points of temporary damage to each other ability. In addition, he automatically fails all Fortitude saves made to resist the effects of poisons or diseases.
+
+These symptoms and ability penalties persist for at least 24 hours. After each 24-hour period, the character must make a Fortitude save (DC 20). Once he has succeeded in three such saves, his symptoms pass and he begins recovering lost ability points normally. However, for each save he fails, he suffers another point of temporary Constitution damage.
+
+\oldsubsubsection*{Terminal Radiation Sickness}\phantomsection\label{env:terminalradiationsickness}
+Within 1 hour, the character begins experiencing the effects of critical radiation sickness. However, even a series of successful Fortitude saves will not prevent his painful and messy demise. He sustains one additional point of permanent Constitution damage every 2d12 hours until he expires. Even Goa'uld medical technology cannot prevent or reverse this damage, although more advanced technologies (e.g. those of the Asgard or similar races) might be able to if they became available in time.
+
+\oldsubsubsection*{Instantly Fatal Radiation Sickness}\phantomsection\label{env:instantlyfatalradiationsickness}
+The character immediately becomes stunned and remains so until death, permanently losing 1 point of Constitution every minute.
+
+\oldsubsubsection*{Medical Treatment}\phantomsection\label{env:medicaltreatment}
+It is possible to treat radiation poisoning with antiradiation drugs. The attending physician must succeed in a First Aid or Profession (Doctor) skill check (DC 16) every 24 hours. Each successful treatment uses one dose of antiradiation drugs and provides a +5 circumstance bonus to all
+
+Fortitude saves the patient makes against radiation for the next 24 hours. However, the drugs themselves have nauseating side-effects, inflicting a -2 penalty on all checks and Will saves the patient makes until 72 hours after he receives his last dose.
+
+\oldsubsubsection*{Cumulative Radiation Effects}\phantomsection\label{env:cumulativeradiationeffects}
+Recurring exposure to hazardous radiation can reduce the body's ability to resist future exposures. Every time a character experiences major or critical radiation sickness, he suffers a cumulative -1 penalty to all further Fortitude saves he makes against radiation hazards.
+
+\begin{table}[!htbp]
+\phantomsection\label{tab:radiation-hazards}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X l}
+\textbf{Radiation Hazard} & \textbf{Save DC}\\
+\multicolumn{2}{l}{\textit{Nuclear explosion...}}\\
+\subrow ... at ground zero & no save possible; automatically fatal\\
+\subrow ... central area of effect & 80\\
+\subrow ... secondary area of effect & 40\\
+\multicolumn{2}{l}{\textit{Nuclear reactor containment breach...}}\\
+\subrow ... catastrophic failure & 60\\
+\subrow ... man-sized hole & 45\\
+\subrow ... hand-sized hole & 30\\
+\subrow ... hairline crack & 15\\
+\multicolumn{2}{l}{\textit{Nuclear fallout...}}\\
+\subrow ... strategic weapon & 40\\
+\subrow[2] one week after blast & 20\\
+\subrow[2] one month after blast & 10\\
+\subrow ... tactical weapon & 30\\
+\subrow[2] one week after blast & 15\\
+\subrow[2] one month after blast & 8\\
+\subrow ... sub-tactical weapon & 20\\
+\subrow[2] one week after blast & 10\\
+\subrow[2] one month after blast & 5\\
+\subrow ... ``dirty bomb'' & $\times$2\\
+\multicolumn{2}{l}{\textit{Substances}}\\
+\subrow Unstable naquadria & 100\\
+\subrow Unstable naquadah & 70\\
+\subrow Weapons-grade plutonium & 50\\
+\subrow Nuclear reactor waste & 40\\
+\subrow Unprocessed uranium ore & 10\\
+\multicolumn{2}{l}{\textit{Astronomical sources}}\\
+\subrow Blue giant star...\\
+\subrow[2] ... from outside atmosphere & 60\\
+\subrow[2] ... from habitable planet's surface & 20\\
+\subrow Blue-white star...\\
+\subrow[2] ... from outside atmosphere & 45\\
+\subrow[2] ... from habitable planet's surface & 15\\
+\subrow Solar flare (from outside atmosphere) & 30\\
+\subrow Cosmic radiation (from outside atmosphere) & 12\\
+\multicolumn{2}{l}{\textit{Miscellaneous environmental and medical sources}}\\
+\subrow Particle accelerator operating in the same room & 8\\
+\subrow Medical X-ray & 3\\
+\subrow Severe sunburn & 2\\
+\end{tabularx}
+\end{table}
+
+\section{Converting Animal Stats to Stargate Rules}
+The large number of alien worlds visited by SG teams often entails encounters with new forms of life. Because of this, GMs may occasionally wish to use alien creatures from other d20 rules systems in his Stargate campaign (as well as more mundane Terran animals who do not appear in Stargate SG-1 books). The following rules will help you make the adjustment to Stargate's system from more traditional d20 rules.
+
+Most traits port over with no changes, but hit points must be adjusted to wounds and vitality points, and Armor Class to Defense and DR.
+
+\oldsubsubsection*{Wound Points}\phantomsection\label{env:woundpoints}
+As with characters, an animal's base wound points are equal to its Constitution. For animals of sizes other than Medium-size, these base wound points are multiplied by an amount determined by the animal's size:
+
+\begin{table}[!htbp]
+\phantomsection\label{tab:animal-size-wounds}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{l l}
+\textbf{Size} & \textbf{Wounds}\\
+Fine & Con $\times$ 1/5\\
+Diminutive & Con $\times$ 1/4\\
+Tiny & Con $\times$ 1/3\\
+Small & Con $\times$ 1/2\\
+Large & Con $\times$ 1\textonehalf{}\\
+Huge & Con $\times$ 2\\
+Gargantuan & Con $\times$ 3\\
+Colossal & Con $\times$ 4\\
+\end{tabularx}
+\end{table}
+
+\oldsubsubsection*{Vitality Points}\phantomsection\label{env:vitalitypoints}
+An animal's hit dice convert to vitality dice on a 1:1 basis. The die type is determined by the animal's general category. Reduce the die type by 1 for every size category the animal is below Small. A die type smaller than a d2 (1/2 d4) results in no vitality points save for those provided by the animal's Constitution bonus---the creature is simply too small to resist the amounts of damage characters dish out.
+
+\begin{table}[!htbp]
+\phantomsection\label{tab:animal-vitality-die}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{l l}
+\textbf{Category} & \textbf{Vitality Die}\\
+Wild Carnivore & d8\\
+Wild Herbivore & d6\\
+Beast of Burden & d6\\
+Domestic Working Animal & d4\\
+Pet & d2 (\textonehalf{} d4)\\
+\end{tabularx}
+\end{table}
+
+\oldsubsubsection*{Defense and Damage Reduction}\phantomsection\label{env:defenseanddamagereduction}
+Most animals in the d20 System™ have natural armor bonuses. If the animal's Dexterity is greater than its Constitution, this becomes a Dodge bonus to Defense. If the animal's Constitution is greater than or equal to its Dexterity, the GM has the option of splitting the natural armor bonus between Defense and the natural armor animal quality, or converting it to natural armor in its entirety. Natural armor's damage reduction is always 1 point less than the natural armor bonus provided in the animal's d20 stats.
+
+\textit{Example:} A creature has a natural armor bonus of +4 in the d20 System™. Its Dexterity and Constitution are both 14. The GM decides to split this, applying 1 point to the animal's Defense as a Dodge bonus and putting the other 3 points into the natural armor quality with DR 2.
+
+Other statistics and special abilities may be applied as normal.
+
+\section{Black Holes (A Matter of Time)}
+As shown in A Matter of Time, a planet that comes sufficiently close to a black hole's event horizon is subject to time distortion that will effectively trap anyone unfortunate enough to be on the world. Any wormhole to a Stargate outside the black hole's area of effect will remain open only for a second or two of subjective time on that world. The world at the other end of the wormhole, on the other hand, is in for a more prolonged crisis.
+
+Once a Stargate connection is established to an affected world (again, as in A Matter of Time), time dilation effects immediately begin within the immediate area of the dialing gate (e.g. below Level 24 of the Cheyenne Mountain complex). Events begin occurring at a different pace in the gate's vicinity than on the rest of the world. To represent this, the GM should apply different time scales to actions that characters take within the SGC or outside it. Table~\ref{tab:black-hole-effects} provides a suggested ``exchange rate'' for time passing once the wormhole is established, broken into 5-minute increments within the SGC and their equivalent amounts of time passing outside it. The table is also annotated with the schedule of events as they occurred in A Matter of Time, to assist the GM in pacing his own game.
+
+\oldsubsubsection*{Getting Near the Gate}\phantomsection\label{s2r:gettingnearthegate}
+The gravitational effects caused by the Stargate aren't immediately obvious, but become evident within 30 minutes. Gravity near the gate becomes a force directed toward the gate rather than in the normal direction for the gate's orientation. This effect is shown on Table~\ref{tab:black-hole-effects} in the ``Gravity'' column. The distance after the G value is the range increment of the effect. The gravitational anomaly steps down in power by 1 G for every range increment. For example, after 80 minutes (16 5-minute increments), the gravity up to 40 feet from the gate is 4 G; from 40 to 80 feet away, it's 3 G; from 80 to 120 feet away, it's 2 G; from 120 to 160 feet away, it's 1 G; and gravity is normal farther than 160 feet from the gate.
+
+The narrative effect of this gravitational shift is to make approaching the gate a dangerous proposition, as shown in the episode in question. Characters can't simply walk up to the gate---they need to find an alternate method of approaching it, such as rappelling from the gate control room. R
+
+For rules on operating in gravity above Earth-normal (1
+
+G), see \hyperref[s2r:highgravity]{High Gravity}.
+
+\oldsubsubsection*{Closing the Gate}\phantomsection\label{s2r:closingthegate}
+Once a Stargate has established a wormhole to a planet affected by a black hole, the gate begins drawing its power directly from the black hole. Shutting down the gate via conventional means is impossible---the wormhole must be R disrupted by a precise application of an enormous amount of energy. The easiest way to do this (for conventional technology, anyway) is with a shaped charge that inflicts at least 150 points of damage on the vortex. Use the standard rules for the Demolitions skill (see page \hyperref[pg:core:203]{\pageref*{pg:core:203}}) to resolve such an action. (The vortex has no other stats.)
+
+\oldsubsubsection*{Consequences of Failure}\phantomsection\label{s2r:consequencesoffailure}
+At approximately 90 minutes of objective time (18 5-minute increments), the black hole's gravitational pull through the open wormhole grows strong enough to begin S swallowing the SGC and everyone within the complex.
+
+For every 5 minutes of subjective time that occur within the SGC past the point shown on the table above, the amount of objective time occurring in the outside world is multiplied by 1.5. After 6 months (roughly 30 minutes of objective time at the Stargate, if anyone could survive there), the entire state of Colorado would be devoured by the black hole. After another 6 months (about another 10 minutes at the gate), Earth would cease to exist.
+
+\begin{table*}[!htbp]
+\caption{Black Hole Effects}\label{tab:black-hole-effects}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\textwidth}{c l l >{\raggedright\arraybackslash}X}
+\textbf{5-Minute Increments} & \textbf{External Time} & \textbf{Gravity} & \textbf{Episode Notes}\\
+0 & Normal & --- & Wormhole is established.\\
+1 & 30 minutes & --- & Contact with surface is lost.\\
+2 & 1 hour & --- &\\
+3 & 90 minutes & --- &\\
+4 & 2 hours & --- & Colonel Cromwell's team enters Cheyenne Mountain.\\
+5 & 3 hours & --- & General Hammond exits Cheyenne Mountain.\\
+6 & 4 hours & 1 G/2.5 ft. & Carter notices gravitational effects near the gate.\\
+7 & 5 hours & 1 G/5 ft. &\\
+8 & 6 hours & 1 G/7.5 ft. &\\
+9 & 7 hours & 1 G/10 ft. & General Hammond returns from Washington.\\
+10 & 8 hours & 2 G/12.5 ft. & Evacuation of the SGC begins.\\
+11 & 10 hours & 2 G/15 ft. &\\
+12 & 12 hours & 3 G/15 ft. &\\
+13 & 18 hours & 3 G/20 ft. &\\
+14 & 27 hours & 3 G/25 ft. & Evacuation is complete.\\
+15 & 2 days & 4 G/30 ft. &\\
+16 & 3 days & 4 G/40 ft. & O'Neill and Cromwell close the wormhole.\\
+17 & 4 days & 5 G/60 ft. &\\
+18 & 6 days & 6 G/90 ft. &\\
+\end{tabularx}
+\end{table*}
+
+\section{New Combat Actions}
+The following section details new actions which you may take in combat, which are especially pertinent to rules covered elsewhere in this chapter.
+
+\oldsubsubsection*{Reloading Cameras (Varies)}\phantomsection\label{s2r:reloadingcamerasvaries}
+Reloading a video camera or a digital still camera requires one half action. Reloading a standard still camera requires one full action to remove the exposed film and a second full action to load a new roll of film. The Quick Reload feat reduces these times to one free action and two half actions, respectively.
+
+\oldsubsubsection*{Roll Tape (Full Action)}\phantomsection\label{s2r:rolltapefullaction}
+As a full action, a character with a readied video camera may record the events of an entire round, or the actions of one specific subject. This requires a successful Surveillance skill check (DC 10 when focusing on one subject, DC 15 when focusing on an entire occurrence). This skill check is subject to penalties based on the character's motion, as shown on the \hyperref[tab:camera-motion-penalty]{Motion/Situation table}. The character's check result serves as a Spot and Listen check cap for the video shot. Finally, the character may---as a free action---move up to 2X his speed while rolling tape.
+
+\oldsubsubsection*{Shoot Film (Full Action)}\phantomsection\label{s2r:shootfilmfullaction}
+A character with a readied still camera may, as a full action, take a number of photographs equal to or less than his Dexterity modifier + 1 (minimum 1). This requires a successful Surveillance skill check (DC 10), subject to penalties dependent on the character's motion, as shown on the \hyperref[tab:camera-motion-penalty]{Motion/Situation table}. The character's check result serves as a Spot check cap for the photographs taken. Finally, the character may---as a free action---move up to 2$\times$ his speed while shooting film.
+
+\begin{table}[!htbp]
+\phantomsection\label{tab:camera-motion-penalty}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c}
+\textbf{Motion/Situation} & \textbf{Check Result Penalty}\\
+\multicolumn{2}{l}{\textit{Character moves...}}\\
+\subrow ...his bonus 5-ft. step only & $-$2\\
+\subrow ...up to \textonehalf{} his speed in feet & $-$5\\
+\subrow ...up to his speed in feet & $-$10\\
+\subrow ...up to 2$\times$ his speed in feet & $-$15\\
+\subrow ...more than 2$\times$ his speed in feet & $-$20\\
+\multicolumn{2}{l}{\textit{Character is in/on...}}\\
+\subrow ...a moving water vehicle & $-$2\\
+\subrow ...a moving aircraft & $-$6\\
+\subrow ...a moving ground vehicle & $-$8\\
+\subrow ...a moving mount/personal vehicle & $-$12\\
+\end{tabularx}
+\par\smallskip\footnotesize \textbf{Note:} The penalty is calculated according to the distance moved throughout a single event, no matter how long the character records.
+\end{table}
+
+\section{Cover Identities (The Tok'ra)}
+Probably the single most important tool for a Tok'ra (or other character) operating inside a neutral or enemy organization is a solid cover identity. Ideally, this identity involves two parts---a plausible background as a desirable ally or servant for the target group and distance from the Tok'ra's true background (to ensure he isn't identified as a spy).
+
+Cover identities are comprised of many elements.
+
+\begin{itemize}
+\item Some elements are physical, including identification and documents, suitable clothing or uniforms, and the like.
+\item Elaborate identities must include a verifiable history as well, demanding that information be planted electronically and physically to create a false history for the character.
+\item The most delicate cover identities require that other characters or specialists be available for corroboration. This might include a network of ``teachers,'' ``friends,'' and ``allies,'' all willing to testify to the veracity of the false identity. The Tok'ra spend hundreds of years cultivating such contacts---usually through deception, though a well-placed agent can help insert other Tok'ra into the System Lords' ranks.
+\item Simultaneously, the Grand Council and other organizations must hide, silence, or destroy similar information about the character's true past and identity.
+\end{itemize}
+All of these facets are summarized with a power rating for each cover identity (ranging from 1 to 12). Cover identities may be requisitioned with resource points, though some characters may create their own cover identities with skills and feats (which should be role-played out, perhaps even forming a series of missions or campaign).
+
+\begin{table}[!htbp]
+\phantomsection\label{tab:cover-identity-rp}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{l l}
+\textbf{Power Rating} & \textbf{RP}\\
+1 & 2\\
+2 & 4\\
+3 & 6\\
+4 & 10\\
+5 & 16\\
+6* & 24\\
+\end{tabularx}
+\par\smallskip\footnotesize * Power ratings above 6 are only available by special assignment (per the GM's discretion), or through a combination of standard ratings and special abilities and feats.
+\end{table}
+
+\oldsubsubsection*{Identity Checks}\phantomsection\label{s2r:identitychecks}
+When a character assumes a cover identity, its power rating is added to his Bluff and Disguise checks. Further, when he is forced to make an opposed check against Computers, Sense Motive, or Surveillance to conceal his true identity, he gains a circumstance bonus equal to the cover ID's power rating.
+
+All of these are examples of ``identity checks.''
+
+\oldsubsubsection*{Flawless Identities}\phantomsection\label{s2r:flawlessidentities}
+Characters with the Flawless Identity feat are top-notch infiltrators with their organization's full support. Each identity gained from this feat is considered to have a power rating of 9, Should the character be uncovered, the power ratings of all identities provided by this feat drop to 6 (though the benefits of his mental compartmentalization remain the same).
+
+Further, in the event that an organization or person who helped create a cover identity chooses to hunt the character while he's undercover (perhaps believing that he or she has been compromised by the Goa'uld), the cover identity's power rating drops to 2.
+
+\section{The Eighth Chevron (The Fifth Race)}
+Under normal operations, Stargate addresses use seven chevrons. The eighth chevron is thought to be akin to an ``area code'' in a gate address, denoting a destination in a completely different part of the universe from the ``local'' area of Earth and the Milky Way galaxy. Dialing an eightchevron address differs from the normal procedure in the following two ways (see the Stargate SG-1 core rulebook, page 400, for normal gate operations rules):
+
+\begin{itemize}
+\item Whenever a character dials an eight-symbol gate address, the error range of any skill check involved in the process is increased by one.
+\item When using an integrated computer system, the process takes one additional half action to account for the extra symbol.
+\end{itemize}
+The power required for this operation is massive. Stargates without a functioning DHD or equivalent power source (such as the dialing computer at the SGC) cannot dial an eighth chevron. No known instances of the ninth chevron being used have ever come to light; it is doubtful even the Asgard have traveled to gate addresses so vastly far away.
+
+\section{Gravity (Message in a Bottle)}
+Almost all worlds accessed by the Stargate have gravity within a few percentage points of Earth's. However, SGC personnel may occasionally find themselves on heavy- or light-gravity worlds, in microgravity (``zero G''), or in situations where odd gravitational effects are at work. The following mechanics deal with the primary game effects of zero, low, and high gravity on characters,
+
+\oldsubsubsection*{Zero Gravity}\phantomsection\label{s2r:zerogravity}
+The zero gravity rules are the same as the Zero-G rules under Outer Space Rules (see \hyperref[env:zerog]{Zero-G}).
+
+\oldsubsubsection*{Low Gravity}\phantomsection\label{s2r:lowgravity}
+Low gravity (between 0.9 G and 0.1 G) can be both a help and a hindrance. On the plus side, it means that the character and his equipment weigh less. On the downside, muscles accustomed to an Earth-normal gravity field can easily cause a character to lose his balance when resistance to physical activity is less than expected.
+
+When calculating encumbrance for a character in low gravity, multiply the weight of all his equipment by the planet's gravity. For example, a character on Mars (0.38 G) carrying equipment that would weigh 110 pounds on Earth calculates his encumbrance for a 41.8-pound load.
+
+The other effects of low gravity on a character are to increase both his base movement rate and the error range of all gross physical movement (including melee combat, as well as all skill checks that are subject to penalties for zero G). The following table details these effects.
+
+\begin{table}[!htbp]
+\phantomsection\label{tab:low-gravity}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{l c c}
+\textbf{Gravity} & \textbf{Movement Effect} & \textbf{Error Range Effect}\\
+$>$0.9 G & none & none\\
+0.9 G--0.75 G & +5 ft. & none\\
+0.74 G--0.5 G & +10 ft. & +1\\
+0.49 G--0.3 G & +15 ft. & +1\\
+0.29 G--0.1 G & +15 ft. & +2\\
+$<$0.1 G & +20 ft. & +2\\
+\end{tabularx}
+\end{table}
+
+\oldsubsubsection*{High Gravity}\phantomsection\label{s2r:highgravity}
+High gravity (greater than 1 G) has no mixed effects---they're all bad. While movement in low gravity can be quick, if awkward and clumsy, movement in high gravity has the potential to cripple or kill an unwary character.
+
+As with low gravity, when calculating encumbrance for a character in high gravity, multiply the weight of all his equipment by the planet's gravity. For example, a character on a 1.8 G world carrying equipment that would weigh 110 pounds on Earth calculates his encumbrance for a 198pound load.
+
+For every 0.5 G or fraction thereof above 1 G, a character's base movement is reduced by 5 ft., and he suffers a -1 penalty to endurance checks. This means that most characters will be unable to function in a gravity field heavier than 3.5 G. For example, a character on a 1.8 G world has his movement reduced by 10 ft. and suffers a -2 penalty to endurance checks,
+
+The error range of all gross physical movement (including melee combat, as well as all skill checks that are subject to penalties for zero G) is increased by 1 for every G, or fraction thereof, above 1 G. In addition, whenever the GM activates a failure for any roll that is subject to this effect, the character must succeed in an immediate Reflex save (DC 15, +3 for every G or fraction thereof above 1 G) or go involuntarily prone and suffer falling damage equal to the margin by which he failed the roll.
+
+\section{Jury-Rigged Goa'uld Devices (Need)}
+Most of the various technologies used by the Goa'uld were not invented by the symbiotes. They were discovered as the Goa'uld scavenged ruins of lost civilizations, or captured as the Goa'uld enslaved yet another race to their will. It is perhaps unsurprising, then, that occasionally these technologies fall into the hands of less advanced races that have defeated (or evaded) the Goa`uld themselves. The natives of P3R-636 are a perfect example: they have incorporated many Goa'uld devices into their own post-Goa'uld culture, and continue to successfully employ them even 700 years later. The following rules apply only to Goa'uld weapons which draw on a power cell (or other power source) for use; equipment simple enough to not require power (such as the torso plate of Jaffa armor) is simple enough for even primitive cultures to maintain normally.
+
+Jury rigged weapons are easily represented. The error range of any jury-rigged Goa'uld weapon (such as a staff weapon or zat'nik'tel) is doubled, and the RP cost is reduced to 1/2 normal (minimum 1). Armor, likewise, suffers penalties in exchange for its reduced cost: the Maximum Dexterity Bonus is reduced by 2, and the Armor Check Penalty is doubled. Again, such armor may be purchased at 1/2 the normal RP cost (minimum 1).
+
+Other devices, such as sarcophagi and Goa'uld transportation rings, are somewhat more reliable. Even these, however, can fail over time, and those who wish to use them successfully must be well-versed in Goa'uld technology. In order to use any jury-rigged Goa'uld device, a character must make a Knowledge (Goa'uld Technology) check (DC 25). The error range on this check is increased by 1 for every century the device has been jury-rigged for maintenance. If an error is rolled, the GM may spend as many action dice as he wishes to activate a critical failure. In this case, the jury-rigged device fails catastrophically, inflicting damage on the character equal to the total roll of the action dice spent to activate the critical failure. These action dice explode as normal.
+
+Catastrophic failures must be repaired with a Mechanics skill check (DC 30), which requires one week per action die spent to activate the Critical Failure. For full rules on repairing devices, see \pgrange{pg:core:220}{pg:core:223}.
+
+\textit{Example:} In order to use the Goa'uld sarcophagus, Pyrus (58 vitality, 9 wounds; see \textit{Season Two}, page 110) makes a Knowledge (Goa'uld Technology) check (DC 25). Since the sarcophagus has been maintained for 700 years by Pyrus himself, without the proper tools or full knowledge of the principles on which it operates, his error range on the check is increased by 7. He rolls a5, and the GM spends 6 action dice to activate a Critical Failure. He rolls the spent dice, and scores a 4, 5, 7, 9, 12, and 12, so he re-rolls the 12's for an additional 19 points. Pyrus suffers 68 points of damage, reducing him to -10 wound points and killing him.
+
+Jury-rigged Goa'uld devices are not issued by the SGC, so characters may not spend RP's to purchase them (though they can sometimes be obtained through other channels). These rules can be applied to any advanced technology (though it is rare to see a jury-rigged Asgard device and other similar technologies); the Knowledge skill used must focus on the particular race in question.
+
+\section{Linea's Plague (Prisoners)}
+Linea's plague is the disease she created that eventually wiped out half the population of Rillaan. She introduced this disease in hopes of ``curing'' it and ensuring herself a seat among the Taldor.
+
+The original disease was similar to hemorrhagic fever. Symptoms include headache, muscle ache, fever, and in later phases, nausea, fatigue, and hemorrhaging as the organs in the body break down.
+
+Linea's ``cure'' augmented the disease, causing heightened symptoms (strong headache, higher fever, etc.), and also caused the disease to become airborne. In game terms, the ``cure'' decreases the onset time, at the same time increasing both the DC for Fort saves to resist the disease's effect, and the damage the disease does to its victims. See Table~\ref{tab:lineas-plague} for more information.
+
+\begin{table*}[!htbp]
+\caption{Linea's Plague}\label{tab:lineas-plague}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\textwidth}{l c l l >{\raggedright\arraybackslash}X l l >{\raggedright\arraybackslash}X}
+\textbf{Contagion} & \textbf{CR} & \textbf{Onset Time} & \textbf{Save} & \textbf{Damage/ Effect} & \textbf{Onset Time} & \textbf{Save} & \textbf{Damage/ Effect}\\
+\multicolumn{2}{l}{} & \multicolumn{3}{c}{\textit{Primary Phase}} & \multicolumn{3}{c}{\textit{Secondary Phase}}\\
+Original & 7 & 2d6 days & Fort (DC 16) & 1 Con & 1d6 days & Fort (DC 18) & 1d4 Con, 1d4 Str\\
+Augmented & 20 & 1d6 days & Fort (DC 20) & 1d4 Con & 1d4 days & Fort (DC 25) & 2d4 Con, 2d4 Str\\
+\end{tabularx}
+\end{table*}
+
+\section{Mind Control (Family)}
+Sometimes, it's much better to turn an enemy into a tool than kill him. A common tactic employed by the Goa'uld and the SGC's less savory foes is mind-control (often vulgarly referred to as ``brainwashing''). The victim's psyche is fractured and distorted to produce the desired effect. While simple brainwashing can conceal memories or implant false ones, more complex manipulations can change the victim's attitudes or even program actions that are triggered later under the appropriate stimuli.
+
+While the Tauri and similarly non-advanced villains are limited to drugs, psychological torture and physical abuse, the Goa'uld and the more advanced races have a much broader range of chemical and technological tools available, Chemicals such as nish'ta (see the Stargate SG-1 core rulebook, page 418) and kash'ta (see the Season One sourcebook, page 147) figure prominently in converting the enemies of the Goa'uld into obedient, expendable catspaws, servants and slaves. The most insidious are those transformed into the deadly zatarc assassins employed by the System Lords (more information on these unfortunates will appear in the upcoming Season Four sourcebook).
+
+\textit{Mechanics:} Mind-control is handled as a complex skill check (see page \hyperref[pg:core:181]{\pageref*{pg:core:181}}). In the case of memory alteration (or brainwashing) a specific memory is targeted. For attitude adjustment, the target's attitude to an individual or organization undergoes alteration. When mental conditioning is employed, both the triggering circumstance and the programmed actions must be defined. The method of mind-control employed determines the complex skill check's interval as well as the error range for both participants (see Table~\ref{tab:mind-control-methods}: Mind Control Methods) and the difficulty of detecting and removing the effects.
+
+\begin{itemize}
+\item \itemanchor{chemical}\textbf{Chemical:} The subject is injected with a variety of mind-altering drugs designed to weaken the will and confuse the senses. Such methods are quick but are often erratic---memories or personality traits may return abruptly or the victim may suffer permanent brain damage. Working space for such an operation is minimal, requiring only a quiet place to secure the victim and sufficient drugs to complete the task. The controller must spend 4 gear picks per interval for the chemicals required for this procedure (plus any additional RP costs for technological enhancements).
+\item \itemanchor{hybrid}\textbf{Hybrid:} Combining chemical and psychological brainwashing, this method is a trade-off between speed and reliability. It requires more space (at least two rooms---one for the observer and the other for the victim) and still requires the drugs, though fewer than with strictly chemical conditioning (2 gear picks are required per 1d4 days Fort (DC 25) 2d4 Con, 2d4 Str interval to provide the necessary chemicals plus any additional resource point costs for technological enhancements).
+\item \itemanchor{psychological}\textbf{Psychological:} Through sleep deprivation, aversion therapy and other, relatively non-invasive methods, the target's memories and/or personality are altered. Psychological flaws are twisted to serve the controller's needs, as are any deep-seated resentments and desires. While this method is slower, it can be very finely controlled and leaves few traces. As with hybrid methods, two rooms are needed: one for the target to move around in as required and a second for the controller to monitor the target during the procedure (costing 1 gear pick per target). Other than this (and any technological enhancements employed), this form of mind-control has no other expense.
+\item \itemanchor{technological}\textbf{Technological:} With the use of such things as sensory-deprivation tanks, brain-wave monitors, direct mind interfaces, pleasure/pain conditioning and other scientific ``advances'' considerable pressure can be brought to bear on the unfortunate subject. Many of these techniques are highly invasive and may have extensive additional requirements (high-grade power supplies, computer storage, medical theatres or support staff). In extreme cases, the target may find himself in a VR, reliving subtly twisted experiences and memories again and again at the controller's whim, or have his original personality stamped out and replaced with surrogate memories. In general, technologicalbased mind-control attempts substitute the Computer skill for the Sense Motive skill---the contest is more between the equipment and the victim rather than the mind controller imposing his will upon the victim directly.
+\end{itemize}
+
+Specific rules covering each advanced technology are not possible and must be judged on a case-by-case basis by the GM. Often such devices merely improve one of the previous methods such as reducing the mind-control time interval, increasing the Target's Will DC, increasing the effect of the mind-control (additional attitude steps or more programmed ``puppet'' actions) or increasing the Detection and/or Recovery DC. Additional RP costs required vary wildly depending on the technology used, 1en
+
+\oldsubsubsection*{Running the Mind-Control Attempt}\phantomsection\label{s2r:runningthemindcontrolattempt}
+The most important requirement of any mind-control attempt is a captive audience. Even the simplest memory suppression requires holding the target for several days of careful conditioning. Psychological conditioning and programming are much more difficult and require greater time and expertise to ensure success,
+
+The complex skill check for both parties (controller and target) is equal to the opponent's character level plus (opponent's Concentration ranks (minimum 1) $\times$ 10). In the case of conditioning, the controller's DC is increased by 50\% (rounding up) modified as per circumstance (see Table~\ref{tab:mind-control-methods} Mind Control Method). In the case of programming, the DC is doubled.
+
+\textit{Example:} An 8th level Goa'uld scientist with 6 ranks of Concentration is attempting to remove the memories of a 3rd level Jaffa guardian with 2 ranks of Concentration. The Goa'uld's target number is 23 (3 + (2 x10)) but the Jaffa must overcome a DC of 68 (8 + (6x10)! If the Goa'uld were to attempt to condition the Jaffa, his DC would become 35 (23 + 12). If he wished to program his victim, the base target number would increase to 45! In both cases, the victim's target number remains 68,
+
+At the end of each complex check interval, the controller makes a Sense Motive (or Computer) check against his DC, subtracting the target's Will save bonus and adding the result to his running complex check total. Also, at the end of each complex check interval, the victim makes a Will save, adding the result to his running complex check total.
+
+If the controller scores a critical success, he may do one of the following: eliminate an additional memory (brainwashing), increase the severity of conditioning one step (conditioning), or program an additional round of actions (programming) once the procedure is complete. If the target scores a critical success, the procedure's detection/recovery DC is lowered by 2. Both of these effects are cumulative, stacking with the effects gained during previous intervals.
+
+\textit{Note:} A controller can select a lesser result (e.g. allowing alteration of a memory while engaged in programming the target) but never a greater one.
+
+If either the controller or the target rolls an error, the target suffers 2 points of temporary Intelligence damage. This damage is recovered at a rate of 1 point per day. Furtherhermore, the opponent immediately adds \#10 to his complex check total.
+
+If the controller reaches his DC first, he may do one of the following (or more if he made one or more critical successes):
+
+\begin{itemize}
+\item Selectively erase one target memory of one hour or less and replace it with memories of his own devising.
+\item Alter the subject's disposition to a person or organization by up to three levels.
+\item Force the subject to perform in a specified fashion for one round once a specific triggering situation is met.
+\end{itemize}
+In all cases, memory of the time spent in the mind-control process is erased or replaced.
+
+If the subject reaches his DC first, however, the process appears to be successful but is actually a failure. The controller may not make any further mind-control attempts on the subject until he has increased his Sense Motive by at least +1 ranks.
+
+With a critical failure by either party, the target must make a Will save (DC 15) or suffer one point of severe Intelligence damage. This damage is recovered at a rate of 1 point per month. In addition, if the controller suffers a critical failure, the entire attempt is a failure and he may not make any further mind control-attempts on the subject until he has increased his Sense Motive by at least +1 ranks.
+
+\oldsubsubsection*{Recovering from Mind Control}\phantomsection\label{s2r:recoveringfrommindcontrol}
+If the target is able to converse with teammates or a psychologist, or returns to his home environment, there is a chance that the effects of mind-control will be noticed---either by his associates or by the target himself. Two conditions must be met first, however.
+
+First, the subject or someone else must have a reasonable excuse to justify his questions about the subject's state of mind. Searching for what happened during a period of missing time is acceptable, as are the routine psychological assessments performed by the SGC. Blatant changes in behavior or attitude may automatically justify such a check.
+
+The person investigating the subject's state of mind must succeed with a Sense Motive check. The DC is based on the mind-control technique used as well as the severity of the effect. If someone other than the subject makes this check, they gain a circumstance bonus equal to any remaining Intelligence damage the subject suffered during the process (see previous). Further, anyone with 5 or more ranks in Profession (Psychologist) or another applicable skill gains an additional +2 bonus to the check, as per the GM's discretion.
+
+At the GM's discretion, more invasive methods can also be used such as electro-shock therapy. Indeed, it is possible to use mind control techniques to undo the effects of previous mental alterations (e.g. nish'ta).
+
+If the Sense Motive check to notice something is wrong fails, it may only be retried by another person with a total Sense Motive skill bonus greater than that of the person who failed.
+
+Once detected, the subject may make an education check with a DC equal to the Mind Control Detection/Recover DC (see Table~\ref{tab:mind-control-methods}: Mind Control Methods). With a success, he regains a missing memory or adjusted attitude (chosen by the GM). With a critical success, the target regains all lost memories and any altered attitudes return to normal (if more than one change was made). With a critical failure, these changes may become permanent---memories are lost forever or attitudes changed irrevocably.
+
+Programmed activities are much harder to eradicate---it is often best to let the suspected scenario play out. Faking the situation required to activate the subject's programming is a dangerous but often-successful tactic employed to ``deprogram'' a victim.
+
+\begin{sidebox}{Interrogation Bundle}
+\begin{itemize}
+\item Sinister black attach\'e case (to store bundle)
+\item First aid kit
+\item 2 pairs of handcuffs
+\item Personal tape recorder
+\item Lie detector, polygraph
+\item 2 doses of truth serum and 2 syringes
+\item 2 antidote shots
+\item 2 stimulant shots
+\item Duct tape
+\item Blindfold
+\item Very loud music CD's
+\item CD player with speakers
+\item 2 sets of earplugs
+\end{itemize}
+Note that this bundle is normally used only by the NID and similar agencies. The SGC refuses to resort to such tactics, and alien organizations have their own means of eliciting the desired results\ldots
+
+Rules for truth serum can be found on page \hyperref[pg:core:440]{\pageref*{pg:core:440}}. It is administered as a shot, using the same rules as knockout drugs found on page \hyperref[pg:core:318]{\pageref*{pg:core:318}}.
+\end{sidebox}
+\begin{table}[!htbp]
+\phantomsection\label{tab:mind-control-modifiers}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\textbf{Mind Control Modifier} & \textbf{Effect}\\
+Nish'ta or other advanced drugs & $-$5 to subject's Will check\\
+Advanced Equipment (choose one or more) & Reduce check interval 50\%; +10 Detection/Recovery DC; $-$2 Error Range; +/$-$10 to Subject Will check\\
+Subject feels betrayed by target of attitude or conditioning (e.g. Teal'c's abandonment of Rya'c) & +5 to +10 bonus on Controller's check\\
+Backgrounds & +/$-$2 per level of Background to subject Will Check (as appropriate)\\
+\end{tabularx}
+\end{table}
+
+
+\section{Naquadah Poisoning (Need)}
+Hard labor in naquadah mines is debilitating to the human physiology. Constant inhalation of naquadah dust and absorption of naquadah particles through the skin slowly weakens the human immune system.
+
+At the end of each day a human works for eight or more hours in a naquadah-rich environment (such as a mine, GM's discretion), he must make a Fortitude save (DC 10 + consecutive hours worked) or suffer 1 point of temporary Constitution damage per eight hours of labor. This damage usually heals as normal (1 point per 24 hours), but if the victim spends over 4 hours in a naquadah-rich environment during a 24-hour period, he may not heal Constitution damage that day.
+
+\section{Sarcophagus Addiction (Need)}
+Goa'uld sarcophagi possess miraculous healing powers, but at a price. Characters revived through the use of a sarcophagus lose 1,000 XP, as described on page 419 of the Stargate SG-1 core rulebook. However, it is not unheard of for characters with lesser injuries to use a sarcophagus, with proportionate XP penalties, as noted on the table below.
+
+\begin{table}[!htbp]
+\phantomsection\label{tab:sarcophagus-xp}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c}
+\textbf{Character Is...} & \textbf{Penalty}\\
+Dying & 1,000\\
+Unconscious & 1,500\\
+Wounded & 1,750\\
+\end{tabularx}
+\end{table}
+
+If a character who has all of his wound points uses a sarcophagus, he does not suffer any XP loss. Instead, a character who spends one hour in a sarcophagus when healthy gains a +1 morale bonus to all damage rolls and saving throws for eight hours following its use. This bonus stacks with additional uses of the sarcophagus itself (to a maximum bonus of +4), but not with other morale bonuses. However, once all bonuses granted by sarcophagus use elapse, the character enters a down period, and suffers a -4 penalty to attack and damage rolls, saving throws, and skill checks for each use of the sarcophagus since his last down period. These penalties last 24 hours. Using a sarcophagus during a down period negates these penalties for 8 hours, but grants no bonus. Further, if the character uses a sarcophagus during a down period, the down period is extended for an additional 8 hours for each use (though the character suffers only a flat -4 penalty after the initial down period, regardless of how many times he uses the sarcophagus during the initial 24 hour down period).
+
+\begin{table}[!htbp]
+\caption{Mind Control Methods}\label{tab:mind-control-methods}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c c c}
+\textbf{Method} & \textbf{Error Range} & \textbf{Detection/ Recover DC*} & \textbf{Check Interval}\\
+\hyperref[item:chemical]{Chemical} & 1--5 & 20 & 6 hours\\
+\hyperref[item:hybrid]{Hybrid} & 1--4 & 25 & 8 hours\\
+\hyperref[item:psychological]{Psychological} & 1--2 & 30 & 2 days\\
+\hyperref[item:technological]{Technological} & 1--3 & 30 & 1 day\\
+\end{tabularx}
+\par\smallskip\footnotesize * +10 to Recovery DC (but not detection) from Attitude Adjustment, +20 for Detection/Recovery DC for Mental Conditioning.
+\end{table}
+
+\textit{Example:} Daniel Jackson spends 1 hour in a sarcophagus. For the next eight hours, he gains a +1 morale bonus to damage rolls and saving throws. 3 hours later, he uses the sarcophagus again, gaining a total bonus of +2 to these rolls for the next 5 hours, and a +1 bonus for 3 hours after that. At the end of this time, he enters the down period. For the next 24 hours, he suffers a -8 penalty to attack and damage rolls, saving throws, and skill checks. He uses the sarcophagus once more with 8 hours left in his down period, negating these penalties. However, at the end of his initial 24 hour down period, he suffers a further down period of 8 hours, but at a penalty of only -4. After that, all penalties elapse. He's kicked the sarcophagus habit.
+
+\section{Time Travel (1969)}
+SG-1's abortive mission to P2X-555 conclusively demonstrated that Stargates can be used to travel through time as well as space. However, the physics involved are sufficiently hazardous that no Stargate-using race is known to practice it. Until such time as the ramifications of changing history are more fully understood, the SGC has placed a unilateral ban on experiments with this technique, and gate activity is severely restricted during periods of high solar activity.
+
+This being said, time travel is a useful plot device with which the GM can abuse errant players. A complete discussion of the techniques and physics involved is beyond the scope of this book, but the following guidelines should help.
+
+\oldsubsubsection*{Initiating Time Travel}\phantomsection\label{s2r:initiatingtimetravel}
+As described in the entry for 1969 (see \textit{Season Two}, page 72), Stargate-based time travel occurs when the path of a gate's wormhole passes through the plasma of a solar flare (or, theoretically, another such high-energy substance). The wormhole loops back on the same gate from which it originated, but arrives at the gate's location at a time determined by the energies to which it was subjected. This is best handled as a plot device, either pre-planned (e.g. running the events of 1969 for a player character SG team) or through catastrophic ill-fortune when dialing a gate (e.g. activating a dialing error with five action dice). With current technology, predicting a solar flare is impossible, and plotting a gate activation to go to a specific time is laughably implausible. Thus, under normal circumstances, time travel should occur entirely at the GM's discretion, and to a time of his choosing.
+
+If a character really wants to try to predict a solar flare, he needs access to an observatory capable of resolving the details of individual sunspots, and must succeed in a complex Knowledge (Astronomy) skill check (DC 250, interval of 24 hours). Success gives the character the time of one upcoming solar flare within the next 1d20 hours. Calculating a gate activation to arrive at a specific time requires knowledge of an upcoming flare, continuous use of a computer with a power rating of +15 or better, and success in a complex Knowledge (Astronomy) skill check (DC 500, interval of 4 hours). Success on this second roll provides the character with the precise time window (1d6 rounds long) during which travelers through the Stargate will arrive at the desired time. Entering the gate outside this window results in arrival in yet another time of the GM's choice.
+
+\oldsubsubsection*{Changing the Past}\phantomsection\label{s2r:changingthepast}
+There are several theories on the effects of changing history through time travel. In the world of Stargate SG-1, empirical evidence from later seasons' episodes suggests that it is, in fact, possible to change the course of events via time travel. However, as demonstrated in 1969, history also seems to be a closed loop, with certain events already predetermined. The ``canonical'' answer seems to be that history has a way of glossing over minor alterations, but major alterations can have world-changing effects. The GM is encouraged to inflict his own consequences on characters who attempt to meddle with the past.
+
+\section{New Template}
+
+\oldsubsubsection*{Cauldron-Born}\phantomsection\label{lgr:cauldronborn}
+The Cauldron-Born are the mindless killing machines which Arawn creates using the Black Cauldron (see \textit{Living Gods}, pages 69 and 144). Each Cauldron-Born has a single individual's voice imprinted into his mind, and is incapable of disobeying any orders given in that voice. Some Cauldron-Born are imprinted with Arawn's voice, but most are imprinted with the voice of the Jaffa general who commands them. All, however, serve Mannanan unquestioningly; no CauldronBorn exist outside his ranks.
+
+When a character is placed in the Cauldron, the following template may be applied to the character's statistics:
+
+\textbf{Wounds:} Same as the character.
+
+\textbf{Vitality:} Same as the character.
+
+\textbf{Speed:} Same as the character.
+
+\textbf{Defense:} Same as the character.
+
+\textbf{Damage:} Same as the character.
+
+\textbf{Special Qualities:} The following special qualities are added to Cauldron-Born characters:
+
+All Int-based skills are immediately halved. Furthermore, all in-class Int-based skills are now considered cross-class; formerly cross-class skills now cost 3 skill points per rank, not 2.
+
+Dexterity bonuses no longer apply to the character's defense bonus (he is always considered to be flat-footed).
+
+The character cannot make a Will save to resist any orders given by the person whose voice is imprinted on his mind. (``Obey this person'' is an acceptable order.) Recordings of that voice will also work; computerized reconstructions can be resisted with a Will save (DC 20). Success means that the Cauldron-Born will ignore that particular recording. Subsequent or different recordings merit another save.
+
+If the character previously had the Symbiote feat, he loses it and all feats which depend on it---the larva died with him. He suffers none of the usual penalties for losing a symbiote, however; it is as if he never had nor needed a symbiote.
+
+The character can no longer express himself verbally in any way; he can neither speak nor write.
+
+\textbf{Saves:} Same as the character, except as noted above.
+
+\textbf{Abilities:} +2 to Constitution, -6 to Intelligence.
+
+\textbf{Skills:} Same as the character.
+
+\textbf{Feats:} The character acquires the bonus feats Endurance and Coolness Under Fire. The character acquires the next feat he does not already have in the feat tree that begins with Power Attack. For instance, if the character did not already have Power Attack, he gains it; if he already had Great Cleave, he gains Cleaving Charge, and so on. All prerequisites for these feats---including minimum skill ranks and base attack bonus minimums---are waived.

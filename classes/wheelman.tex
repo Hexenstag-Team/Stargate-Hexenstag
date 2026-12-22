@@ -3,7 +3,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{multicols}{2}
 
-The wheelman thrives on high-speed chases and the rush of deadly battles. He is both the team’s vehicle specialist and a trained combatant second only to the soldier class. Without a wheelman, the team might find itself unable to cope when a mission requires breakneck speed and nerves of steel, or a quick getaway.
+The wheelman thrives on high-speed chases and the rush of deadly battles. He is both the team’s vehicle specialist and a trained combatant second only to the \linkclass{Soldier}{soldier} class. Without a wheelman, the team might find itself unable to cope when a mission requires breakneck speed and nerves of steel, or a quick getaway.
 
 \columnbreak
 
@@ -13,39 +13,6 @@ The wheelman thrives on high-speed chases and the rush of deadly battles. He is 
 
 \end{multicols}
 
-\begin{table}[htb]
-\rowcolors{1}{white}{stargateblue}
-\raggedright
-\begin{tabular}{l c}
-\textbf{Class Skill} & \textbf{Key Ability}\\
-
-Balance & Dex\\
-Boating & Dex\\
-Craft & Int\\
-Demolitions & Int\\
-Disguise & Cha\\
-Driver & Dex\\
-Escape Artist	& Dex\\
-Handle Animal &Cha\\
-Intimidate & Str/Cha\\
-Jump & Str\\
-Mechanics & Int\\
-Open Lock & Dex\\
-Perform & Cha\\
-Pilot & Dex\\
-Profession & Wis\\
-Sport & Str/Dex\\
-Spot & Wis\\
-Surveillance & Wis\\
-Survival & Wis\\
-Swim & Str\\
-
-\multicolumn{2}{l}{\cellcolor{white}}\\
-\multicolumn{2}{l}{\cellcolor{white}\textbf{Skills/Level:} 6 + Intelligence Bonus}\\
-\end{tabular}
-\end{table}
-
-\pagebreak
 
 \goodbab{}
 \poorfor{}
@@ -56,13 +23,7 @@ Swim & Str\\
 \modegear{}
 \moderes{}
 
-\begin{table}[ht]
-\caption{The \currentclassname}
-\begin{adjustbox}{width=\columnwidth,center}
-\rowcolors{1}{white}{stargateblue}
-\begin{tabular}{l c c c c c c c c l}
-
-\textbf{Level} & \textbf{BAB} & \textbf{Fort} & \textbf{Reflex} & \textbf{Will} & \textbf{Defense} & \textbf{Initiative} & \textbf{Gear Picks} & \textbf{Res Pts} & \textbf{Special}\\
+\begin{baseclasstable}
 \levelone{Starting Feats, Daredevil, Custom Ride (4 RP) \textsuperscript{*}, Lucky \textsuperscript{*}}
 \leveltwo{Kick Start 1/Session}
 \levelthree{Bonus Feat}
@@ -83,52 +44,72 @@ Swim & Str\\
 \leveleighteen{Elbow Grease +10}
 \levelnineteen{Bonus Feat, Kick Start 3/Session}
 \leveltwenty{Familiarity +5, Soup Her Up (50\%), Custom Ride (9 RP) \textsuperscript{*}}
+\end{baseclasstable}
 
-\multicolumn{10}{l}{\cellcolor{white}}\\
-\multicolumn{10}{l}{\cellcolor{white}\textbf{\textsuperscript{*} Core Ability} - A character only ever gains the core abilities of the first base dass and the first prestige class he chooses.}\\
-\end{tabular}
-\end{adjustbox}
-\end{table}
-
+% keep Class Features and the skills table on the same page
+\needspace{25\baselineskip}
 \classfeatures
 
+\classskills{
+\linkskill{Balance} & Dex\\
+\linkskill{Boating} & Dex\\
+\linkskill{Craft} & Int\\
+\linkskill{Demolitions} & Int\\
+\linkskill{Disguise} & Cha\\
+\linkskill{Driver} & Dex\\
+\linkskill{Escape Artist} & Dex\\
+\linkskill{Handle Animal} & Cha\\
+\linkskill{Intimidate} & Str/Cha\\
+\linkskill{Jump} & Str\\
+\linkskill{Mechanics} & Int\\
+\linkskill{Open Lock} & Dex\\
+\linkskill{Perform} & Cha\\
+\linkskill{Pilot} & Dex\\
+\linkskill{Profession} & Wis\\
+\linkskill{Sport} & Str/Dex\\
+\linkskill{Spot} & Wis\\
+\linkskill{Surveillance} & Wis\\
+\linkskill{Survival} & Wis\\
+\linkskill{Swim} & Str\\
+\skillsperlevel{6 + Intelligence Bonus}
+}
 \textbf{Starting Feats:} The wheelman begins play with the following feats:
 
 Armor Proficiency (Light)
 
 Armor Proficiency (Medium)
 
-Weapon Group Proficiency (Handgun)
+\linkfeat{Weapon Group Proficiency} (Handgun)
 
-Weapon Group Proficiency (Melee)
+\linkfeat{Weapon Group Proficiency} (Melee)
 
-Weapon Group Proficiency (Rifle)
+\linkfeat{Weapon Group Proficiency} (Rifle)
 
-Weapon Group Proficiency (Tactical)
+\linkfeat{Weapon Group Proficiency} (Tactical)
 
-\textbf{Custom Ride:} At the start of each mission, the wheelman gains 4 resource points with which he may requisition a team vehicle, vehicles, or vehicular improvements. This bonus increases by an additional 1 resource point at 4th level, and for every 4 class levels gained thereafter.
+\phantomsection\label{pg:fs:89}\textbf{Custom Ride:} At the start of each mission, the wheelman gains 4 resource points with which he may requisition a team vehicle, vehicles, or vehicular improvements. This bonus increases by an additional 1 resource point at 4th level, and for every 4 class levels gained thereafter.
 
 The wheelman may spend these resource points independently or together with his regular allotment, or may pool them with other team members’ resource points for more expensive vehicles and improvements. These bonus resource points may only be used to requisition vehicles and vehicular improvements.
 
-When multi-classing, these resource points are only received when the character gains a level in his wheelman class.
+When multi-classing, these resource points are only received when the character gains a level in his \linkclass{Wheelman}{wheelman} class.
 
 \vspace*{5pt}
 \tagline{\textbf{This is one of the \currentclassname's two core ability.}}
 
-\textbf{Lucky:} Whenever the wheelman spends 1 action die to increase a vehicle-related skill check (such as Mechanics or Driver), 2 dice are added instead of 1 (e.g. a 1st-level wheelman’s bonus of 1d4 becomes 2d4). In addition, the Gamemaster must spend 1 extra action die to activate each of the wheelman’s errors with a vehicle-related skill check as a critical failure.
+\textbf{Lucky:} Whenever the wheelman spends 1 action die to increase a vehicle-related skill check (such as \linkskill{Mechanics} or Driver), 2 dice are added instead of 1 (e.g. a 1st-level wheelman’s bonus of 1d4 becomes 2d4). In addition, the Gamemaster must spend 1 extra action die to activate each of the wheelman’s errors with a vehicle-related skill check as a critical failure.
 
 \vspace*{5pt}
 \tagline{\textbf{This is one of the \currentclassname's two core ability.}}
 
 \textbf{Daredevil:} During a vehicular scene, the wheelman may choose daredevil-only maneuvers and weather certain other maneuvers more easily.
 
-\textbf{Kick Start:} Starting at 2nd level, once per session, the wheelman may change a failed Mechanics skill check to a success by giving the target device a whack in frustration.
+\textbf{Kick Start:} Starting at 2nd level, once per session, the wheelman may change a failed \linkskill{Mechanics} skill check to a success by giving the target device a whack in frustration.
 
 At 11th level, the wheelman may use this ability up to twice per session, and at 19th level, the wheelman may use this ability up to three times per session.
 
-\textbf{Bonus Feat:} At 3rd level, the wheelman gains the Speed Demon feat or 1 bonus chase feat. He must meet all prerequisites for the feat before choosing it.
+\textbf{Bonus Feat:} At 3rd level, the wheelman gains the \linkfeat{Speed Demon} feat or 1 bonus chase feat. He must meet all prerequisites for the feat before choosing it.
 
-At 5th level and for every 2 class levels gained thereafter, the wheelman gains 1 additional bonus chase feat or an Advanced Skill feat with Speed Demon as a prerequisite, with the same restrictions.
+At 5th level and for every 2 class levels gained thereafter, the wheelman gains 1 additional bonus chase feat or an Advanced Skill feat with \linkfeat{Speed Demon} as a prerequisite, with the same restrictions.
 
 \textbf{Familiarity:} Starting at 4th level, at the start of each mission, the wheelman may designate any 1 vehicle that he’s already operated in play for at least 20 days minus a number of days equal to his Wisdom modifier as ‘familiar’. The wheelman may designate his custom ride as familiar if he wishes.
 

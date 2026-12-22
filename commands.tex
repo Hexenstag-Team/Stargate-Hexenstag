@@ -54,6 +54,26 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \newcommand{\todo}[1]{\index{todo!#1}}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% Table Helpers
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% \treeindent{n}: gray tree marker, pushed in n em (n may be 0).
+\newcommand{\treeindent}[1]{\hspace*{#1em}\textcolor{gray}{\rule[0.3ex]{0.4pt}{1.3ex}\rule[0.3ex]{0.6em}{0.4pt}}\,}
+% \subrow[depth]: start of a table row that belongs to the row above it
+% (a weapon's calibers, a specialty's sub-specialties). Depth 1 by default.
+\newcommand{\subrow}[1][1]{\hspace*{.2cm}\treeindent{\the\numexpr#1-1\relax}}
+% \booktag{S1}: small gray tag after a name in a merged table or list, naming
+% the supplement it comes from (no tag = core rulebook). \booktagkey spells them out.
+\newcommand{\booktag}[1]{\,\textcolor{gray}{\textsuperscript{\scriptsize #1}}}
+\newcommand{\booktagkey}{FS = \textit{First Steps}, LG = \textit{Living Gods}, S1 = \textit{Season 1: Fantastic Frontiers}, S2 = \textit{Season 2: Friends \& Foes}}
+% required feats shown in red in the feat summary tables
+\newcommand{\featreq}[1]{\textcolor{red!75!black}{\textbf{\textit{#1}}}}
+% \tablebookmark{title}{anchor}{level}: a Contents (PDF bookmark) entry that jumps to
+% an anchor made with \hypertarget, so a section can link to its table elsewhere.
+\makeatletter
+\newcommand{\tablebookmark}[3]{\Hy@writebookmark{}{#1}{#2}{#3}{toc}}
+\makeatother
+
 \newcommand{\tagline}[1]{\vspace{-6pt} \textit{#1} \medskip{}}
 
 \newcommand{\gameterm}[1]{#1\index{#1}}
@@ -83,13 +103,7 @@
 }
 
 
-
-
-
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\newcommand{\raceentry}[1]{\oldsubsection{#1}\index{#1}\label{race:#1}}
-
 \newcommand{\skillentry}[2]{\oldsubsubsection[#1]{#1 #2}\index{#1 (skill)}\label{skill:#1}}
 
 \NewDocumentCommand\featentry{m+g}{%
@@ -98,17 +112,6 @@
     {\oldsubsubsection[#1]{#1 #2}\label{feat:#1}}%second arg, special type of feat
 }
 
-\newcommand{\spellentry}[1]{\oldsubsubsection{#1}\label{spell:#1}}
-
-\newcommand{\domainentry}[1]{\oldsubsection{#1 Domain}\label{domain:#1}}
-
-\newcommand{\sphereentry}[1]{\oldsubsection{#1 Sphere}\label{sphere:#1}}
-
-\NewDocumentCommand\linkrace{m+g}{%
-  \IfNoValueTF{#2}
-    {\hyperref[race:#1]{#1}}%no second arg, display is same as link
-    {\hyperref[race:#1]{#2}}%second arg, link to first and display second
-}
 \NewDocumentCommand\linkclass{m+g}{%
   \IfNoValueTF{#2}
     {\hyperref[class:#1]{#1}}%no second arg, display is same as link
@@ -123,11 +126,6 @@
   \IfNoValueTF{#2}
     {\hyperref[feat:#1]{#1}}%no second arg, display is same as link
     {\hyperref[feat:#1]{#2}}%second arg, link to first and display second
-}
-\NewDocumentCommand\linkspell{m+g}{%
-  \IfNoValueTF{#2}
-    {\hyperref[spell:#1]{#1}}%no second arg, display is same as link
-    {\hyperref[spell:#1]{#2}}%second arg, link to first and display second
 }
 \NewDocumentCommand\linkcondition{m+g}{%
   \IfNoValueTF{#2}
@@ -144,30 +142,10 @@
     {\hyperref[sec:#1]{#1}}%no second arg, display is same as link
     {\hyperref[sec:#1]{#2}}%second arg, link to first and display second
 }
-\NewDocumentCommand\linkdomain{m+g}{%
-  \IfNoValueTF{#2}
-    {\hyperref[domain:#1]{#1}}%no second arg, display is same as link
-    {\hyperref[domain:#1]{#2}}%second arg, link to first and display second
-}
-\NewDocumentCommand\linksphere{m+g}{%
-  \IfNoValueTF{#2}
-    {\hyperref[sphere:#1]{#1}}%no second arg, display is same as link
-    {\hyperref[sphere:#1]{#2}}%second arg, link to first and display second
-}
-\newcommand{\combatfeat}[6]{{#1} \\ \textbf{+0:} #2 \\ \textbf{+1:} #3  \\ \textbf{+6:} #4 \\ \textbf{+11:} #5 \\ \textbf{+16:} #6 \bigskip }
-\newcommand{\skillfeat}[7]{{#1} \\ \textbf{#2}\\ \textbf{0:} #3 \\ \textbf{4:} #4 \\ \textbf{9:} #5 \\ \textbf{14:} #6 \\ \textbf{19:} #7 \bigskip }
 \newcommand{\descfeat}[4]{{#1} \\ \textbf{Prerequisite:} #2 \\ \textbf{Benefit:} #3 \\ \textbf{Special:} #4 \bigskip }
 \newcommand{\shortdescfeat}[3]{{#1} \\ \textbf{Prerequisite:} #2 \\ \textbf{Benefit:} #3 \bigskip }
 \newcommand{\shortfeat}[2]{{#1} \\ \textbf{Benefit:} #2 \bigskip }
 \newcommand{\shortfeatspl}[3]{{#1} \\ \textbf{Benefit:} #2 \\ \textbf{Special:} #3 \bigskip }
-\newcommand{\dragonwroughtfeat}[6]{{#1} \\ \textbf{Prerequisite:} #2 \\ \textbf{Sorcerer Casters Level:}\\ \textbf{1:} #3 \\ \textbf{3:} #4 \\ \textbf{6:} #5 \\ \textbf{12:} #6 \bigskip }
-
-\newcommand{\skillarmor}[7]{\textbf{#1} \\ {#2}\\ \textbf{#3} \\ \textbf{4:} #4 \\ \textbf{8:} #5 \\ \textbf{13:} #6 \\ \textbf{18:} #7 \bigskip }
-\newcommand{\attackarmor}[7]{\textbf{#1} \\ {#2}\\ \textbf{#3} \\ \textbf{+1:} #4 \\ \textbf{+5:} #5 \\ \textbf{+10:} #6 \\ \textbf{+15:} #7 \bigskip }
-
-\newcommand{\domain}[1]{ {\domainentry{#1}}}
-\newcommand{\sphere}[1]{ {\sphereentry{#1}}}
-
 \newcommand{\testempty}{\empty}
 \newcommand{\isempty}{\empty}
 
@@ -211,22 +189,6 @@
 \end{center}
 }
 
-\newenvironment{spellperdaybasictable}
-{
-\begin{table}[htb]
-\rowcolors{1}{stargateblue}{white}
-\caption{Bonus Spells by Level}
-\small
-\centering
-\begin{tabular}{l l c c c l *{9}{c}}
-\multicolumn{3}{c}{\cellcolor{white}} & \multicolumn{8}{c}{\cellcolor{white}\textbf{Bonus Spells by Spell Level}}\\
-\textbf{Score} & \textbf{Modifier} & \textbf{0} & \textbf{1st} & \textbf{2nd} & \textbf{3rd}& \textbf{4th}&\textbf{5th}&\textbf{6th}&\textbf{7th}&\textbf{8th}&\textbf{9th}\\
-}{
-\end{tabular}
-\end{table}
-}
-
-
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \newenvironment{changemargin}[2]{%
@@ -250,7 +212,6 @@
 \newcommand{\currentclassname}{foo}
 \newcommand{\classentry}[1]{\oldsubsection{#1}\index{#1}\label{class:#1}\renewcommand{\currentclassname}{#1}}
 %\newcommand{\Requirements}{\oldsubsubsection*{Requirements}}
-%\newcommand{\Basics}{\oldsubsubsection*{Basics}}
 \newcommand{\classfeatures}{\oldsubsubsection*{Class Features}
 All of the following are class features of the \currentclassname}
 
@@ -319,18 +280,100 @@ All of the following are class features of the \currentclassname}
 
 \newenvironment{classtable}
 {
-\begin{table}[htb]
+\begin{table}[!htb]
 \rowcolors{1}{white}{stargateblue}
 \caption{The \currentclassname}
 \small
 \centering
+\begin{adjustbox}{max width=\columnwidth,center}
 \begin{tabular}{l c c c c c c c c l}
-\textbf{Level} & \textbf{BAB} & \textbf{Fort} & \textbf{Reflex} & \textbf{Will} & \textbf{Defense} & \textbf{Initiative} & \textbf{Gear Picks} & \textbf{Res Pts} & \textbf{Special}\\
+\classtableheader
 }{
 \end{tabular}
+\end{adjustbox}
+\end{table}
+\FloatBarrier
+}
+
+%A a new environment that sets up the class tables. Include the \level commands between \begin{classtable}.
+
+% The column headings shared by the base and prestige class tables.
+\newcommand{\classtableheader}{\textbf{Level} & \textbf{BAB} & \textbf{Fort} & \textbf{Reflex} & \textbf{Will} & \textbf{Defense} & \textbf{Initiative} & \textbf{Gear Picks} & \textbf{Res Pts} & \textbf{Special}\\}
+
+% Base class table: \begin{baseclasstable} \levelone{...} ... \leveltwenty{...} \end{baseclasstable}
+% Ends with the Core Ability note.
+\newenvironment{baseclasstable}
+{
+\begin{table}[ht]
+\caption{The \currentclassname}
+\begin{adjustbox}{width=\columnwidth,center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l c c c c c c c c l}
+\classtableheader
+}{
+\multicolumn{10}{l}{\cellcolor{white}}\\
+\multicolumn{10}{l}{\cellcolor{white}\textbf{\textsuperscript{*} Core Ability} - A character only ever gains the core abilities of the first base class and the first prestige class he chooses.}\\
+\end{tabular}
+\end{adjustbox}
 \end{table}
 }
-%A a new environment that sets up the class tables. Include the \level commands between \begin{classtable}.
+
+% NPC class table: \begin{npcclasstable}[optional note under the table]
+%   1st & vitality & BAB & Fort & Ref & Will & Def & Init & special\\ ...
+% \end{npcclasstable}
+\NewDocumentEnvironment{npcclasstable}{o}
+{%
+\begin{table}[!htb]
+\rowcolors{1}{white}{stargateblue}
+\caption{The \currentclassname}
+\small
+\centering
+\begin{adjustbox}{max width=\columnwidth,center}
+\begin{tabular}{l c c c c c c c l}
+\textbf{Level} & \textbf{Vitality} & \textbf{BAB} & \textbf{Fort} & \textbf{Reflex} & \textbf{Will} & \textbf{Defense} & \textbf{Initiative} & \textbf{Special}\\
+}{%
+\end{tabular}
+\end{adjustbox}
+\IfValueT{#1}{\par\footnotesize #1}%
+\end{table}
+}
+
+% Class skills box beside the class features (right side). It's a command,
+% not an environment, because wrapfig breaks inside an environment's group.
+% \classskills{                  heading "Class Skill"  (NPC classes: \classskills[Full Skill]{...})
+%   \linkskill{Bluff} & Cha\\
+%   \halfskills                  starts the Half Skill list (NPC classes)
+%   \skillsperlevel{4 + Intelligence Bonus}
+% }
+\NewDocumentCommand{\classskills}{O{Class Skill} +m}{%
+\begin{wraptable}{r}{0.45\textwidth}
+\vspace{-\baselineskip}
+\rowcolors{1}{white}{stargateblue}
+\small
+\begin{tabular}{l c}
+\textbf{#1} & \textbf{Key Ability}\\
+#2\end{tabular}
+\end{wraptable}%
+}
+\newcommand{\halfskills}{\textbf{Half Skill} & \textbf{Key Ability}\\}
+\newcommand{\skillsperlevel}[1]{\multicolumn{2}{l}{\cellcolor{white}}\\
+\multicolumn{2}{l}{\cellcolor{white}\textbf{Skills/Level:} #1}\\}
+
+% Specialty table: \begin{specialtytable}{Caption}[first column, default Specialty]
+%   rows \end{specialtytable}
+\NewDocumentEnvironment{specialtytable}{m O{Specialty}}
+{%
+\begin{table}[ht]
+\caption{#1}
+\begin{adjustbox}{width=\columnwidth, center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l l l}
+\textbf{#2} & \textbf{Ability Adjustments} & \textbf{Bonus Feat}\\
+}{%
+\end{tabular}
+\end{adjustbox}
+\end{table}
+}
 
 \newenvironment{extraclasstable}[1]
 {
@@ -347,54 +390,6 @@ All of the following are class features of the \currentclassname}
 }
 %A a new environment that sets up the class tables. Include the \level commands between \begin{classtable}
 
-\newenvironment{minorcastingclasstable}
-{
-\begin{table}[htb]
-\rowcolors{1}{stargateblue}{white}
-\caption{The \currentclassname}
-\small
-\centering
-\begin{tabular}{l l *{5}{c} l *{8}{c}}
-\multicolumn{6}{c}{\cellcolor{white}} & \multicolumn{6}{c}{\cellcolor{white} \textbf{Spells Per Day}}\\
-\textbf{Level} & \textbf{BAB} & \textbf{Fort} & \textbf{Ref} & \textbf{Will} & \textbf{Special} & \textbf{0}&\textbf{1}&\textbf{2}&\textbf{3}&\textbf{4}&\textbf{5}&\textbf{6}\\
-}{
-\end{tabular}
-\end{table}
-}
-%A a new environment similar to classtable, but with columns for a minor (zero through six) spell slot progression.
-%uses "reverse" rowcolors from the base classtable because of the extra row that says "spells per day"
-
-\newenvironment{fullcastingclasstable}
-{
-\begin{table}[htb]
-\rowcolors{1}{stargateblue}{white}
-\caption{The \currentclassname}
-\small
-\centering
-\begin{tabular}{l l c c c l *{10}{c}}
-\multicolumn{6}{c}{\cellcolor{white}} & \multicolumn{9}{c}{\cellcolor{white}\textbf{Spells Per Day}}\\
-\textbf{Level} & \textbf{BAB} & \textbf{Fort} & \textbf{Ref} & \textbf{Wil} & \textbf{Special}& \textbf{0}&\textbf{1}&\textbf{2}&\textbf{3}&\textbf{4}&\textbf{5}&\textbf{6}&\textbf{7}&\textbf{8}&\textbf{9}\\
-}{
-\end{tabular}
-\end{table}
-}
-
-\newenvironment{monkclasstable}
-{
-\begin{table}[htb]
-\rowcolors{1}{white}{stargateblue}
-\caption{The \currentclassname}
-\small
-\centering
-\begin{tabular}{l l *{3}{c} l c}
-\textbf{Level} & \textbf{BAB} & \textbf{Fort} & \textbf{Reflex} & \textbf{Will} & \textbf{Special} & \textbf{AC Bonus}\\
-}{
-\end{tabular}
-\end{table}
-}
-
-%Another environment for class tables, this one for full (0 through 9) spell slot progression.
-%uses "reverse" rowcolors from the base classtable because of the extra row that says "spells per day"
 
 \newcommand{\levelone}[1]{
 1st  & \ifx\gbab\isempty +1 \else\ifx\mbab\isempty +0 \else +0 \fi \fi
@@ -616,3 +611,105 @@ All of the following are class features of the \currentclassname}
 	 & \ifx\gear\isempty +12 \else\ifx\mgear\isempty +9 \else +6 \fi \fi
 	 & \ifx\res\isempty +20 \else\ifx\mres\isempty +15 \else +10 \fi \fi
 	 & #1 \\}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% Keep entries together
+%%% keepentry: an entry (feat, item, weapon...) is measured first. If it fits on
+%%% a page it is never split across pages; if it doesn't fit where it is, it
+%%% starts on the next page. Entries taller than \keepentrymax only keep their
+%%% heading and first few lines together.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newsavebox{\keepentrybox}
+\newlength{\keepentryheight}
+\newcommand{\keepentrymax}{0.6\textheight}
+\makeatletter\def\keepentry@gobblefive#1#2#3#4#5{}\makeatother
+\makeatletter
+\NewDocumentEnvironment{keepentry}{+b}{%
+  \par
+  \edef\keepentry@restore{%
+    \noexpand\setcounter{table}{\the\value{table}}%
+    \noexpand\setcounter{figure}{\the\value{figure}}%
+    \noexpand\setcounter{footnote}{\the\value{footnote}}%
+    \noexpand\setcounter{subsubsection}{\the\value{subsubsection}}%
+    \global\noexpand\Hy@linkcounter=\the\Hy@linkcounter\relax}%
+  \setbox\keepentrybox\vbox{\let\Hy@writebookmark\keepentry@gobblefive\hsize\linewidth\@parboxrestore\parindent=\keepentry@parindent #1}%
+  \keepentry@restore
+  \setlength{\keepentryheight}{\dimexpr\ht\keepentrybox+\dp\keepentrybox\relax}%
+  \ifdim\keepentryheight>\keepentrymax
+    \needspace{8\baselineskip}%
+  \else
+    \needspace{\keepentryheight}%
+  \fi
+  #1\par}{}
+\AtBeginDocument{\edef\keepentry@parindent{\the\parindent}}
+\makeatother
+
+%%% Class features: a feature's paragraph is never split across pages.
+\interlinepenalty=0
+\LetLtxMacro{\oldclassfeatures}{\classfeatures}
+\renewcommand{\classfeatures}{\global\interlinepenalty=10000 \oldclassfeatures}
+\LetLtxMacro{\oldclassentry}{\classentry}
+\renewcommand{\classentry}[1]{\global\interlinepenalty=0 \oldclassentry{#1}}
+\LetLtxMacro{\oldchapterheadstart}{\chapterheadstart}
+\renewcommand{\chapterheadstart}{\global\interlinepenalty=0 \oldchapterheadstart}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% Feats printed in more than one book
+%%% \featsource{Book}: small line under a feat heading naming the book it's from.
+%%% \altfeatentry{Name}{[Type]}{Book}: a second printing of a feat (its own link label).
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\featsource}[1]{{\noindent\small\textit{From #1}}\par\nopagebreak}
+\newcommand{\altfeatentry}[3]{\oldsubsubsection[#1]{#1 #2}\label{feat:#1 (#3)}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% Links from gear/weapon tables to item descriptions
+%%% \itemanchor{key} marks a description; tables use \hyperref[item:key]{Name}.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\itemanchor}[1]{\phantomsection\label{item:#1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% Tables and sidebars inside two-column text
+%%% \begin{coltable}{Caption}{tabularx column spec} rows \end{coltable}
+%%%   a table that stays in the column (no float); empty caption = no caption line
+%%% \tablenote{text}: small note under a coltable
+%%% \begin{sidebox}{Title} text \end{sidebox}: shaded sidebar box
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\makeatletter
+\NewDocumentEnvironment{coltable}{m m +b}{%
+  \par\smallskip\noindent\begin{minipage}{\linewidth}%
+  \def\coltable@cap{#1}%
+  \ifx\coltable@cap\@empty\else\captionof{table}{#1}\fi
+  \small\rowcolors{1}{white}{stargateblue}%
+  \begin{tabularx}{\linewidth}{#2}#3\end{tabularx}\end{minipage}\par\smallskip}{}
+\makeatother
+% Long table that can break across pages, with the header repeated on each page:
+% \begin{longdatatable}[size, default \small]{column spec}{Caption\label{...}}{header cells}
+%   rows
+% \end{longdatatable}
+% Leave the caption empty for no caption. The header is given without its final \\.
+\NewDocumentEnvironment{longdatatable}{O{\small} m m m}
+{#1\rowcolors{2}{white}{stargateblue}%
+\IfBlankTF{#3}{\begin{longtable}{#2}}{\begin{longtable}{#2}\caption{#3}\\}%
+#4\\
+\endfirsthead
+#4\\
+\endhead
+}{\end{longtable}}
+\newcommand{\tablenote}[1]{{\par\noindent\footnotesize #1\par}}
+\newmdenv[backgroundcolor=stargateblue!55,linewidth=0pt,innerleftmargin=6pt,innerrightmargin=6pt,innertopmargin=5pt,innerbottommargin=6pt,skipabove=8pt,skipbelow=8pt]{sideboxframe}
+\makeatletter
+\newenvironment{sidebox}[1]{\begin{sideboxframe}\def\sidebox@t{#1}\ifx\sidebox@t\@empty\else\noindent{\large\textbf{#1}}\par\smallskip\fi}{\end{sideboxframe}}
+\makeatother
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Page references
+% Old book page numbers ("see page 365") point to labels pg:<book>:<page>,
+% placed where that page's text now sits. \pgrange prints "page N" when both
+% ends land on the same page, otherwise "pages N--M".
+\RequirePackage{refcount}
+\newcommand{\pgrange}[2]{%
+  \ifnum\getpagerefnumber{#1}=\getpagerefnumber{#2}\relax
+    page~\hyperref[#1]{\pageref*{#1}}%
+  \else
+    pages~\hyperref[#1]{\pageref*{#1}}--\hyperref[#2]{\pageref*{#2}}%
+  \fi}

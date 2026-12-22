@@ -1,71 +1,103 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \classentry{Bodyguard}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\begin{multicols}{2}
+% Rebuilt from the scan of the core rulebook, pages 169-171.
 
 Hired professional or dedicated servant of the state, the bodyguard is a master of defensive combat and protection techniques. Bodyguards are typically assigned to SG teams to protect important off-world NPCs or to act as mission team escorts.
 
-\columnbreak
-
-\textbf{Prerequisites:} 
-\begin{description*}
-\item[\hspace{1.5cm}\textbf{Character Level:}] 5+
-\item[\hspace{1.5cm}\textbf{Base Attack Bonus:}] +5
-\item[\hspace{1.5cm}\textbf{First Aid:}] 4+ ranks
-\item[\hspace{1.5cm}\textbf{Intimidate:}] 6+ ranks
-\item[\hspace{1.5cm}\textbf{Spot:}] 8+ ranks
-\item[\hspace{1.5cm}\textbf{Feats:}] Alertness, Improved Initiative, Quick Draw
-\end{description*}
-
 \textbf{Abilities:} Constitution and Dexterity provide the bodyguard with the vitality to soak up attacks, as well as the agility and accuracy to strike back with precision and speed. Less aggressive bodyguards may find Wisdom useful for identifying threats, and Charisma for maintaining a favorable relationship with their charges.
 
-\textbf{Vitality:} d10
+\textbf{Vitality:} 1d10 plus Con modifier per level.
 
-\end{multicols}
+\textbf{Requirements:} To become a bodyguard, a character must meet all of the following requirements.
+\begin{description*}
+\item[\hspace*{1.4cm}Character Level:] 5+. Base Attack Bonus; +5 or better.
+\item[\hspace*{1.4cm}First Aid:] 4+ ranks.
+\item[\hspace*{1.4cm}Intimidate:] 6+ ranks.
+\item[\hspace*{1.4cm}Spot:] 8+ ranks.
+\item[\hspace*{1.4cm}Feats:] Alertness, \linkfeat{Improved Initiative}, \linkfeat{Quick Draw}.
+\end{description*}
 
-\setlength{\intextsep}{-6cm}
+\begin{classtable}
+1st & +0 & +1 & +2 & +1 & +0 & +1 & 0 & 0 & Safeguard*, ward (Initiative)\\
+2nd & +1 & +2 & +3 & +2 & +1 & +2 & 0 & 1 & Ward (Defense)\\
+3rd & +2 & +2 & +3 & +2 & +1 & +3 & 1 & 2 & Armor use +1/-1\\
+4th & +3 & +2 & +4 & +2 & +2 & +3 & 1 & 3 & Heavily armed (Bundle), take a blow\\
+5th & +3 & +3 & +4 & +3 & +2 & +4 & 1 & 3 & Armor use +2/-2\\
+6th & +4 & +3 & +5 & +3 & +2 & +5 & 2 & 4 & Awareness +2\\
+7th & +5 & +4 & +5 & +4 & +3 & +6 & 2 & 5 & Armor use +3/-3, ward (Ref saves)\\
+8th & +6 & +4 & +6 & +4 & +3 & +6 & 2 & 6 & Heavily armed (+2 Gear picks), take a bullet\\
+9th & +6 & +4 & +6 & +4 & +4 & +7 & 3 & 6 & Armor use +4/-4\\
+10th & +7 & +5 & +7 & +5 & +4 & +8 & 3 & 7 & Prevention\\
+\end{classtable}
 
-\begin{table}[htb]
-\rowcolors{1}{white}{stargateblue}
-\raggedright
-\begin{tabular}{l c}
-\textbf{Class Skill} & \textbf{Key Ability}\\
+% keep Class Features and the skills table on the same page
+\needspace{23\baselineskip}
+\classfeatures
 
-Balance & Dex\\
-Craft & Wis\\
-Cultures & Wis\\
-Demolitions & Int\\
-Driver & Dex\\
-Escape Artist & Dex\\
-First Aid & Wis\\
-Intimidate & Str/Cha\\
-Listen & Wis\\
-Profession & Wis\\
-Search & Int\\
-Sport & Str/Dex\\
-Spot & Wis\\
-Surveillance & Wis\\
+\classskills{
+\linkskill{Balance} & Dex\\
+\linkskill{Craft} & Wis\\
+\linkskill{Cultures} & Wis\\
+\linkskill{Demolitions} & Int\\
+\linkskill{Driver} & Dex\\
+\linkskill{Escape Artist} & Dex\\
+\linkskill{First Aid} & Wis\\
+\linkskill{Intimidate} & Str/Cha\\
+\linkskill{Listen} & Wis\\
+\linkskill{Profession} & Wis\\
+\linkskill{Search} & Int\\
+\linkskill{Sense Motive} & Wis\\
+\linkskill{Sport} & Str/Dex\\
+\linkskill{Spot} & Wis\\
+\linkskill{Surveillance} & Wis\\
+\skillsperlevel{4 + Intelligence Bonus}
+}
 
-\multicolumn{2}{l}{\cellcolor{white}}\\
-\multicolumn{2}{l}{\cellcolor{white}\textbf{Skills/Level:} 4 + Intelligence Bonus}\\
-\end{tabular}
-\end{table}
+\textbf{Starting Feats:} The bodyguard gains the following feats at 1st level.
 
-\setlength{\intextsep}{14.0pt plus 4.0pt minus 4.0pt}
+\linkfeat{Armor Group Proficiency} (Light)
 
-\vspace*{10cm}
+\linkfeat{Armor Group Proficiency} (Medium)
 
-\vspace*{\fill}
+\linkfeat{Armor Group Proficiency} (Heavy)
 
-\begin{center}
-\textsc{\Large}\\[0.25cm]
-\rule{\linewidth}{0.5mm}\\[0.6cm]
-\fontsize{30}{30} \selectfont Core Book pg. 169\\
-\rule{\linewidth}{0.5mm}\\[0.6cm]
-\vfill
-\end{center}
+\linkfeat{Weapon Group Proficiency} (Melee)
 
-\pagebreak
+\linkfeat{Weapon Group Proficiency} (Handgun)
 
+\linkfeat{Weapon Group Proficiency} (Rifle)
 
+\textbf{Safeguard:} When the bodyguard spends 1 action die to increase his Defense, he may choose another character adjacent to him to receive the same bonus to their Defense until the end of the round.
+
+\vspace*{5pt}
+\tagline{\textbf{This is the \currentclassname's core ability.}}
+
+\textbf{Ward:} At 1st level, once per session, the bodyguard may declare one other character to be his ward. If the ward is within 15 ft. of the bodyguard at the beginning of any combat during that session, he gains a +4 bonus to his initiative check.
+
+At 2nd level, the ward gains a +2 bonus to his Defense when within 10 ft. of the bodyguard. This bonus stacks with the action die bonus granted by the bodyguard's safeguard ability.
+
+At 7th level, the ward gains a +2 bonus with all Reflex saves made while he's adjacent to the bodyguard.
+
+The bodyguard may only choose a new ward at any time when not engaged in combat, and must spend 1 action die to switch from one ward to another during a session.
+
+\textbf{Armor Use:} Starting at 3rd level, the bodyguard's total Defense bonus when wearing armor increases by +1 and the total armor check penalty he suffers from wearing armor is reduced by 1.
+
+At 5th level, and for every 2 class levels gained thereafter, this Defense bonus increases by an additional +1 and the armor check penalty decreases by an additional 1.
+
+This ability cannot reduce the bodyguard's armor check penalty below 0.
+
+\textbf{Heavily Armed:} At 4th level, the bodyguard gains the bodyguard bundle as part of his personal belongings (see page \hyperref[bdl:bodyguard]{\pageref*{bdl:bodyguard}}), and is authorized to bring this bundle with him during off-world missions.
+
+At 8th level, the bodyguard gains 2 extra gear picks which must be used to upgrade items from his bodyguard bundle.
+
+\textbf{Take a Blow:} At 4th level, when an adjacent character is successfully attacked by an opponent with a melee or unarmed attack, the bodyguard may choose to make a Reflex save with a DC equal to half the opponent's attack check result (rounded up). With success, the bodyguard and the character he's defending switch places and the attack automatically hits the bodyguard instead of its original target.
+
+\textbf{Awareness:} The bodyguard is extraordinarily aware of the actions and behavior of others and is therefore rarely taken by surprise. At 6th level, the bodyguard gains a +2 competence bonus with all skill checks made to determine awareness at the start of combat (see page \hyperref[pg:core:392]{\pageref*{pg:core:392}}). This bonus stacks with competence bonuses gained from other classes' awareness abilities.
+
+\textbf{Take a Bullet:} At 8th level, when an adjacent character is successfully hit by an opponent with a hurled or firearm attack, the bodyguard may choose to make a Reflex save with a DC equal to the opponent's attack check result. With success, the bodyguard and the character he's defending switch places and the attack automatically hits the bodyguard instead of its original target.
+
+\textbf{Prevention:} At 10th level, once per session when the bodyguard is within 20 ft. of his ward, he may make 1 single attack against one opponent who's declared an attack against the ward (see page \hyperref[pg:core:353]{\pageref*{pg:core:353}} for more about single attacks). The bodyguard's attack takes place before the opponent's attack is resolved. If the bodyguard's attack hits, the opponent suffers normal damage from the attack, and also suffers a penalty with all attack checks made for the duration of the current round --- including his attack on the ward --- equal to 4\% the damage inflicted by the bodyguard's attack (rounded up).
+
+The bodyguard must have line of sight to the ward's attacker in order to use this ability. Further, the bodyguard may not use this ability when he's flat-footed.
 

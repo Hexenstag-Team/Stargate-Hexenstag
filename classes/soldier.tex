@@ -13,34 +13,6 @@ A mainstay of SG field teams, the soldier is drawn from highly trained and disci
 
 \end{multicols}
 
-\begin{table}[htb]
-\rowcolors{1}{white}{stargateblue}
-\raggedright
-\begin{tabular}{l c}
-\textbf{Class Skill} & \textbf{Key Ability}\\
-
-Balance & Dex\\
-Climb & Str\\
-Concentration & Wis\\
-Craft & Int\\
-Demolitions & Int\\
-Driver & Dex\\
-First Aid & Wis\\
-Intimidate & Str/Cha\\
-Jump & Str\\
-Profession & Wis\\
-Sport & Str/Dex\\
-Spot & Wis\\
-Survival & Wis\\
-Swim & Str\\
-Tumble & Dex\\
-
-\multicolumn{2}{l}{\cellcolor{white}}\\
-\multicolumn{2}{l}{\cellcolor{white}\textbf{Skills/Level:} 4 + Intelligence Bonus}\\
-\end{tabular}
-\end{table}
-
-\pagebreak
 
 \goodbab{}
 \modefor{}
@@ -51,13 +23,7 @@ Tumble & Dex\\
 \modegear{}
 \poorres{}
 
-\begin{table}[ht]
-\caption{The \currentclassname}
-\begin{adjustbox}{width=\columnwidth,center}
-\rowcolors{1}{white}{stargateblue}
-\begin{tabular}{l c c c c c c c c l}
-
-\textbf{Level} & \textbf{BAB} & \textbf{Fort} & \textbf{Reflex} & \textbf{Will} & \textbf{Defense} & \textbf{Initiative} & \textbf{Gear Picks} & \textbf{Res Pts} & \textbf{Special}\\
+\begin{baseclasstable}
 \levelone{Starting Feats, Bonus Feat, Accurate \textsuperscript{*}}
 \leveltwo{Damage Reduction 1/-}
 \levelthree{Bonus Feat}
@@ -78,32 +44,47 @@ Tumble & Dex\\
 \leveleighteen{Weapon Specialization}
 \levelnineteen{Bonus Feat, Damage Reduction 3/-}
 \leveltwenty{Armor Use +5, Portable Cover (1/2 Cover)}
+\end{baseclasstable}
 
-\multicolumn{10}{l}{\cellcolor{white}}\\
-\multicolumn{10}{l}{\cellcolor{white}\textbf{\textsuperscript{*} Core Ability} - A character only ever gains the core abilities of the first base dass and the first prestige class he chooses.}\\
-\end{tabular}
-\end{adjustbox}
-\end{table}
-
+% keep Class Features and the skills table on the same page
+\needspace{20\baselineskip}
 \classfeatures
 
+\classskills{
+\linkskill{Balance} & Dex\\
+\linkskill{Climb} & Str\\
+\linkskill{Concentration} & Wis\\
+\linkskill{Craft} & Int\\
+\linkskill{Demolitions} & Int\\
+\linkskill{Driver} & Dex\\
+\linkskill{First Aid} & Wis\\
+\linkskill{Intimidate} & Str/Cha\\
+\linkskill{Jump} & Str\\
+\linkskill{Profession} & Wis\\
+\linkskill{Sport} & Str/Dex\\
+\linkskill{Spot} & Wis\\
+\linkskill{Survival} & Wis\\
+\linkskill{Swim} & Str\\
+\linkskill{Tumble} & Dex\\
+\skillsperlevel{4 + Intelligence Bonus}
+}
 \textbf{Starting Feats:} The explorer begins play with the following feats:
 
-Armor Group Proficiency (Light)
+\linkfeat{Armor Group Proficiency} (Light)
 
-Armor Croup Proficiency (Medium)
+Armor Group Proficiency (Medium)
 
-Armor Group Proficiency (Heavy)
+\linkfeat{Armor Group Proficiency} (Heavy)
 
-Weapon Group Proficiency (Hurled)
+\linkfeat{Weapon Group Proficiency} (Hurled)
 
-Weapon Group Proficiency (Melee)
+\linkfeat{Weapon Group Proficiency} (Melee)
 
-Weapon Group Proficiency (Handgun)
+\linkfeat{Weapon Group Proficiency} (Handgun)
 
-Weapon Group Proficiency (Rifle)
+\linkfeat{Weapon Group Proficiency} (Rifle)
 
-Weapon Group Proficiency (Tactical)
+\linkfeat{Weapon Group Proficiency} (Tactical)
 
 \textbf{Accurate:} Whenever the soldier spends 1 action die to increase an attack check or a Strength- or Constitution-based skill check, 2 dice are added instead of 1 (e.g. a 1st-level soldier's bonus of 1d4 becomes 2d4).
 
@@ -128,7 +109,7 @@ At 8th level, and for every 4 class levels gained thereafter, this Defense bonus
 
 This ability cannot reduce the soldier's armor check penalty below 0.
 
-\textbf{Weapon Specialization:} At 6th level, the soldier chooses one weapon category with which he's proficient (e.g."barehanded", "dagger", "grapple", "shotgun", etc.). He is considered to specialize with this weapon category, inflicting 2 additional points of damage with each successfuI hit using any included weapon. lf the soldier's choice is a ranged weapon category, this bonus applies only when the target is within 1 range increment.
+\textbf{Weapon Specialization:} At 6th level, the soldier chooses one weapon category with which he's proficient (e.g."barehanded", "dagger", "grapple", "shotgun", etc.). He is considered to specialize with this weapon category, inflicting 2 additional points of damage with each successful hit using any included weapon. If the soldier's choice is a ranged weapon category, this bonus applies only when the target is within 1 range increment.
 
 At 9th level, and for every 3 class levels gained thereafter, the soldier may specialize with one additional weapon.
 

@@ -1,0 +1,1223 @@
+% Core rulebook weapons (book pages 323-341). Tables proofread against the scans;
+% rules text rebuilt by tools/weapons_build.py + weapons_tex.py.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% TABLES
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Weapon Tables}
+\tablebookmark{Melee Weapons Table}{wtab-1}{2}
+\tablebookmark{Hurled Weapons Table}{wtab-2}{2}
+\tablebookmark{Grenades Table}{wtab-3}{2}
+\tablebookmark{Other Hurled Weapons Table}{wtab-4}{2}
+\tablebookmark{Primitive Weapons Table}{wtab-5}{2}
+\tablebookmark{Firearms Table}{wtab-6}{2}
+\tablebookmark{Firearms (continued) Table}{wtab-7}{2}
+\tablebookmark{Low-Tech Firearms Table}{wtab-8}{2}
+\tablebookmark{Firearms Ammunition Table}{wtab-9}{2}
+\tablebookmark{Tactical Weapons Table}{wtab-10}{2}
+\tablebookmark{Tactical Weapon Ammunition Table}{wtab-11}{2}
+\tablebookmark{Standard-Issue Weapons Table}{wtab-13}{2}
+
+This section provides the summarized game information for all weapons found in this chapter, gathered into categories for easy comparison and reference. All weapon costs and some rules are found only on this table.
+
+The various weapon tables contain the following data.
+
+\textbf{Picks:} This is the item's cost, in gear picks.
+
+\textbf{Accuracy:} When an accuracy modifier is listed in this column, it's applied with all attack checks made using the weapon.
+
+\textbf{Damage:} When a character succeeds with an attack using the weapon, he inflicts the damage listed in this column.
+
+\textbf{Error (Range):} When the character's natural attack check equals a number listed in this column, he scores an error (see \hyperref[sec:Attacking]{Attacking}).
+
+\textbf{Threat (Range):} When the character's natural attack check equals a number listed in this column, he scores a threat (see \hyperref[cmb:theattackcheckattacks]{The Attack Check (Attacks)}).
+
+Hurled and propelled weapons are subject to penalties inflicted by range (see \hyperref[cmb:rangemodifier]{Range Modifier}). The weapon's range increment is listed in this column, followed by its maximum range in parentheses.
+
+\textbf{Ammo:} This column lists the weapon's ammunition supply when fully loaded.
+
+\begin{itemize}
+\item \textit{Blast Increment:} Within the Grenades hurled weapon category, the Ammo column is replaced with the Blast Increment column, which provides information necessary to calculate the grenade's blast radius (see page
+\end{itemize}
+\textbf{Qualities:} This column lists any weapon qualities the item typically possesses. As described in \hyperref[sec:Weapon Qualities]{Weapon Qualities}, the character may add one or more qualities to most weapons (per the GM's discretion).
+
+\textbf{Size:} This column lists the item's size, which interacts with a character's size and handedness to determine how the character's Strength is applied to damage rolls made using the weapon (see \hyperref[cmb:bonusdamagedice]{Bonus Damage Dice}).
+
+\phantomsection\label{pg:core:323}\textbf{Weight:} This column lists the item's weight in pounds. The total weight of all gear a character carries determines encumbrance (see \hyperref[gear:encumbrance]{Encumbrance}).
+
+\textbf{Special Note:} To conserve space, some columns change from one equipment category to the next. Always observe the column headers to make sure you're reading the table correctly.
+
+% p.328
+\begin{table}[!htbp]
+\caption{Melee Weapons}\hypertarget{wtab-1}{}\hypertarget{wtab-1g}{}
+\begin{adjustbox}{width=\columnwidth,center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l c c c c c c c c c c}
+\textbf{Name} & \textbf{Picks} & \textbf{Accuracy} & \textbf{Damage} & \textbf{Error} & \textbf{Threat} & \textbf{Range Increment} & \textbf{Ammo} & \textbf{Qualities} & \textbf{Size} & \textbf{Weight}\\
+\multicolumn{11}{l}{\textit{Personal Melee Weapons}}\\
+\subrow T/S/M/L combatant & - & - & 1/1d2/1d3/1d4\textsuperscript{*}\textsuperscript{*}\textsuperscript{\ddag} & - & - & - & - & - & - & -\\
+\subrow \hyperref[item:brassknuckles]{Brass knuckles}\textsuperscript{*} & 1 & - & Special\textsuperscript{*}\textsuperscript{*} & 1 & - & - & - & - & - & 1/2 lb.\\
+\multicolumn{11}{l}{\textit{Small Standard Melee Weapons}}\\
+\subrow \hyperref[item:bayonet]{Bayonet}\textsuperscript{*} & 1 & - & 1d6 & 1 & 20 & - & - & 1-h or 2-h & S & 1 lb.\\
+\subrow Butt, pistol & - & - & 1d3+1\textsuperscript{*}\textsuperscript{*} & 1 & 20 & - & - & 1-h or 2-h & - & per weapon\\
+\subrow Butt, rifle & - & - & 1d6\textsuperscript{*}\textsuperscript{*} & 1-2 & 19-20 & - & - & 1-h or 2-h & - & per weapon\\
+\subrow \hyperref[item:clubsmall]{Club, Small}\textsuperscript{*} & 1 & - & 1d4\textsuperscript{*}\textsuperscript{*} & 1 & 20 & 15 ft. (max. 45 ft.)\textsuperscript{\dag} & - & 1-h or 2-h & S & 2 lb.\\
+\subrow \hyperref[weapon:Garrote]{Garrote}\textsuperscript{*} & 1 & - & Special & 1-2 & - & - & - & 2-h & S & -\\
+\subrow \hyperref[weapon:Hatchet]{Hatchet}\textsuperscript{*} & 1 & - & 1d6 & 1-2 & 19-20 & 5 ft. (max. 45 ft.)\textsuperscript{\dag} & - & 1-h or 2-h & S & 3 lb.\\
+\subrow Knife & 1 & - & 1d4 & 1 & 20 & 5 ft. (max. 25 ft.)\textsuperscript{\dag} & - & 1-h or 2-h & S & 1 lb.\\
+\subrow \hyperref[weapon:Survival Knife]{Survival knife}\textsuperscript{*} & 1 & - & 1d6 & 1 & 20 & 5 ft. (max. 25 ft.)\textsuperscript{\dag} & - & 1-h or 2-h & S & 3 lb.\\
+\subrow Sword, Small & 2 & - & 1d6+1 & 1 & 18-20 & - & - & 1-h or 2-h & S & 4 lb.\\
+\subrow \hyperref[weapon:Taser]{Taser} & 2 & - & 1d8\textsuperscript{*}\textsuperscript{*} & 1 & - & - & 50 & BT & S & 2 lb.\\
+\multicolumn{11}{l}{\textit{Medium Standard Melee Weapons}}\\
+\subrow \hyperref[item:clubmedium]{Club, Medium}\textsuperscript{*} & 1 & - & 1d6 & 1 & 20 & 10 ft. (max. 30 ft.)\textsuperscript{\dag} & - & 1-h or 2-h & M & 3 lb.\\
+\subrow \hyperref[item:chain10ftcoil]{Chain} & 1 & - & 2d4 & 1-3 & 20 & - & - & 1-h or 2-h & M & 10 lb.\\
+\subrow Machete & 1 & - & 1d8 & 1-2 & 20 & - & - & 1-h or 2-h & M & 4 lb.\\
+\subrow Sword, Medium & 2 & - & 1d8 & 1 & 18-20 & - & - & 1-h or 2-h & M & 5 lb.\\
+\multicolumn{11}{l}{\textit{Large Standard Melee Weapons}}\\
+\subrow Baseball bat & 1 & - & 1d8 & 1 & 20 & 5 ft. (max. 15 ft.)\textsuperscript{\dag} & - & 1-h or 2-h & L & 6 lb.\\
+\subrow \hyperref[item:clublarge]{Club, Large}\textsuperscript{*} & 1 & - & 1d8\textsuperscript{*}\textsuperscript{*} & 1-2 & 20 & - & - & 2-h & L & 7 lb.\\
+\subrow \hyperref[item:hammersledge]{Hammer, sledge}\textsuperscript{*} & 1 & - & 1d12 & 1-2 & 20 & - & - & 2-h & L & 15 lb.\\
+\subrow \hyperref[weapon:Quarterstaff]{Quarterstaff}\textsuperscript{*} & 1 & - & 1d6/1d6 & 1 & 20 & - & - & 2-h & L & 8 lb.\\
+\subrow Sword, Large & 2 & - & 1d12 & 1-2 & 20 & - & - & 2-h & L & 15 lb.\\
+\multicolumn{11}{l}{\textit{Improvised Standard Melee Weapons\#}}\\
+\subrow Common item\textsuperscript{*} & - & - & 1d3+2\textsuperscript{*}\textsuperscript{*} & 1-2 & - & - & - & 1-h or 2-h & Varies & Varies\\
+\subrow Dangerous item\textsuperscript{*} & - & - & 1d3+4\textsuperscript{*}\textsuperscript{*} & 1-2 & - & - & - & 1-h or 2-h & Varies & Varies\\
+\subrow Flexible item\textsuperscript{*} & - & - & 1d3\textsuperscript{*}\textsuperscript{*} & 1-2 & - & - & - & 1-h or 2-h & Varies & Varies\\
+\subrow Long item\textsuperscript{*} & - & - & 1d3\textsuperscript{*}\textsuperscript{*} & 1-2 & - & - & - & 1-h or 2-h & Varies & Varies\\
+\subrow Thrown item\textsuperscript{*} & - & - & 1d3\textsuperscript{*}\textsuperscript{*} & 1-2 & - & 15 ft. (max. 15 ft.) & - & 1-h or 2-h & Varies & Varies\\
+\multicolumn{11}{l}{\cellcolor{white}\footnotesize * See weapon description for additional rules.}\\
+\multicolumn{11}{l}{\cellcolor{white}\footnotesize \textsuperscript{*}\textsuperscript{*} This is subdual damage. This weapon cannot inflict normal damage.}\\
+\multicolumn{11}{p{16cm}}{\cellcolor{white}\footnotesize \textsuperscript{\dag} If a character possesses the Weapon Group Proficiency (Hurled), his Strength modifier is added to this weapon's damage when it's thrown.}\\
+\multicolumn{11}{l}{\cellcolor{white}\footnotesize \textsuperscript{\ddag} Huge and Colossal combatants inflict unarmed damage as described in their statistics.}\\
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+
+
+% p.330
+\begin{table}[!htbp]
+\caption{Hurled Weapons}\hypertarget{wtab-2}{}
+\begin{adjustbox}{width=\columnwidth,center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l c c c c c c c c c c}
+\textbf{Name} & \textbf{Picks} & \textbf{Accuracy} & \textbf{Damage} & \textbf{Error} & \textbf{Threat} & \textbf{Range Increment} & \textbf{Ammo} & \textbf{Qualities} & \textbf{Size} & \textbf{Weight}\\
+\multicolumn{11}{l}{\textit{Bows}}\\
+\subrow \hyperref[item:bowcompound]{Bow, compound}\textsuperscript{*} & 2 & - & per arrow +1\textsuperscript{*} & 1 & 18-20 & -20 ft./increment\textsuperscript{*} & - & 2-h & M & 7 lb.\\
+\subrow \hyperref[item:bowlong]{Bow, long}\textsuperscript{*} & 2 & - & per arrow & 1 & 19-20 & -20 ft./increment\textsuperscript{*} & - & 2-h & L & 5 lb.\\
+\subrow \hyperref[item:bowshort]{Bow, short}\textsuperscript{*} & 1 & - & per arrow & 1 & 20 & -40 ft./increment\textsuperscript{*} & - & 2-h & M & 3 lb.\\
+\multicolumn{11}{l}{\textit{Arrows}}\\
+\subrow Standard & 1 per 100 & - & 1d6 & - & - & 100 ft. (max. 500 ft.) & - & - & - & 1/10 lb. each\\
+\subrow \hyperref[item:arrowsignal]{Signal}\textsuperscript{*} & 1 per 100 & - & 1d6\textsuperscript{*}\textsuperscript{*} & - & - & 100 ft. (max. 500 ft.) & - & - & - & 1/10 lb. each\\
+\hyperref[weapon:Crossbow]{Crossbow}\textsuperscript{*} & 2 & - & per bolt & 1-2 & 20 & per bolt & - & 2-h & M & 6 lb.\\
+\subrow \hyperref[weapon:Crossbow]{Crossbow, heavy} & 3 & - & per bolt +2\textsuperscript{*} & 1-2 & 19-20 & +50 ft. per increment\textsuperscript{*} & - & 2-h & M & 9 lb.\\
+\multicolumn{11}{l}{\textit{Bolts}}\\
+\subrow Standard & 1 per 100 & - & 1d8 & - & - & 80 ft. (max. 400 ft.) & - & - & - & 1/10 lb. each\\
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\begin{table}[!htbp]\hypertarget{wtab-3}{}
+\begin{adjustbox}{width=\columnwidth,center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l c c c c c c c c c c}
+\textbf{Grenades} & \textbf{Picks} & \textbf{Accuracy} & \textbf{Damage} & \textbf{Error} & \textbf{Threat} & \textbf{Range Increment} & \textbf{Blast Increment} & \textbf{Qualities} & \textbf{Size} & \textbf{Weight}\\
+\subrow \hyperref[veh:concussion]{Concussion} & 2 & - & 5d4\textsuperscript{*}\textsuperscript{*} & 1-4 & - & 15 ft. (max. 75 ft.) & 5 ft. & - & S & 1/2 lb.\\
+\subrow \hyperref[item:grenadecsgas]{CS gas}\textsuperscript{*} & 2 & - & Special & 1-4 & - & 15 ft. (max. 75 ft.) & Special\textsuperscript{*} & - & S & 1/2 lb.\\
+\subrow \hyperref[item:grenadeflashbang]{Flash/bang}\textsuperscript{*} & 2 & - & Special & 1-4 & - & 15 ft. (max. 75 ft.) & - & - & S & 1/2 lb.\\
+\subrow \hyperref[veh:fragmentation]{Fragmentation} & 2 & - & 2d10 & 1-4 & - & 15 ft. (max. 75 ft.) & 5 ft. & - & S & 1/2 lb.\\
+\subrow \hyperref[item:grenadesmoke]{Smoke}\textsuperscript{*} & 1 & - & Special & 1-4 & - & 15 ft. (max. 75 ft.) & Special\textsuperscript{*} & - & S & 1/2 lb.\\
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\begin{table}[!htbp]\hypertarget{wtab-4}{}
+\begin{adjustbox}{width=\columnwidth,center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l c c c c c c c c c c}
+\textbf{Other Hurled Weapons} & \textbf{Picks} & \textbf{Accuracy} & \textbf{Damage} & \textbf{Error} & \textbf{Threat} & \textbf{Range Increment} & \textbf{Ammo} & \textbf{Qualities} & \textbf{Size} & \textbf{Weight}\\
+\subrow \hyperref[weapon:Ball Bearings]{Ball bearings}\textsuperscript{*} & 1 per 3 & +1 & Special & 1-3 & - & 5 ft. (max. 15 ft.) & - & - & T & 1/2 lb. each\\
+\subrow Javelin & 1 & +1 & 1d6\textsuperscript{\dag} & 1-2 & 20 & 50 ft. (max. 250 ft.) & - & 1-h or 2-h\textsuperscript{\dag}\textsuperscript{\dag} & M & 3 lb.\\
+\subrow Knife, throwing & 1 per 4 & - & 1d4\textsuperscript{\dag} & 1-2 & 20 & 20 ft. (max. 100 ft.) & - & - & S & 1 lb. each\\
+\subrow Molotov cocktail & 1 & - & 1d4 + fire (see page \hyperref[pg:core:432]{\pageref*{pg:core:432}}) & 1-4 & - & 5 ft. (max. 25 ft.) & 2 ft. & - & S & 2 lb.\\
+\subrow \hyperref[weapon:Netgun]{Netgun}\textsuperscript{*} & 1 & - & Special & 1-2 & 20 & 10 ft. (max. 30 ft.) & - & - & S & 10 lb.\\
+\subrow Rock & - & - & 1\textsuperscript{\dag} & 1 & 20 & 10 ft. (max. 50 ft.) & - & - & S & 1 lb.\\
+\subrow Spear & 1 & - & 1d8\textsuperscript{\dag} & 1-2 & 19-20 & 15 ft. (max. 75 ft.) & - & 1-h or 2-h\textsuperscript{\dag}\textsuperscript{\dag} & M & 5 lb.\\
+\multicolumn{11}{l}{\cellcolor{white}\footnotesize * See weapon description for additional rules.}\\
+\multicolumn{11}{l}{\cellcolor{white}\footnotesize \textsuperscript{*}\textsuperscript{*} This is subdual damage. This weapon cannot inflict normal damage.}\\
+\multicolumn{11}{p{16cm}}{\cellcolor{white}\footnotesize \textsuperscript{\dag} If a character possesses the Weapon Group Proficiency (Hurled), his Strength modifier is added to this weapon's damage when it's thrown.}\\
+\multicolumn{11}{p{16cm}}{\cellcolor{white}\footnotesize \textsuperscript{\dag}\textsuperscript{\dag} This weapon may be used as a melee weapon and is subject to the rules for one-handed and two-handed weapons (see Basic Weapon Terms, \hyperref[sec:Weapon Basics]{Weapon Basics}).}\\
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+
+
+% p.332
+\begin{table}[!htbp]
+\caption{Primitive Weapons}\hypertarget{wtab-5}{}
+\begin{adjustbox}{width=\columnwidth,center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l c c c c c c c c c c}
+\textbf{Name} & \textbf{Picks} & \textbf{Accuracy} & \textbf{Damage} & \textbf{Error} & \textbf{Threat} & \textbf{Range Increment} & \textbf{Ammo} & \textbf{Qualities} & \textbf{Size} & \textbf{Weight}\\
+\multicolumn{11}{l}{\textit{Small Primitive Hand-to-Hand Weapons}}\\
+\subrow Dagger & 1 & - & 1d4 & 1 & 19-20 & 5 ft. (max. 50 ft.) & - & - & S & 1 lb.\\
+\subrow Kama & 1 & - & 1d8 & - & - & - & - & - & S & 2 lb.\\
+\subrow Nunchaku & 1 & - & 1d6 & 1-2 & 19-20 & - & - & CL & S & 2 lb.\\
+\subrow Sai & 1 & - & 1d6 & 1 & 20 & - & - & GD, TP & S & 2 lb.\\
+\subrow Sickle & 1 & - & 1d4+1 & 1-2 & 20 & - & - & - & S & 3 lb.\\
+\subrow Tonfa & 1 & - & 1d4+1 & 1 & 20 & - & - & GD & S & 2 lb.\\
+\subrow \hyperref[item:whip]{Whip}\textsuperscript{*} & 1 & - & 1d6\textsuperscript{*}\textsuperscript{*} & 1-2 & - & 15 ft. (max. 15 ft.)* & - & LR, TP & S & 2 lb.\\
+\multicolumn{11}{l}{\textit{Medium Primitive Hand-to-Hand Weapons}}\\
+\subrow Axe, broad & 1 & - & 1d8 & 1-2 & 19-20 & - & - & 1-h or 2-h & M & 7 lb.\\
+\subrow Flail & 1 & - & 1d6+1 & 1-2 & 20 & - & - & - & M & 5 lb.\\
+\subrow Scourge & 1 & +1 & 1d4 & 1-3 & 19-20 & - & - & - & M & 5 lb.\\
+\subrow Sword, broad & 2 & - & 1d8 & 1 & 19-20 & - & - & - & M & 5 lb.\\
+\subrow Warhammer & 2 & - & 1d8+1 & 1 & 20 & - & - & 1-h or 2-h & M & 5 lb.\\
+\multicolumn{11}{l}{\textit{Large Primitive Hand-to-Hand Weapons}}\\
+\subrow Polearm & 2 & - & 1d10 & 1-2 & 19-20 & - & - & 2-h, RH & L & 14 lb.\\
+\multicolumn{11}{l}{\textit{Small Primitive Thrown Weapons}}\\
+\subrow \hyperref[item:atlatldartthrower]{Atlatl (dart thrower)}\textsuperscript{*} & 1 & - & 1d4+1 & 1-3 & 20 & 40 ft. (max. 200 ft.) & - & - & S & 2 lb.\\
+\subrow \hyperref[item:boomerang]{Boomerang}\textsuperscript{*} & 1 & - & 1d8 & 1-2 & 20 & 20 ft. (max. 100 ft.) & - & - & S & 2 lb.\\
+\subrow \hyperref[item:sling]{Sling} & 1 & - & 1d4 & 1 & - & 20 ft. (max. 100 ft.) & - & - & S & 1/2 lb.\\
+\multicolumn{11}{l}{\textit{Medium Primitive Thrown Weapons}}\\
+\subrow \hyperref[item:blowgun]{Blowgun}\textsuperscript{*} & 1 & - & 1d3\textsuperscript{*} & 1 & 16-20 & 5 ft. (max. 25 ft.) & - & - & M & 2 lb.\\
+\multicolumn{11}{l}{\cellcolor{white}\footnotesize * See weapon description for additional rules.}\\
+\multicolumn{11}{l}{\cellcolor{white}\footnotesize \textsuperscript{*}\textsuperscript{*} This is subdual damage. This weapon cannot inflict normal damage.}\\
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+
+
+% p.335
+\begin{table}[!htbp]
+\caption{Firearms}\hypertarget{wtab-6}{}
+\begin{adjustbox}{width=\columnwidth,center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l c c c c c c c c >{\centering\arraybackslash}p{3.5cm} c c}
+\textbf{Name} & \textbf{Picks} & \textbf{Recoil} & \textbf{Accuracy} & \textbf{Damage} & \textbf{Error} & \textbf{Threat} & \textbf{Range Increment} & \textbf{Ammo} & \textbf{Qualities} & \textbf{Size} & \textbf{Weight}\\
+\multicolumn{12}{l}{\textit{Pistols (single-shot mode only)}}\\
+\hyperref[item:berettamodelg2fsitaly]{Beretta Model 92/92FS (Italy)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 9mm & 1 & 12 & - & 1d10+1 & 1-2 & 20 & 25 ft. (max. 250 ft.) & 15 & - & S & 2 lb.\\
+\hyperref[weapon:Colt M1911A1]{Colt M1911A1 (USA)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow .45 ACP & 3 & 20 & - & 1d12 & 0 & 19-20 & 25 ft. (max. 250 ft.) & 7 & RG, TD & S & 2 lb.\\
+\hyperref[item:fnfivesevenbelgium]{FN Five-seveN (Belgium)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 5.7x28mm & 2 & 0 & - & 1d10+1 & 1 & 20 & 25 ft. (max. 250 ft.) & 20 & AP & S & 2 lb.\\
+\hyperref[item:glock17austria]{Glock 17 (Austria)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 9mm P & 3 & 14 & - & 1d10+1 & 1 & 20 & 25 ft. (max. 250 ft.) & 19 & AA, CP & S & 1 lb.\\
+\hyperref[weapon:HK SOCOM]{H\&K SOCOM (USA)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow .45 ACP & 4 & 19 & - & 1d12 & 1 & 19-20 & 25 ft. (max. 250 ft.) & 12 & TD, WL, IN laser sight & S & 3 lb.\\
+\subrow .45 ACP (subsonic) & 4 & 15 & - & 1d12 & 1 & 19-20 & 25 ft. (max. 250 ft.) & 12 & WL, IN laser sight, IN suppressor & S & 4 lb.\\
+\hyperref[item:magnumresearchdeserteagleusa]{Magnum Research Desert Eagle (USA)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow .357 Magnum & 3 & 15 & - & 3d4+1 & 1-2 & 19-20 & 30 ft. (max. 300 ft.) & 9 & - & S & 4 lb.\\
+\subrow .44 Magnum & 4 & 23 & - & 3d4+1 & 1-2 & 19-20 & 35 ft. (max. 350 ft.) & 8 & TD & S & 4 lb.\\
+\subrow .50 A.E. & 5 & 25 & - & 3d6+1 & 1-2 & 19-20 & 45 ft. (max. 450 ft.) & 7 & TD & S & 4 lb.\\
+\hyperref[item:makarovgmmrussia]{Makarov 9mm (Russia)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 9mm Makarov (subsonic) & 1 & 0 & - & 2d4 & 1 & 20 & 20 ft. (max. 200 ft.) & 8 & IN suppressor & S & 2 lb.\\
+\hyperref[item:sigsauerp226]{SIG Sauer P226}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow 9mm P & 2 & 13 & -- & 1d10+1 & 1 & 20 & 25 ft. (max 250 ft.) & 15 & DP, RG & S & 2 lb.\\
+\subrow .357 SIG & 2 & 15 & -- & 2d6 & 1 & 20 & 25 ft. (max 250 ft.) & 12 & DP, RG & S & 2 lb.\\
+\subrow .40 S\&W & 2 & 19 & -- & 1d12 & 1 & 20 & 25 ft. (max 250 ft.) & 12 & DP, RG, TD & S & 2 lb.\\
+\multicolumn{12}{l}{\textit{Revolvers (single-shot mode only)}}\\
+\hyperref[weapon:SW Model 10]{S\&W Model 10 (USA)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow .38 Special & 2 & 10 & - & 1d8+1 & 0 & 20 & 20 ft. (max. 200 ft.) & 6 & DP & S & 2 lb.\\
+\hyperref[weapon:SW Model 29]{S\&W Model 29 (USA)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow .44 Magnum & 4 & 23 & - & 3d4+1 & 0 & 19-20 & 35 ft. (max. 350 ft.) & 6 & TD & S & 4 lb.\\
+\multicolumn{12}{l}{\textit{Assault Rifles (single-shot, burst, or strafe mode)}}\\
+\hyperref[item:coltcar15usa]{Colt CAR-15 (USA)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 5.56x45mm NATO & 4 & 0 & - & 4d4 & 1-2 & 20 & 125 ft. (max. 1250 ft.) & 30 & CS, no burst mode & L & 7 lb.\\
+\hyperref[item:coltm16a3usa]{Colt M16A3 (USA)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 5.56x45mm NATO & 4 & 0 & - & 4d4 & 1-2 & 20 & 125 ft. (max. 1250 ft.) & 30 & no strafe mode & L & 9 lb.\\
+\hyperref[weapon:Kalashnikov AK-47]{Kalashnikov AK-47 (Russia)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 7.62x39mm Soviet & 6 & 0 & - & 3d6 & 1 & 19-20 & 150 ft. (max. 1500 ft.) & 30 & DP, RG & L & 9 lb.\\
+\hyperref[weapon:Kalashnikov AK-107]{Kalashnikov AK-107 (Russia)}\textsuperscript{*} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 5.45x39.5mm Soviet & 6 & 13 & +1\textsuperscript{*} & 3d6+1 & 1-2 & 20 & 175 ft. (max. 1750 ft.) & 30 & CS, DP & L & 8 lb.\\
+\hyperref[item:coltm4a1]{Colt M4A1}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow 5.56$\times$45mm NATO & 4 & 0 & -- & 4d4 & 1--2 & 20 & 100 ft. (max 1,000 ft.) & 30 & no strafe mode, IN adjustable stock\textsuperscript{*} & L & 7 lb.\\
+\hyperref[item:kalashnikovak74]{Kalashnikov AK-74}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow 5.45$\times$39mm Soviet & 5 & 12 & -- & 3d6+1 & 1 & 20 & 175 ft. (max 1,750 ft.) & 30 & RG & L & 9 lb.\\
+\multicolumn{12}{l}{\textit{Sniper Rifles (single-shot mode only)}}\\
+\hyperref[weapon:Barrett M82A1]{Barrett M82A1 'Light Fifty' (USA)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow .50 BMG & 8 & 17 & - & 2d12+2 & 1-2 & 17-20 & 375 ft. (max. 3750 ft.) & 10 & AP, TD & L & 28 lb.\\
+\hyperref[weapon:Dragunov SVU]{Dragunov SVU (Russia)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 7.62x54mm Soviet & 4 & 17 & +1 & 1d8+2 & 1-2 & 19-20 & 75 ft. (max. 750 ft.) & 10 & BP, IN 6x telescopic sight, IN suppressor & L & 10 lb.\\
+\hyperref[item:dragunovsvd]{Dragunov SVD}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow 7.62$\times$54mm Soviet & 6 & 13 & +1 & 2d10+1 & 1--2 & 18--20 & 200 ft. (max 2,000 ft.) & 10 & IN 6$\times$ telescopic sight & L & 10 lb.\\
+\hyperref[item:hkmsg90]{H\&K MSG-90}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow 7.62$\times$51mm NATO & 6 & 0 & +1 & 4d4+2 & 1 & 18--20 & 175 ft. (max 1,750 ft.) & 20 & AA, BB, IN 12$\times$ telescopic sight & L & 14 lb.\\
+\hyperref[item:remingtonm24sniperweaponsystem]{Remington M24}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow 7.62$\times$51mm NATO & 5 & 10 & -- & 4d4+2 & 1 & 18--20 & 200 ft. (max 2,000 ft.) & 5 & IN 12$\times$ telescopic sight, bipod & L & 13 lb.\\
+\subrow .300 Winchester Magnum & 6 & 10 & -- & 3d6+2 & 1 & 18--20 & 250 ft. (max 2,500 ft.) & 5 & IN 12$\times$ telescopic sight, bipod & L & 13 lb.\\
+\hyperref[item:remingtonm40a1]{Remington M40A1}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow 7.62$\times$51mm NATO & 5 & 0 & -- & 4d4+2 & 1 & 18--20 & 200 ft. (max 2,000 ft.) & 5 & IN 10$\times$ telescopic sight & L & 15 lb.\\
+\multicolumn{12}{l}{\cellcolor{white}\footnotesize * See weapon description for additional rules.}\\
+\multicolumn{12}{l}{\cellcolor{white}\footnotesize Book: no tag = core rulebook; \booktagkey.}\\
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+
+
+% p.336
+\begin{table}[!htbp]
+\caption{Firearms}\hypertarget{wtab-7}{}
+\begin{adjustbox}{width=\columnwidth,center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l c c c c c c c c >{\centering\arraybackslash}p{3.5cm} c c}
+\textbf{Name} & \textbf{Picks} & \textbf{Recoil} & \textbf{Accuracy} & \textbf{Damage} & \textbf{Error} & \textbf{Threat} & \textbf{Range Increment} & \textbf{Ammo} & \textbf{Qualities} & \textbf{Size} & \textbf{Weight}\\
+\multicolumn{12}{l}{\textit{Shotguns (single-shot mode only)}}\\
+\hyperref[item:benellim1super90italy]{Benelli M1 Super 90 (Italy)}\textsuperscript{*} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 20 gauge shot & 5 & 0 & - & 4d4+1 & 1-3 & 20 & 15 ft. (max. 75 ft.) & 7 & single-shot, burst, or strafe mode\textsuperscript{*} & L & 7 lb.\\
+\subrow 20 gauge slug & 5 & 10 & - & 4d4+2 & 1-3 & 19-20 & 20 ft. (max. 100 ft.) & 7 & single-shot, burst, or strafe mode\textsuperscript{*} & L & 7 lb.\\
+\hyperref[item:franchispass5italy]{Franchi SPAS-15 (Italy)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 12 gauge shot & 5 & 16 & - & 5d4 & 1-2 & 20 & 30 ft. (max. 150 ft.) & 6 & CS, DP, RG & L & 9 lb.\\
+\subrow 12 gauge slug & 5 & 19 & - & 2d12 & 1-2 & 19-20 & 30 ft. (max. 150 ft.) & 6 & CS, DP, RG & L & 9 lb.\\
+\hyperref[item:gurzaks23russia]{Gurza KS-23 (Russia)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 23mm shot & 7 & 25 & - & 6d4+1 & 1-2 & 18-20 & 35 ft. (max. 175 ft.) & 3 & AD, AK, SG & L & 9 lb.\\
+\subrow 23mm slug & 7 & 25 & - & 5d6 & 1-2 & 18-20 & 40 ft. (max. 200 ft.) & 3 & AD, AK, SG & L & 9 lb.\\
+\hyperref[weapon:Ithaca MAG-10]{Ithaca MAG-10 Roadblocker (USA)}\textsuperscript{*} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 10 gauge shot & 6 & 23 & - & 5d4+2 & 1-3 & 19-20 & 35 ft. (max. 175 ft.) & 2 & - & L & 11 lb.\\
+\subrow 10 gauge slug\textsuperscript{*} & 6 & 25 & - & 3d8+1 & 1-3 & 19-20 & 40 ft. (max. 200 ft.) & 2 & AP\textsuperscript{*} & L & 11 lb.\\
+\hyperref[item:winchester1300usa]{Winchester 1300 (USA)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 12 gauge shot & 5 & 22 & - & 5d4 & 1-2 & 20 & 30 ft. (max. 150 ft.) & 7 & IN detachable bayonet & L & 7 lb.\\
+\subrow 12 gauge slug & 5 & 25 & - & 2d12 & 1-2 & 19-20 & 30 ft. (max. 150 ft.) & 7 & IN detachable bayonet & L & 7 lb.\\
+\hyperref[item:daewoousas12]{Daewoo USAS-12}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow 12 gauge shot & 4 & 12 & -- & 5d4 & 1--3 & 20 & 30 ft. (max 150 ft.) & 20 & single-shot, burst, or strafe mode & L & 12 lb.\\
+\subrow 12 gauge slug & 4 & 14 & -- & 2d12 & 1--3 & 19--20 & 30 ft. (max 150 ft.) & 20 & single-shot, burst, or strafe mode & L & 12 lb.\\
+\hyperref[item:franchispas12]{Franchi SPAS-12}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow 12 gauge shot & 5 & 16 & -- & 5d4 & 1--2 & 20 & 30 ft. (max 150 ft.) & 8 & CS, DP, RG & L & 10 lb.\\
+\subrow 12 gauge slug & 5 & 19 & -- & 2d12 & 1--2 & 19--20 & 30 ft. (max 150 ft.) & 8 & CS, DP, RG & L & 10 lb.\\
+\hyperref[item:mossbergmodel500bullpup]{Mossberg Model 500 Bullpup}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow 12 gauge shot & 4 & 21 & -- & 5d4 & 1--2 & 20 & 30 ft. (max 150 ft.) & 6 & BP, DP & L & 7 lb.\\
+\subrow 12 gauge slug & 4 & 25 & -- & 2d12 & 1--2 & 19--20 & 30 ft. (max 150 ft.) & 6 & BP, DP & L & 7 lb.\\
+\multicolumn{12}{l}{\textit{Submachineguns (burst or strafe mode only)}}\\
+\hyperref[item:czscorpionczechoslovakia]{CZ Scorpion (Czechoslovakia)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 9mm Makarov & 1 & 0 & -1 & 2d4 & 1-2 & 20 & 25 ft. (max. 250 ft.) & 30 & CS, single-shot, burst, or strafe mode & M & 3 lb.\\
+\subrow .380 ACP & 1 & 0 & -1 & 1d8 & 1-2 & 20 & 20 ft. (max. 200 ft.) & 30 & CS & M & 3 lb.\\
+\subrow .32 ACP & 1 & 0 & -1 & 1d6+1 & 1-2 & 20 & 20 ft. (max. 200 ft.) & 30 & CS & M & 3 lb.\\
+\hyperref[weapon:FN P90]{FN P90 (Belgium)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 5.7x28mm & 5 & 0 & -1 & 1d10+1 & 1-2 & 19-20 & 30 ft. (max. 300 ft.) & 50 & AP, BP, RG, single-shot, burst, or strafe mode, IN day/night sight & M & 6 lb.\\
+\hyperref[weapon:HK MP5A3]{H\&K MP5A3 (Germany)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 9mm P & 4 & 0 & -1 & 1d10+1 & 1-2 & 20 & 30 ft. (max. 300 ft.) & 30 & CP, CS, DP, single-shot, burst, or strafe mode, IN suppressor & M & 5 lb.\\
+\hyperref[item:ingrammac10usa]{Ingram MAC-10 (USA)} &  &  &  &  &  &  &  &  &  &  & \\
+\subrow 9mm P & 1 & 0 & -2 & 1d10+1 & 1-2 & 20 & 30 ft. (max. 300 ft.) & 30 & - & M & 6 lb.\\
+\subrow .45 ACP & 2 & 13 & -2 & 1d12 & 1-2 & 19-20 & 30 ft. (max. 300 ft.) & 30 & TD & M & 6 lb.\\
+\hyperref[item:hkmp5k]{H\&K MP5K}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow 9mm P & 3 & 10 & -3 & 1d10+1 & 1--2 & 20 & 30 ft. (max 300 ft.) & 15 or 30 & DP, DT; single-shot, burst, or strafe mode & M & 4 lb.\\
+\hyperref[item:imimicrouzi]{IMI Micro-Uzi}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow 9mm P & 1 & 10 & -3 & 1d10+1 & 1--2 & 20 & 30 ft. (max 300 ft.) & 20 & CS, DT & S & 4 lb.\\
+\hyperref[item:kalashnikovaks74u]{Kalashnikov AKS-74U}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow 5.45$\times$39mm Soviet & 3 & 22 & -2 & 3d6+1 & 1 & 20 & 45 ft. (max 450 ft.) & 30 & CS, RG; single-shot, burst, or strafe mode & M & 120\\
+\multicolumn{12}{l}{\textit{Special Weapons}}\\
+\hyperref[item:daninjectco2injectionrifle]{Dan-Inject JM Standard}\textsuperscript{*}\booktag{S1} & 2 + ammo & -- & +1 & 1d4/Special & 1 & 19--20 & 30 ft. (max 300 ft.) & 3 & -- & M & 6 lb.\\
+\multicolumn{12}{l}{\cellcolor{white}\footnotesize * See weapon description for additional rules.}\\
+\multicolumn{12}{l}{\cellcolor{white}\footnotesize Book: no tag = core rulebook; \booktagkey.}\\
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\begin{table}[!htbp]
+\caption{Low-Tech Firearms}\hypertarget{wtab-8}{}\label{tab:low-tech-firearms}
+\begin{adjustbox}{width=\columnwidth,center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l c c c c c c c c c c c}
+\textbf{Name} & \textbf{Picks} & \textbf{Recoil} & \textbf{Accuracy} & \textbf{Damage} & \textbf{Error} & \textbf{Threat} & \textbf{Range Increment} & \textbf{Ammo} & \textbf{Qualities} & \textbf{Size} & \textbf{Weight}\\
+\multicolumn{12}{l}{\textit{Early Medieval Firearms}}\\
+\subrow Hand cannon, light\booktag{FS} & 1 & 18 & -3 & 3d4 & 1-3 & 20 & 30 ft. (max. 150 ft.) & 1 & AK, TD & L & 16 lb.\\
+\subrow Hand cannon, medium\booktag{FS} & 2 & 21 & -4 & 2d8+1 & 1-3 & 19-20 & 40 ft. (max. 200 ft.) & 1 & AK, TD & L & 28 lb.\\
+\subrow Hand cannon, heavy\booktag{FS} & 3 & 25 & -5 & 3d6+1 & 1-4 & 19-20 & 50 ft. (max. 250 ft.) & 1 & AK, TD & L & 40 lb.\\
+\multicolumn{12}{l}{\textit{Late Medieval Firearms}}\\
+\subrow Matchlock pistol\booktag{FS} & 1 & 16 & -4 & 2d4 & 1-3 & 20 & 10 ft. (max. 50 ft.) & 1 & AK & S & 3 lb.\\
+\subrow Matchlock musket, light\booktag{FS} & 2 & 15 & -3 & 2d6 & 1-3 & 20 & 35 ft. (max. 350 ft.) & 1 & AK & L & 10 lb.\\
+\subrow Matchlock musket, heavy\booktag{FS} & 3 & 18 & -3 & 2d8 & 1-3 & 19-20 & 50 ft. (max. 500 ft.) & 1 & AK, TD & L & 20 lb.\\
+\multicolumn{12}{l}{\textit{Renaissance Firearms}}\\
+\subrow Flintlock pistol\booktag{FS} & 1 & 19 & -3 & 1d8+1 & 1-3 & 20 & 15 ft. (max. 150 ft.) & 1 & - & S & 1.5 lb.\\
+\subrow Flintlock pistol, double\booktag{FS} & 2 & 17 & -3 & 1d8+1 & 1-3 & 20 & 15 ft. (max. 150 ft.) & 2 & - & S & 2 lb.\\
+\subrow Flintlock pistol, pepperbox\booktag{FS} & 3 & 11 & -3 & 1d8+1 & 1-4 & 20 & 15 ft. (max. 150 ft.) & 9 & - & S & 3 lb.\\
+\subrow Flintlock musket, light\booktag{FS} & 1 & 16 & -2 & 2d8 & 1-3 & 20 & 35 ft. (max. 350 ft.) & 1 & - & L & 5 lb.\\
+\subrow Flintlock musket, light double\booktag{FS} & 2 & 14 & -2 & 2d8 & 1-3 & 20 & 35 ft. (max. 350 ft.) & 2 & - & L & 7.5 lb.\\
+\subrow Flintlock musket, heavy\booktag{FS} & 2 & 20 & -2 & 4d4 & 1-3 & 19-20 & 50 ft. (max. 500 ft.) & 1 & TD & L & 8 lb.\\
+\subrow Flintlock musket, heavy double\booktag{FS} & 3 & 18 & -2 & 4d4 & 1-3 & 19-20 & 50 ft. (max. 500 ft.) & 2 & TD & L & 11 lb.\\
+\subrow Flintlock rifle, light\booktag{FS} & 2 & 15 & -1 & 2d8+1 & 1-3 & 20 & 75 ft. (max. 750 ft.) & 1 & - & L & 6 lb.\\
+\subrow Flintlock rifle, heavy\booktag{FS} & 3 & 19 & -1 & 3d6 & 1-3 & 19-20 & 100 ft. (max. 1,000 ft.) & 1 & TD & L & 9 lb.\\
+\multicolumn{12}{l}{\textit{Industrial Firearms}}\\
+Percussion cap revolver & & & & & & & & & & & \\
+\subrow light & 1 & 13 & - & 2d4 & 1-2 & 20 & 15 ft. (max. 150 ft.) & 9 & - & S & 1 lb.\\
+\subrow medium & 2 & 18 & - & 1d8+2 & 1-2 & 20 & 20 ft. (max. 200 ft.) & 6 & - & S & 2 lb.\\
+\subrow heavy & 3 & 22 & - & 1d12+1 & 1-2 & 19-20 & 25 ft. (max. 250 ft.) & 5 & TD & S & 3 lb.\\
+Percussion cap rifle & & & & & & & & & & & \\
+\subrow light & 2 & 13 & - & 1d12 & 1-2 & 20 & 125 ft. (max. 1,250 ft.) & 1 & - & L & 5 lb.\\
+\subrow medium & 3 & 16 & - & 3d4+1 & 1-2 & 19-20 & 150 ft. (max. 1,500 ft.) & 1 & - & L & 7 lb.\\
+\subrow heavy & 4 & 20 & - & 4d4+1 & 1-2 & 19-20 & 200 ft. (max. 2,000 ft.) & 1 & TD & L & 10 lb.\\
+\subrow elephant gun & 6 & 25 & - & 2d12 & 1-3 & 18-20 & 250 ft. (max. 2,500 ft.) & 2 & AP, TD & L & 16 lb.\\
+\multicolumn{12}{l}{\cellcolor{white}\footnotesize Book: no tag = core rulebook; \booktagkey.}\\
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+
+
+
+% p.338
+\begin{table}[!htbp]
+\caption{Firearms Ammunition}\hypertarget{wtab-9}{}
+\begin{adjustbox}{width=\columnwidth,center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l c p{10cm}}
+\textbf{Ammunition Type} & \textbf{Picks} & \textbf{Effect}\\
+\multicolumn{3}{l}{\textit{Bullets}}\\
+\subrow \hyperref[item:armorpiercingap]{Armor piercing (AP)} & 3 per 100 shots & Target's damage reduction reduced by 2 (minimum 0)\\
+\subrow \hyperref[weapon:Blank]{Blank} & 1 per 200 shots & 1/2 damage during coup de grace action (rounded down), no damage otherwise\\
+\subrow \hyperref[item:fullmetaljacketfmj]{Full metal jacket (FMJ)} & 1 per 100 shots & No modifiers\\
+\subrow \hyperref[weapon:Hollow Point]{Hollow point} & 1 per 50 shots & Firearm's error range increased by 1, +3 damage per hit (no damage to hard targets)\\
+\subrow \hyperref[item:safetyslugsss]{Safety slugs (SS)} & 1 per 100 shots & -2 to damage per damage die (minimum 1 damage per damage die), target's damage reduction is doubled, pistol or SMG's error range is increased by 1\\
+\subrow \hyperref[weapon:Tracer (T)]{Tracer (T)} & 1 per 50 shots & +2 gear bonus with attack check, may only be used with rifles and SMGs\\
+\multicolumn{3}{l}{\textit{Shells}}\\
+\subrow \hyperref[weapon:Blank (Shell)]{Blank} & 1 per 200 shots & 1/2 damage during coup de grace action (rounded down), no damage otherwise\\
+\subrow \hyperref[weapon:Non-Lethal]{Non-lethal} & 1 per 100 shots & Inflicts subdual damage, shotgun gains the takedown quality\\
+\subrow \hyperref[weapon:Shot]{Shot} & 1 per 100 shots & Special (see \hyperref[sec:Tactical Weapons]{Tactical Weapons})\\
+\subrow \hyperref[weapon:Slug]{Slug} & 1 per 100 shots & Shotgun gains the takedown quality\\
+\multicolumn{3}{l}{\textit{Darts}}\\
+\subrow Empty\booktag{S1} & 1 per 30 shots & No special effect\\
+\subrow Succinylcholine Chloride\booktag{S1} & 1 per 9 shots & Muscle relaxant, Fortitude save (DC 20) or unconscious for 2d4 hours\\
+\subrow Chlorpheniramine Maleate\booktag{S1} & 1 per 15 shots & Antihistamine, Fortitude save (DC 15) or unconscious for 1d4 hours, no allergies for 1d4 days\\
+\multicolumn{3}{l}{\textit{Low-Tech Firearm Ammunition}}\\
+\subrow Hand cannon\booktag{FS} & 1 per 10 & No modifiers\\
+\subrow Matchlock\booktag{FS} & 1 per 50 & No modifiers\\
+\subrow Flintlock\booktag{FS} & 1 per 60 & No modifiers\\
+\subrow Percussion cap\booktag{FS} & 1 per 100 & No modifiers\\
+\multicolumn{3}{l}{\cellcolor{white}\footnotesize Book: no tag = core rulebook; \booktagkey.}\\
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+
+
+% p.341
+\begin{table}[!htbp]
+\caption{Tactical Weapons}\hypertarget{wtab-10}{}
+\begin{adjustbox}{width=\columnwidth,center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l c c c c c c c c c c c}
+\textbf{Name} & \textbf{Picks} & \textbf{Accuracy} & \textbf{Damage} & \textbf{Error} & \textbf{Threat} & \textbf{Range Increment} & \textbf{Blast Increment} & \textbf{Ammo} & \textbf{Qualities} & \textbf{Size} & \textbf{Weight}\\
+\multicolumn{12}{l}{\textit{Flamethrowers (single-shot or strafe mode only)}}\\
+\subrow \hyperref[item:lposorussia]{LPO-50 (Russia)} & 5 & - & 2d8+fire & 1-3 & 20 & 15 ft. (max. 75 ft.) & - & 6 & - & L & 50 lb.\\
+\subrow \hyperref[item:m9a1usa]{M9A1 (USA)} & 4 & - & 2d6+fire & 1-2 & - & 15 ft. (max. 75 ft.) & - & 10 & - & L & 50 lb.\\
+\multicolumn{12}{l}{\textit{Grenade Launchers (single-shot mode only)}}\\
+\subrow \hyperref[item:coltm203usa]{Colt M203 (USA)} & 4 & -1 & per grenade & per grenade & per grenade & 50 ft. (max. 500 ft.) & per grenade\textsuperscript{*}\textsuperscript{*} & 1 & - & L & 4 lb.\\
+\subrow \hyperref[item:kbpgp25]{KBP GP-25}\booktag{S1} & 3 & -1 & per grenade & per grenade & per grenade & 40 ft. (max 400 ft.) & per grenade & 1 & -- & M & 3 lb.\\
+\multicolumn{12}{l}{\textit{Machineguns (burst or strafe mode only)}}\\
+\subrow \hyperref[item:kalashnikovpkrussia]{Kalashnikov PK (Russia)} & 7 & - & 2d10+1 & 1-3 & 19-20 & 175 ft. (max. 1750 ft.) & - & 100 & RG & L & 20 lb.\\
+\subrow M60E4 LMG (USA) & 6 & - & 4d4+2 & 1-4 & 19-20 & 150 ft. (max. 1500 ft.) & - & 100 & - & L & 23 lb.\\
+\subrow \hyperref[item:browningm2hb]{Browning M2HB}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow[2] .50 BMG & 8 & -- & 2d12+2 & 1--2 & 18--20 & 300 ft. (max 3,000 ft.) & -- & 50 & AK, AP, DP, RG; single-shot, burst, or strafe mode & L & 84 lb.\\
+\subrow \hyperref[item:fnm249saw]{FN M249 SAW}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow[2] 5.56$\times$45mm NATO & 4 & -- & 4d4 & 1 & 20 & 100 ft. (max 1,000 ft.) & -- & 200 & -- & L & 15 lb.\\
+\subrow \hyperref[item:fnm240g]{FN M240G}\booktag{S1} & \multicolumn{11}{l}{}\\
+\subrow[2] 7.62$\times$51mm NATO & 6 & -- & 4d4+2 & 1--2 & 19--20 & 150 ft. (max 1,500 ft.) & -- & 100 & AK, DP & L & 24 lb.\\
+\multicolumn{12}{l}{\textit{Rocket Launchers (single-shot mode only)}}\\
+\subrow \hyperref[item:hughesstingerivantiaircraftmissilelauncherusa]{Stinger IV (USA)}\textsuperscript{*} & 4 & -2 & 3d10+2 & 1-3 & - & 400 ft. (max. 4000 ft.) & 10 ft. & 1 & AP & L & 13 lb.\\
+\subrow \hyperref[item:raytheonfim92stingerantiaircraftmissilelauncher]{FIM-92 Stinger}\booktag{S1} & 4 & -- & 3d10+2 & 1--3 & -- & 500 ft. (max 5,000 ft.) & 10 ft. & 1 & AP & L & 5 lb.\\
+\multicolumn{12}{l}{\cellcolor{white}\footnotesize * See weapon description for additional rules.}\\
+\multicolumn{12}{p{16cm}}{\cellcolor{white}\footnotesize \textsuperscript{*}\textsuperscript{*} A grenade launcher may not be loaded with hand grenades - see Tactical Weapon Ammunition for a list of grenade launcher ammunition.}\\
+\multicolumn{12}{l}{\cellcolor{white}\footnotesize Book: no tag = core rulebook; \booktagkey.}\\
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\begin{table}[!htbp]
+\caption{Tactical Weapon Ammunition}\hypertarget{wtab-11}{}
+\begin{adjustbox}{width=\columnwidth,center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l c p{10cm}}
+\textbf{Ammunition Type} & \textbf{Picks} & \textbf{Effect}\\
+\multicolumn{3}{l}{\textit{Flamethrower Ammunition}}\\
+\subrow Fuel canister & 1 per 4 full fuel canisters & Each full canister provides the flamethrower's full ammunition capacity\\
+\multicolumn{3}{l}{\textit{Grenade Launcher Ammunition}}\\
+\subrow \hyperref[veh:concussion]{Concussion} & 1 per grenade & Per concussion hand grenade, with a damage value of 6d4\\
+\subrow \hyperref[item:grenadecsgas]{CS Gas} & 1 per grenade & Per CS gas hand grenade, with a 10-ft. x 10-ft. vapor cloud\\
+\subrow \hyperref[item:grenadeflashbang]{Flash/bang} & 1 per grenade & Per flash/bang hand grenade, with a Fortitude save (DC 20)\\
+\subrow \hyperref[veh:grenade-fragmentation]{Fragmentation} & 1 per grenade & Per fragmentation hand grenade, with a damage value of 2d10+4\\
+\subrow \hyperref[item:grenadesmoke]{Smoke} & 1 per grenade & Per smoke hand grenade, with a 10-ft. x 10-ft. vapor cloud\\
+\multicolumn{3}{l}{\textit{Machinegun Ammunition}}\\
+\subrow \hyperref[weapon:Bullets]{Bullets} & per bullet type (see Firearms Ammunition) & per bullet (see Firearms Ammunition)\\
+\multicolumn{3}{l}{\textit{Rocket Launcher Ammunition}}\\
+\subrow Stinger IV rocket & 2 per rocket & Each rocket provides one reload for the Stinger IV only\\
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+
+
+\pagebreak
+
+\pagebreak
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% RULES AND DESCRIPTIONS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Weapon Basics}
+This section presents basic weapon terms and a list of all the qualities possessed by any weapon in this book, followed by a group-by-group presentation of the weapons available to any SG team member and a massive weapons table detailing each item's cost (and when possible, its mechanics as well),
+
+The weapon groups presented in this section correspond to the \linkfeat{Weapon Group Proficiency} feats required to use them properly, and are further divided into groups, based on similarities of use.
+
+\oldsubsubsection*{Basic Weapon Terms}
+Several terms are used to describe a weapon's use or the type of damage it inflicts, as follows.
+
+\textbf{Blast Damage:} Weapons which cause blast damage, such as explosives and grenades, damage all characters and objects within an area of effect (see \hyperref[cmb:specialattacksanddamage]{Special Attacks and Damage}).
+
+\textbf{Double:} A double weapon possesses two damage values (e.g. ``1d6/1d6''), each representing a separate attack. When using a double weapon to make a standard half action attack (see \hyperref[cmb:standardattackhalfaction]{Standard Attack (Half Action)}), a character may make two attacks, suffering the same penalties as fighting with two weapons (see \hyperref[cmb:attackingwithtwoweapons]{Attacking with Two Weapons}). The damage value to the left of the slash is used for the first attack and the value to the right of the slash is used for the second attack. You may only make a double attack once per round, even if you also attack with your second half action.
+
+\textbf{Grenade-Like:} Grenade-like weapons are hurled or propelled, and deviate from the target square when attacks with them are unsuccessful (see \hyperref[sec:Attacking]{Attacking}).
+
+\textbf{Light:} A melee weapon is considered to be light for any character whose size is at least one grade larger than that of the weapon (e.g. a melee weapon of Small size or smaller is considered to be light for any character of Medium size or larger). The light designation is critical when determining the modifiers for fighting with more than one weapon (see \hyperref[cmb:attackingwithtwoweapons]{Attacking with Two Weapons}).
+
+\textbf{One-Handed (1-h):} This term affects melee and ranged weapons differently, as follows.
+
+\begin{itemize}
+\item A ranged weapon that is described as one-handed may be used in either one or two hands without mechanical effect on its performance.
+\item A melee weapon is considered to be one-handed for any character whose size is equal to or greater than that of the weapon (e.g. a melee weapon of Medium size or smaller is considered to be one-handed for any character of Medium size or larger). When a character wields a one-handed melee weapon with two hands, damage is calculated using 1\textonehalf{}$\times$ his Strength modifier (if positive, rounded up) instead of 1$\times$ his Strength modifier.
+\end{itemize}
+\textbf{Range Increment:} Ranged weapons lose power and accuracy over distance. For each full range increment between an attacker and his target, the attacker suffers a -2 penalty with his attack checks. Further, most hurled weapons may only target opponents within 5 range increments and most firearms may only target opponents within 10 range increments.
+
+\textbf{Normal Damage:} This is the most common type of damage. Unless specified otherwise, normal damage is applied first to vitality and then to wound points (see Damage, \hyperref[cmb:whatarevitalitypoints]{What Are Vitality Points?}).
+
+\textbf{Subdual Damage:} Some gear inflicts subdual damage, which can knock a character unconscious but can't kill him (see Subdual Damage, \hyperref[cmb:subdualdamage]{Subdual Damage}).
+
+\textbf{Two-Handed (2-h):} This term affects melee and ranged weapons differently, as follows.
+
+\begin{itemize}
+\item A ranged weapon that is described as two-handed may be used in one hand, but the character suffers a -4 circumstance penalty with his attack checks and its range increment is reduced to \textonehalf{} standard (rounded down).
+\item A melee weapon is considered to be two-handed for any character whose size is one grade smaller than that of the weapon (e.g. a Large melee weapon is considered to be two-handed for any character of Medium size). A character may not use a two-handed weapon that's two or more sizes larger than him. When a character wields a two-handed melee weapon with either one or two hands, damage is calculated using 1\textonehalf{}$\times$ his Strength modifier (if positive, rounded up) instead of 1x his Strength modifier.
+\end{itemize}
+
+\section{Weapon Qualities}
+Many weapons share one or more special mechanical distinctions, or qualities. These qualities provide special rules for the use or effects of that weapon. Further, some qualities represent improvements over a typical weapon of the same type.
+
+Qualities are assumed to be in effect at all times (that is, you can't turn them on and off when you like). Further, many qualities require that the character possess the appropriate \linkfeat{Weapon Group Proficiency} to benefit from them---these are marked with an asterisk (``*'').
+
+\phantomsection\label{pg:core:324}Characters may use gear picks to add qualities to weapons they already possess (including those gained from bundles). The cost of each quality is included in its description and on Table 9.7: Weapon Qualities (see below). Qualities with a cost of ``N/A'' are unavailable for individual purchase and are only allowed on weapons that already possess them, as shown on Table 9.7.
+
+Each weapon quality is identified on the weapon tables with a two letter code.
+
+{\small\rowcolors{2}{white}{stargateblue}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.25\linewidth} >{\raggedright\arraybackslash}p{0.2\linewidth} >{\raggedright\arraybackslash}p{0.47\linewidth}}
+\caption{Weapon Qualities}\hypertarget{wtab-12}{}\label{tab:weapon-qualities}\\
+\textbf{Name} & \textbf{Picks} & \textbf{Effect}\\
+\endfirsthead
+\textbf{Name} & \textbf{Picks} & \textbf{Effect}\\
+\endhead
+\hyperref[quality:AA]{Advanced Aim* (AA)} & 2 & When the character aims and then spends one full action to attack, the bonus granted by the aim action is increased to +2\\
+\hyperref[quality:AD]{Armor-defeating* (AD)} & N/A & Damage ignores first 10 points of hardness/damage reduction, soft targets suffer \textonehalf{} damage (rounded up)\\
+\hyperref[quality:AP]{Armor-piercing* (AP)} & N/A & Damage ignores first 3 points of hardness/damage reduction\\
+\hyperref[quality:AK]{Awkward (AK)} & N/A & -2 to initiative total at start of each combat when holding/using this weapon\\
+\hyperref[quality:BT]{Battery operated (BT)} & N/A & Special (see \hyperref[quality:BT]{Battery-Operated})\\
+\hyperref[quality:BP]{Bullpup* (BP)} & N/A & DCs of Spot/\linkskill{Search} checks made to notice weapon on character increased by 1, +1 gear bonus with autofire and strafe attack checks\\
+\hyperref[quality:CL]{Coil* (CL)} & N/A & Reduces Defense bonus from fighting defensively action to \textonehalf{} (rounded down)\\
+\hyperref[quality:CS]{Collapsible stock (CS)} & 1 (firearms only) & When stock is folded, the DCs of Spot/\linkskill{Search} checks to notice weapon on character increased by +1, character suffers -3 gear penalty with attack checks and weapon's range increment is reduced by 10 ft.\\
+\hyperref[quality:CP]{Composite body (CP)} & 3 & Weapon (but not ammunition) invisible to metal detectors\\
+\hyperref[quality:DP]{Dependable* (DP)} & 2 & GM must spend 1 additional action die to cause mechanical failure\\
+\hyperref[quality:EG]{Engraved (EG)} & 1 & Any text in any language is engraved into the weapon's surface\\
+\hyperref[quality:FL]{Fast-load* (FL)} & 1 (firearms only) & +2 gear bonus to initiative count each time character reloads\\
+\hyperref[quality:GD]{Guard* (GD)} & N/A & +2 gear bonus to Defense against melee and unarmed attacks, \linkfeat{Two-Weapon Fighting} advantages (see \hyperref[quality:GD]{Guard})\\
+\hyperref[quality:HK]{Hook* (HK)} & 3 (hurled and melee weapons only) & +2 gear bonus with trip attacks\\
+\hyperref[quality:IM]{Illuminated markings (IM)} & 1 & Weapon may be seen plainly with a tactical flashlight or UV goggles, even in total darkness\\
+\hyperref[quality:ID]{Increased durability (ID)} & 1 & (Per modification) +3 wounds to first damage threshold, +4 wounds to second damage threshold, +5 wounds to third damage threshold, +1 lb.\\
+\hyperref[quality:IN]{Integral (IN)} & N/A & One or more accessories are built into the weapon at no cost (per weapon table entry)\\
+\hyperref[quality:LR]{Long reach* (LR)} & N/A & Special (see \hyperref[quality:LR]{Long Reach})\\
+\hyperref[quality:MP]{Multi-part (MP)} & 3 & Weapon may be broken into 2 or more parts, reducing its size by 1 grade\\
+\hyperref[quality:RH]{Reach* (RH)} & N/A & Special (see \hyperref[quality:RH]{Reach})\\
+\hyperref[quality:RW]{Reduced weight (RW)} & 2 (-10\% weight)/3 (-25\% weight) & Weapon's weight reduced by 10\% (for 1 pick) or 25\% (for 2 picks)\\
+\hyperref[quality:RG]{Rugged (RG)} & 1 & Weapon gains +2 hardness\\
+\hyperref[quality:SP]{Suppressed (SP)} & 1 (firearms only) & DCs of Listen/\linkskill{Spot} checks made to notice weapon on character increased by 15\\
+\hyperref[quality:SG]{Sure-grip (SG)} & 1 & +2 gear bonus when opposing disarm attempts\\
+\hyperref[quality:TD]{Takedown* (TD)} & N/A & With successful attack, the target must succeed with Fortitude save (DC varies) or be knocked prone\\
+\hyperref[quality:TP]{Trap* (TP)} & 3 (hurled and melee weapons only) & +2 gear bonus with disarm attacks\\
+\hyperref[quality:WP]{Waterproof (WP)} & 2 & Weapon is pressure resistant and water-tight to any practical depth\\
+\hyperref[quality:WL]{Whisper-lock* (WL)} & 4 (firearms only) & Special (see \hyperref[quality:WL]{Whisper-Lock})\\
+\multicolumn{3}{l}{\cellcolor{white}\footnotesize * The character must possess the appropriate \linkfeat{Weapon Group Proficiency} feat to gain this benefit.}\\
+\end{longtable}}
+
+\phantomsection\label{quality:AA}\textbf{Advanced Aim* (AA):} A weapon with this quality is designed or modified to provide extreme precision. A common example of this quality is the `set trigger,' a second trigger that's primed when the character holds the first trigger down. This allows the weapon to be held `at the ready, so that flinches or a hard trigger pull won't affect the character's shot. When the character spends one full action to make a standard attack with a weapon that has the advanced aim quality---after having aimed, requiring another half action---the bonus from his aim action is increased by an additional +1 (to a total bonus +2). Cost: 2 picks.
+
+\phantomsection\label{quality:AD}\textbf{Armor-Defeating* (AD):} Attacks with a weapon possessing this quality ignore the target's first 10 points of hardness or damage reduction. However, the weapon tends to grossly overpenetrate, so soft targets suffer only \textonehalf{} the weapon's damage (rounded up). If both the weapon and its ammunition possess the armor-defeating quality, the effects stack and attacks with the weapon/ammunition combo ignore the first 15 points of hardness damage reduction. For more information about hard and soft targets, see \hyperref[sec:Weapon Basics]{Weapon Basics}. Cost: N/A.
+
+\phantomsection\label{quality:AP}\textbf{Armor-Piercing* (AP):} Attacks with a weapon possessing this quality ignore the target's first 3 points of hardness or damage reduction. If both the weapon and its ammunition possess the armor-piercing quality, the effects stack and attacks with the weapon/ammunition combo ignore the first 5 points of hardness or damage reduction. For more information about hard and soft targets, see \hyperref[sec:Weapon Basics]{Weapon Basics}. Cost: N/A.
+
+\phantomsection\label{pg:core:325}\phantomsection\label{quality:AK}\textbf{Awkward (AK):} A weapon with this quality is difficult to use. The cause of this condition is determined by the type of weapon, and may range from heavy recoil or a stiff trigger (for firearms) to poor balance or questionable design (for melee, hurled, and exotic weapons). A character using an awkward weapon suffers a one-time -2 penalty to his initiative total at the start of every combat. This modifier is applied only once, not every round. Cost: N/A.
+
+\phantomsection\label{quality:BT}\textbf{Battery-Operated (BT):} A weapon with this quality operates on internal batteries and may fail after extended use. It works normally for its duration, after which each time it's used without a recharge, the character must roll 1d20. This roll initially has an error range of 1. With a roll of 20, the error range increases by 1 (first to 1-2, then to 1-3, and so on). If the character rolls an error, the GM may spend one action die to cause the weapon's power to run down, requiring new batteries or a recharge before it may be used again. Replacing the weapon's batteries requires 1 full action, Cost: N/A.
+
+\phantomsection\label{quality:BP}\textbf{Bullpup* (BP):} A firearm with this quality places the action behind the trigger assembly, reducing the weapon's overall length. The DCs of all \linkskill{Spot} and \linkskill{Search} checks made to notice a bullpup weapon on a character's person are increased by +1. Further, a bullpup weapon grants a +1 bonus with all autofire and strafe attack checks. Cost: N/A.
+
+\phantomsection\label{quality:CL}\textbf{Coil* (CL):} Certain heavy, flexible weapons can wrap around an opponent's defenses to deliver a crushing blow even when blocked. When a character uses a weapon with this quality against a target who's fighting defensively (see \hyperref[cmb:fightingdefensively]{Fighting Defensively}), the target's Defense bonus granted by the fighting defensively action is reduced to \textonehalf{} (rounded down). Cost: N/A.
+
+\phantomsection\label{quality:CS}\textbf{Collapsible Stock (CS):} A weapon with this quality features a shoulder stock that either folds or telescopes down to a discreet shape, reducing the weapon's overall length and breaking up its visual profile. When the stock is folded, the DCs for \linkskill{Spot} and \linkskill{Search} checks made to locate the weapon on a character's person are increased by +1. One half action is required to extend a collapsed stock. If a character fires a weapon with this quality when the stock is folded, he suffers a -3 gear penalty with all attack checks and the weapon's range increment is reduced by 10 ft. Cost: 1 pick (firearms only).
+
+\phantomsection\label{quality:CP}\textbf{Composite Body (CP):} A weapon with this quality is designed to pass through a metal detector without notice. Ammunition is never composite, however, so a composite weapon must be unloaded to bypass most modern Earth and like alien security stations, Composite weapons are still visible to x-ray technology and manual searches. This quality may not be applied to weapons featuring electronic accessories. Cost: 3 picks.
+
+\phantomsection\label{quality:DP}\textbf{Dependable* (DP):} A weapon with this quality very rarely malfunctions. When the character scores an error with it, the GM must spend one additional action die to activate a mechanical critical failure. This does not increase the action die cost for critical misses. Cost: 2 picks.
+
+\phantomsection\label{quality:EG}\textbf{Engraved (EG):} A weapon with this quality is decorated with one or more words. Nearly any text, in any language, may be engraved into the finish of a weapon. Cost: 1 pick.
+
+\phantomsection\label{quality:FL}\textbf{Fast-Load* (FL):} A weapon with this quality is designed to aid quick reloading. A character using a weapon with this quality gains a +2 gear bonus to his initiative count each time he spends one half action to reload (see Fluid Initiative, \hyperref[cmb:step5fluidinitiativemodifiers]{Step 5: Fluid Initiative Modifiers}). Cost: 1 pick (firearms only).
+
+\phantomsection\label{quality:GD}\textbf{Guard* (GD):} A weapon with this quality grants a +1 gear bonus to the wielder's Defense against melee and unarmed attacks. If the wielder possesses the \linkfeat{Two-Weapon Fighting} feat (see \hyperref[cmb:attackingwithtwoweapons]{Attacking with Two Weapons}), he may hold a weapon with this quality in his off-hand and still gain this benefit, even if he doesn't attack with it. If a character with the \linkfeat{Two-Weapon Fighting} feat holds a guard weapon in both hands, the bonuses from both weapons stack, and the character gains +2 gear bonus to his Defense. All guard weapon bonuses are lost if the character is denied his Dexterity bonus. Cost: N/A.
+
+\phantomsection\label{quality:HK}\textbf{Hook* (HK):} Some archaic and martial arts weapons feature a large open hook to ensnare a human limb, making it easy to pull an ensnared target off balance. A character may use a weapon with this quality to make a trip attack (see \hyperref[cmb:triphalfaction]{Trip (Half Action)}), for which he gains a +2 gear bonus. If the character is tripped as a result of his own trip attempt, he may drop the weapon to avoid being tripped himself. Cost: 3 picks (hurled and melee weapons only).
+
+\phantomsection\label{quality:IM}\textbf{Illuminated Markings (IM):} A weapon with this quality is painted with a light-sensitive coating that's invisible to the naked eye. When a tactical flashlight is pointed at the item, and when a character is wearing UV goggles, the weapon is plainly visible, even in total darkness. Cost: 1 pick.
+
+\phantomsection\label{quality:ID}\textbf{Increased Durability (ID):} A weapon with this quality is harder to break. This quality adds +3 wounds to the weapon's first damage threshold, +4 wounds to the weapon's second threshold, and +5 wounds to the weapon's third damage threshold. It also increases the weapon's weight by 1 lb. This quality may be added to any weapon up to three times, increasing all three damage thresholds by the listed amount and adding 1 lb. of weight to the weapon each time: All such modifications are cumulative. Cost: 1 pick.
+
+\phantomsection\label{quality:IN}\textbf{Integral (IN):} A weapon with this quality features one or more accessories, modifications, or other weapons. The integral quality is always followed the weapons tables by the accessories or modifications that are attached to the weapon. These items cannot be removed and may fill some or all of the weapon's accessory locations (see \hyperref[gear:accessories]{Weapon Accessories}). The cost for all integral items is factored into the weapon's gear pick cost. Cost: N/A.
+
+\phantomsection\label{quality:LR}\textbf{Long Reach* (LR):} Some martial arts weapons use ropes, chains, or other extremely long parts to allow the wielder to attack opponents as much as 15 feet away. A weapon with this quality operates like a weapon with the reach quality in all respects (including the -5 gear penalty with attack checks made against adjacent targets), except that the free single attack is triggered by opponents crossing from more than 15-ft. away from the character to less than 15 ft. from the character during a single move action. Opponents who remain more or less than 15 ft. away from a character are not subject to the extra single attack granted by a weapon with this quality. Cost: N/A.
+
+\phantomsection\label{quality:MP}\textbf{Multi-Part (MP):} A weapon with this quality may be broken down into two or more smaller parts, usually allowing it to be concealed within a briefcase or similar carrier. Breaking the weapon down requires one full action and effectively reduces the weapon's size by 1 category (e.g. from Large to Medium, from Medium to Small, or from Small to Tiny). Reassembling the weapon likewise requires one full action and returns it to its standard (operational) size. When disassembled, an item may not be used in any way (except possibly as a standard improvised weapon, and then only with the GM's permission), None of the item's other qualities or modifications have any affect until it's reassembled. Cost: 3 picks.
+
+\phantomsection\label{quality:RH}\textbf{Reach* (RH):} When a character carries a weapon with the reach quality and an opponent crosses from more than 10 ft. away from him to less than 10 ft. away from him during a single move action, the character receives one single attack upon that opponent (see \hyperref[cmb:singleattacks]{Single Attacks} for more about single attacks). This single attack is a free action, and occurs immediately, before the opponent may complete his movement. A weapon with the reach quality is less useful once an opponent closes---when the character uses a weapon with this quality to attack an adjacent target, he suffers a -5 gear penalty with his attack check. Cost: N/A.
+
+\phantomsection\label{quality:RW}\textbf{Reduced Weight (RW):} A weapon with this quality is unusually lightweight. Cost: 2 picks (the weapon's weight is reduced by 10\%) or 3 picks (the weapon's weight is reduced by 25\%).
+
+\phantomsection\label{pg:core:326}\phantomsection\label{quality:RG}\textbf{Rugged (RG):} A weapon with this quality continues to operate even after significant physical abuse. The weapon's hardness is increased by +2. If the weapon has no hardness rating, it gains a hardness rating of 2. Cost: 1 pick.
+
+\phantomsection\label{quality:SP}\textbf{Suppressed (SP):} A weapon with this quality features a built-in silencer or other means of quiet, low-key operation (see \hyperref[gear:accessories]{Weapon Accessories} for the suppressor equipment option). The DCs of all \linkskill{Listen} and \linkskill{Spot} checks made to notice the discharge of a weapon with this quality, or to locate the origin of the discharge thereafter, are increased by 15. When a weapon possesses both this quality and the whisper-lock quality, the whisper-lock quality's effects replace those of this quality---the modifiers do not stack. Cost: 1 pick (firearms only).
+
+\phantomsection\label{quality:SG}\textbf{Sure-Grip (SG):} The handle or grip of a weapon with this quality is fitted with customized pads for improved control, granting the wielder a +2 gear bonus when opposing disarm attempts. Cost: 1 pick.
+
+\phantomsection\label{quality:TD}\textbf{Takedown* (TD):} This weapon's combination of caliber and muzzle velocity produces a high level of kinetic transfer to human targets, sending them sprawling. When an opponent is successfully attacked by a weapon with this quality (whether the attack inflicts damage to him or not), the opponent must make a Fortitude save. This save's DC is determined as follows.
+
+\begin{itemize}
+\item If the attack successfully reduces the target's wounds by at least 1 (after damage reduction and hardness are applied), then the Fortitude save's DC is 10 + the damage inflicted (before damage reduction and hardness were applied).
+\item If the attack failed to reduce the target's wounds, then the Fortitude save's DC is equal to the damage inflicted (before damage reduction and hardness were applied).
+\end{itemize}
+If the target fails this Fortitude save, he is knocked prone and becomes flat-footed (see \hyperref[cmb:fortitudesavingthrows]{Fortitude Saving Throws}); otherwise, he remains upright.
+
+\textbf{Cost:} N/A.
+
+\phantomsection\label{quality:TP}\textbf{Trap* (TP):} A weapon with this quality features a slot or gap to catch an opponent's weapon and yank it out of his hands, granting a +2 gear bonus with disarm actions (see \hyperref[cmb:disarmhalfaction]{Disarm (Half Action)}). Cost: 3 (hurled and melee weapons only).
+
+\phantomsection\label{quality:WP}\textbf{Waterproof (WP):} A weapon with this quality is pressure-resistant and water-tight to any practical depth. Cost: 2 picks.
+
+\phantomsection\label{quality:WL}\textbf{Whisper-Lock* (WL):} This quality may be turned on or off with one half action. When the whisper-lock quality is active and a functional suppressor is attached to the weapon, the DCs of all \linkskill{Listen} and \linkskill{Spot} checks made to notice the weapon's discharge, or to locate the origin of the discharge thereafter, are increased by 30. This modifier only applies to attacks made in single-shot mode; all other attacks made with the weapon are unaffected. Further, this modifier replaces the +15 DC modifier from both the suppressor item and the suppressed quality---these modifiers do not stack. Finally, so long as the whisper-lock quality is active, the character must spend one half action after each attack to ready the weapon to be fired again. Cost: 4 picks (firearms only).
+
+\oldsubsubsection*{More Weapon Qualities}
+
+\itemanchor{bullbarrel}\index{Bull Barrel}\textbf{Bull Barrel (BB):}\booktag{S1} The weapon has a heavier ``bull'' barrel than its design would normally call for. This makes it more resistant to abuse. Increase all four of its wound thresholds, adding +6 to the first, +8 to the second, and +10 to the third and fourth. This quality may only be added to assault rifles, sniper rifles, and shotguns, and costs 1 gear pick to add.
+
+\itemanchor{customstock}\index{Custom Stock}\textbf{Custom Stock (CU):}\booktag{S1} The firearm's stock and grip are modified to meet the exact requirements of an individual shooter. At the start of each combat, a character firing a weapon with a custom-fitted stock gains a +1 masterwork bonus to his initiative total. This bonus is added only once, at the start of combat. When anyone other than the character to whom the weapon is fitted uses the weapon in combat, the +1 bonus is replaced by a -1 penalty. This quality costs 1 gear pick to add.
+
+\itemanchor{discreet}\index{Discreet}\textbf{Discreet (DT):}\booktag{S1} Through compact size or unusual shape, this weapon is difficult to find. The DCs for all \linkskill{Spot} and \linkskill{Search} checks to notice it are increased by 2. This quality cannot be added to a weapon.
+
+\oldsubsubsection*{Weapon Accessories}
+\itemanchor{magazineclamp}\index{Magazine Clamp}\textbf{Magazine Clamp:}\booktag{S1} As the name implies, this device clamps two magazines for an assault rifle or submachinegun side-by-side, holding one at the ready while the other feeds the weapon. This allows the character to perform one reload for the weapon as if he had the \linkfeat{Quick Reload} feat. However, if the character drops the firearm on a hard surface or uses it as an improvised melee weapon, the GM may spend an action die to declare that the feed lips of the ready magazine are bent, rendering it unusable.
+
+\textit{Note:} Due to the weapon's unconventional configuration, a magazine clamp may not be used with FN P90 magazines.
+
+\textit{Picks:} --. Weight: --.
+
+\itemanchor{weaponsightreddot}\index{Weapon Sight, Red Dot}\textbf{Weapon Sight, Red Dot:}\booktag{S1} A red dot sight is a non-magnifying optical sight that projects an illusory red dot in the user's field of vision, giving the shooter the visual assistance of a laser without the telltale beam or dot. When using a weapon with a red dot sight, the character gains a +2 gear bonus with all ranged attack checks made against targets within 100 ft. Unless otherwise specified, a red dot sight may only be attached to a bow or a firearm's rail mount. A red dot sight provides no bonus if the user's line of vision is not aligned with its optics.
+
+\textit{Picks:} 2
+
+\textit{Weight:} \textonehalf{} lb.
+
+\section{Standard-Issue Weapons}
+\featsource{Season 1: Fantastic Frontiers}
+
+Despite being shrouded in secrecy, Stargate Command is an element of the United States Air Force, which in turn is part of one of the world's strongest militaries. This provides SG teams with an unprecedented degree of logistical support---subject, of course, to the twin concerns of funding and security. This appendix provides clarifications and expansion material for the gear and weapon rules in this book.
+SG teams are issued a variety of armaments, depending on their primary assignment. GMs who prefer a more heavily-armed SG team should replace the ``FN P90/ldots()'' line in the standard SG team bundle with ``standard-issue weapons.'' This includes one sidearm, one primary weapon (if the team member is qualified to use it), and the team member's choice of a bayonet or a survival knife.
+
+\oldsubsubsection*{Standard-Issue Sidearms}
+Per standing orders, no SG team member is allowed to leave Earth unarmed. All SG team personnel are issued sidearms. In the unlikely event that an individual who is not proficient with handguns (e.g. a near-human from a primitive society) is assigned to an SG team, the team commander is responsible for ensuring that the team member in question follows proper procedures regarding his weapon.
+
+\begin{itemize}
+\item Every member of a non-Russian SG team receives a Beretta M9 with 45 rounds (3 15-round magazines).
+\item Every member of a Russian SG team receives a Makarov PM with 40 rounds (5 8-round magazines).
+\end{itemize}
+
+\oldsubsubsection*{Standard-Issue Primary Weapons}
+Every SG team member who is qualified to use a submachinegun or rifle (e.g. has \linkfeat{Weapon Group Proficiency} (Rifles)) is issued one in addition to his sidearm. The type of primary weapon issued to each team depends on that team's mission profile. If a character does not receive a primary weapon, he instead receives a doubled ammunition allotment for his sidearm. A character who selects a weapons bundle containing an assault rifle, machine gun, shotgun, sniper rifle, or submachinegun may carry that weapon in addition to or in place of his standard-issue primary weapon.
+
+Diplomatic, Engineering, Medical, and Scientific teams are not expected to engage in frontline combat operations, though they should be capable of defending themselves if need be. They are issued primary weapons and ammunition loads suitable for their low-threat (for the SGC) mission profiles. At present, this is an H\&K MP5A3 with 120 rounds (4 30-round magazines).
+
+Exploration teams encounter a wide variety of hazards, some of which require a solution in the form of deadly force. There has been much debate in the SGC regarding the proper primary weapons for exploration teams. Although some officers maintain that exploration teams should be issued more powerful primary weapons due to the frequency of hostile contacts that these teams experience, SGC's highest echelons discourage the issue of assault rifles or other recommended options exactly because of these combat situations. The mission of an exploration team (SG-1's record notwithstanding) is to gather information and survive to return that information to Earth, not to engage in protracted firefights with numerically and technologically superior opponents. To this end, exploration teams are issued weapons and ammunition loads suitable for self-defense---but not for extended offensive operations. Prior to 2002, this was an H\&K MP5A3 with a tactical flashlight, 2x telescopic sight, magazine clamp, and 150 rounds (5 30-round magazines). In 2002, this changed to an FN P90 with a tactical flashlight and 150 rounds (3 50-round magazines).
+
+Covert Ops and \linkskill{Search} and Rescue teams are expected to engage in offensive operations as necessary to complete their mission objectives. They are frequently deployed in hostile territory, and may be required to operate off-planet for several days at a time. The standard-issue primary weapon of these teams is a Colt M4A1 with 210 rounds (7 30-round magazines) and each team member's choice of a day/night sight or a red dot sight.
+
+Marine Combat Unit teams, like Covert Ops and \linkskill{Search} and Rescue teams, often conduct offensive operations. Unlike the aforementioned teams, who must engage in combat in order to accomplish other objectives, SGC marines usually engage in combat as their primary objective. The standard-issue primary weapon of these teams is a Colt M16A3 with 300 rounds (10 30-round magazines) and each marine's choice of a 2X telescopic sight or red dot sight.
+
+Russian teams are technically tasked with much the same wide mission profile as exploration teams. However, under the terms of the agreement that allows Russian personnel access to Cheyenne Mountain, they are allowed to bring their own equipment. The Russian authorities overseeing their teams have chosen national products over SGC standard arms and equipment as a not-so-subtle gesture of independence. The standard-issue primary weapon for Russian teams is a Kalashnikov AKS-74U with 210 rounds (7 30-round magazines).
+
+\begin{table}[!htbp]
+\caption{Standard-Issue Weapons}\hypertarget{wtab-13}{}\label{tab:standard-issue-weapons}
+\begin{adjustbox}{max width=\columnwidth,center}
+\rowcolors{1}{white}{stargateblue}
+\begin{tabular}{l l l l}
+\textbf{Team Type} & \textbf{Primary Weapon} & \textbf{Ammo} & \textbf{Accessories}\\
+Covert Ops & Colt M4A1 & 210 rounds & day/night or red dot sight\\
+Diplomatic & H\&K MP5A3 & 120 rounds & --\\
+Engineering & H\&K MP5A3 & 120 rounds & --\\
+Exploration (pre-2002) & H\&K MP5A3 & 150 rounds & tactical flashlight, 2$\times$ telescopic sight, magazine clamp\\
+Exploration (2002 and later) & FN P90 & 150 rounds & tactical flashlight\\
+Marine Combat Unit & Colt M16A3 & 300 rounds & 2$\times$ telescopic sight or red dot sight\\
+Medical & H\&K MP5A3 & 120 rounds & --\\
+Russian & Kalashnikov AKS-74U & 210 rounds & --\\
+Scientific & H\&K MP5A3 & 120 rounds & --\\
+\linkskill{Search} and Rescue & Colt M4A1 & 210 rounds & day/night or red dot sight\\
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\section{Melee Weapons}
+While modern combat predominantly involves firearms, your character may find himself thrust into desperate situations where you run out of ammunition or lose your gun. Further, the natives of other worlds often possess technological resources far less advanced than those of Earth.
+
+\textbf{Categories:} Melee weapons are divided into two basic categories: personal melee weapons and standard melee weapons. A third category---improvised weapons---is explained in the sidebar on \hyperref[box:improvised]{Improvised Weapons}.
+
+\begin{itemize}
+\item \textit{Personal Melee Weapons:} This category includes not only a character's bare fist, but weapons intended to give an ordinary punch that extra ``oomph,'' such as brass knuckles and rolls of quarters. When using a personal melee weapon, the character is considered to be making an unarmed attack (with all its inherent benefits, drawbacks, and modifiers).
+\item \textit{Standard:} This category includes weapons that often cause greater damage than a character's bare hands and sometimes provide additional bonuses as well. Standard melee weapons are further grouped by their size, with Small melee weapons being less effective but easily concealed, Medium melee weapons being somewhat more effective at the expense of concealability, and Large weapons being the most powerful, but virtually impossible to conceal.
+\end{itemize}
+\textbf{Abilities:} The character's Strength modifier is applied to all melee weapon attack checks. Additionally, either 1$\times$ the character's Strength modifier or 1\textonehalf{}$\times$ the character's Strength modifier (rounded up) is applied to all melee weapon damage rolls (see Basic Weapon Terms, \hyperref[sec:Weapon Basics]{Weapon Basics}).
+
+\textbf{Feats:} In order to properly use a personal or standard melee weapon, the character must possess the \linkfeat{Weapon Group Proficiency} (Melee) feat: otherwise he suffers a -4 penalty with all attack checks made using the weapon.
+
+\oldsubsubsection*{Melee Weapon Descriptions}
+This section contains special rules for many melee weapons (some have no special rules beyond their table entries and the general weapon rules in \hyperref[sec:Weapon Basics]{Weapon Basics}, and therefore have no entry in this section),
+
+All melee weapon entries are presented here and on Table 9.8: Melee Weapons in alphabetical order, by category,
+
+\itemanchor{bayonet}\index{Bayonet}\textbf{Bayonet:} A bayonet is similar to a knife except that it's designed to attach to the end of a rifle. When a character uses a bayonet not attached to a rifle, he uses the statistics for a knife. Further, a disarm action may not cause the character to lose a pair of brass knuckles he's wearing.
+
+\itemanchor{brassknuckles}\index{Brass Knuckles}\textbf{Brass Knuckles:} Brass knuckles grant a +1 gear bonus to the damage rolls of your unarmed attacks.
+
+\index{Club}\textbf{Club:} Clubs are available in a variety of shapes and sizes, from a sawn-down baseball bat to the leg of a shattered chair. Clubs come in three sizes---Small, Medium, and Large.
+
+\itemanchor{clubsmall}\index{Club, Small}\textbf{Club, Small:} Small clubs are less than 12 inches in length, and lighter than 3 pounds.
+
+\itemanchor{clubmedium}\index{Club, Medium}\textbf{Club, Medium:} Medium clubs are between 12 and 24 inches in length, and between 3 and 6 pounds.
+
+\itemanchor{clublarge}\index{Club, Large}\textbf{Club, Large:} Large clubs are greater than 24 inches in length, and heavier than 6 pounds.
+
+\begin{sidebox}{Improvised Weapons}\phantomsection\label{box:improvised}
+Occasionally, melee combat catches a character by surprise. Fortunately, most scenes are loaded with potential weapons---all a character need do is grab one. With the GM's permission, a character may at any time make a half-action \linkskill{Spot} check to locate a suitable item that isn't typically considered a weapon (such as a folding chair, a computer scanner, or even an open door (assuming the enemy is within the door's arc). The GM determines an improvised weapon's size when it's found,
+
+In order to properly use an improvised weapon, a character must possess the \linkfeat{Improvised Weapon} feat; otherwise he suffers a -4 penalty with all attack checks made using the weapon.
+
+In the hands of a character possessing the \linkfeat{Improvised Weapon} feat, a chosen item may provides the following benefits, determined by its overall shape and usefulness in combat (and per the GM's discretion).
+
+A common item pressed into service as an improvised weapon generally grants a +2 gear bonus to Defense and damage rolls. Examples: 2x4, chair, helmet, laptop computer, shovel.
+
+A character may use a Small item to make a single hurled attack against a target within 15 ft. (even if he doesn't possess \linkfeat{Weapon Group Proficiency} (Hurled) feat). Examples: Statuette, plaque, book, microscope.
+
+Some items are inherently dangerous, but too small or fragile to block incoming attacks. These items generally grant a +4 gear bonus to the character's unarmed damage rolls. Examples: broken glass, hook, letter opener, screwdriver.
+
+Flexible and potentially confining objects may grant the character a +2 gear bonus with grapple checks, as well as a +2 gear bonus to the character's Defense. Examples: belt, electrical cord.
+
+Extremely long items tend to stick out of the characters square in two directions. When used as weapons, they grant a +2 gear bonus to Defense and prevent the wielder from being flanked. Examples: Bench, ladder, push broom.
+
+A character without the \linkfeat{Improvised Weapon} feat may always pick up (or throw) an item that's typically part of the scenery, but must spend one full action to ready the weapon, and only inflicts 1 point of subdual damage with it (making the option generally inferior to the character's bare hands). In some cases, the GM may allow a character without the \linkfeat{Improvised Weapon} feat to use some of the feat's benefits, or any of the benefits listed earlier in this sidebar, but such a character's damage is always reduced to only 1 point of subdual damage.
+
+Standard statistics for all these types of improvised weapons are found on Table 9.8: Melee Weapons.
+
+\end{sidebox}
+\phantomsection\label{weapon:Garrote}\index{Garrote}\textbf{Garrote:} This two-handed weapon grants a +4 gear bonus to damage rolls made as part of a grapple attack (see \hyperref[cmb:grapplefullaction]{Grapple (Full Action)}). A garrote may inflict normal or subdual damage (character's choice, decided before damage is rolled).
+
+\itemanchor{hammersledge}\index{Hammer, Sledge}\textbf{Hammer, Sledge:} When the character succeeds with an attack using a sledge hammer, the target must succeed with a Fortitude save (DC 15) or become stunned until the start of his next action (see \hyperref[sec:Injury and Death]{Injury and Death}). If the target suffers a critical failure with this save, he becomes stunned for 1d4 rounds.
+
+\phantomsection\label{weapon:Hatchet}\index{Hatchet}\textbf{Hatchet:} A hatchet grants a +2 gear bonus with \linkskill{Survival} checks.
+
+\phantomsection\label{weapon:Quarterstaff}\index{Quarterstaff}\textbf{Quarterstaff:} When a character uses a quarterstaff to perform a trip action (see \hyperref[cmb:triphalfaction]{Trip (Half Action)}), he gains a +2 gear bonus with his attack check. Further, if the character is tripped as a result of his own trip attempt, he may drop the quarterstaff to avoid being tripped himself.
+
+\phantomsection\label{weapon:Survival Knife}\index{Survival Knife}\textbf{Survival Knife:} A survival knife features a hollow handle which stores a small amount of essential survival gear, granting you a +2 gear bonus with \linkskill{Survival} checks. Further, the back side this weapon's blade is serrated and may be used as an improvised saw.
+
+\phantomsection\label{weapon:Taser}\index{Taser}\textbf{Taser:} A melee touch attack is required to attack with a taser. When this attack is successful, the victim suffers the weapon's damage and must succeed with a Fortitude save (DC 18) or become stunned for 1d8 rounds (see \hyperref[sec:Injury and Death]{Injury and Death}).
+
+\section{Hurled Weapons}
+Hurled weapon often represent the pinnacle of weapons technology on primitive worlds. Characters with access to modern firearms rarely use hurled weapons unless stealth is demanded.
+
+\textbf{Categories:} Hurled weapons are divided into three categories: bows, grenades, and other hurled weapons,
+
+\begin{itemize}
+\item \phantomsection\label{pg:core:328}\textit{Bows:} The power of a bow is directly related to its `pull weight,' the strength required to draw it. For this reason, a character adds his Strength modifier to the damage he inflicts with any bow unless otherwise indicated. Also, a character may take the aim and/or brace actions while using a bow, gaining the usual benefits. Further, due to a bow's peculiar shape, the weapon may not be concealed while strung. An unstrung bow may potentially be hidden, gaining a concealment DC determined by its size (see page \hyperref[pg:core:295]{\pageref*{pg:core:295}}). Stringing and unstringing a bow require one full action each unless otherwise indicated. Finally, a bow may accept optical accessories (though magnifying scopes are of little use due to the weapon's five-increment range limitation),
+\item \phantomsection\label{weapon:Grenades}\textit{Grenades:} A grenade inflicts blast damage or a blast damage-like effect (see \hyperref[cmb:grenadelikedeviation]{Grenade-Like Deviation}). A standard hand grenade may not be used in a grenade launcher.
+\item \textit{Other Hurled Weapons:} This weapon category includes all thrown weapons not covered by one of the other two categories,
+\end{itemize}
+\textbf{Abilities:} The character's Dexterity modifier is applied to all hurled attack checks. The character's Strength modifier is applied to hurled weapon damage rolls only when noted in the weapon's description (and is never applied to damage rolls made for grenades).
+
+\textbf{Feats:} In order to properly use a hurled weapon, the character must possess the \linkfeat{Weapon Group Proficiency} (Hurled) feat; otherwise he suffers a -4 penalty with all attack checks made using the weapon.
+
+\textbf{Reloading:} Unless otherwise specified, reloading a bow requires one free action.
+
+\textbf{Special Note:} All hurled weapons are subject to grenade-like deviation (see \hyperref[cmb:grenadelikedeviation]{Grenade-Like Deviation}).
+
+\oldsubsubsection*{Hurled Weapon Descriptions}
+This section contains special rules for many hurled weapons (some have no special rules beyond their table entries and the general weapon rules in \hyperref[sec:Weapon Basics]{Weapon Basics}, and therefore have no entry in this section).
+
+All hurled weapon entries are presented here and on Table 9.9: Hurled Weapons in alphabetical order, by category.
+
+\itemanchor{arrowsignal}\index{Arrow, Signal}\textbf{Arrow, Signal:} This arrow creates an extremely loud whistling sound when fired. All characters within 1,000 ft. automatically notice this arrow's flight, and gain a +5 circumstance bonus with \linkskill{Listen} checks made to discern its point of origin.
+
+\phantomsection\label{weapon:Ball Bearings}\index{Ball Bearings}\textbf{Ball Bearings:} With a successful ranged attack check (DC 10), a character may spread 1 use of ball bearings across 1 square. Ball bearings inflict no damage. Instead, any character entering a square covered in ball bearings must succeed with a Reflex save (DC 15, or 20 if the character laying the ball bearings scored a critical success) or become staggered until the end of the current round. With a critical failure, the character entering the square becomes staggered and also loses his footing, falling prone. For more about the staggered and prone conditions, see \hyperref[cmb:combatconditions]{Combat Conditions}.
+
+\itemanchor{bowcompound}\index{Bow, Compound}\textbf{Bow, Compound:} This modern refinement features a pair of opposing pulleys that bend the arms of the bow when the string is drawn. Once fully drawn, only minimal force is required to hold the bow ready to fire. Readying a compound bow in this fashion allows the character to perform the aim and regroup actions together as one half action. A compound bow inflicts +1 damage over other types of bows, but the range increment of an arrow fired with it is reduced by 20 ft. Stringing and unstringing a compound bow requires 5 rounds.
+
+\itemanchor{bowlong}\index{Bow, Long}\textbf{Bow, Long:} A long bow cannot be drawn tight enough to allow the character to apply his Strength bonus, if any, to damage rolls (though the character's Strength penalty, if any, is applied). The range increment of an arrow fired with a long bow is reduced by 20 ft.
+
+\itemanchor{bowshort}\index{Bow, Short}\textbf{Bow, Short:} A short bow's minute size allows it to be concealed more easily than other types of bows when unstrung, increasing its concealment DC by 2. The range increment of an arrow fired with a short bow is reduced by 40 ft.
+
+\phantomsection\label{weapon:Crossbow}\index{Crossbow}\textbf{Crossbow:} A crossbow is loaded and reloaded using a winch, which requires one full action.
+
+\itemanchor{grenadecsgas}\index{Grenade, CS Gas}\textbf{Grenade, CS Gas:} CS gas is a riot control toxin designed to incapacitate targets by causing intense irritation of the eyes, nasal passages, and exposed skin. A CS gas grenade emits a 5-ft. x 5-ft. vapor cloud that disperses in 2d6 rounds in ventilated areas, or 1d6 rounds when used outdoors. Any character caught in this cloud must succeed with a Fortitude save (DC 15) or become blinded and stunned for 2d6 rounds (see \hyperref[sec:Injury and Death]{Injury and Death}). A character wearing a gas mask is ignores the effects of a CS gas grenade.
+
+\itemanchor{grenadeflashbang}\index{Grenade, Flash/Bang}\textbf{Grenade, Flash/Bang:} This grenade emits an intense flash of light and explodes with a deafening noise. Any character looking in the grenade's direction when it explodes must succeed with a Fortitude save (DC 18) or become blinded for 2d6 rounds. Additionally, any character within 10 ft. of the blast must succeed with a Fortitude save (DC 18) or become deafened and stunned for 1d6 rounds. A flash/bang grenade has no blast increment. For more information about the blinded, deafened, and stunned conditions, see \hyperref[cmb:combatconditions]{Combat Conditions}.
+
+\itemanchor{grenadesmoke}\index{Grenade, Smoke}\textbf{Grenade, Smoke:} A smoke grenade emits a 5-ft. x 5-ft. vapor cloud that disperses in 2d6 rounds in ventilated areas, or 1d6 rounds when used outdoors. All characters and scenery within this cloud are considered to have one-half concealment. A smoke grenade is available in nearly any solid color, and is useful for signaling or marking an area.
+
+\phantomsection\label{weapon:Netgun}\index{Netgun}\textbf{Netgun:} With a successful attack using a netgun, the target becomes entangled (see \hyperref[sec:Injury and Death]{Injury and Death}). The net is secured by a line to the gun, which prevents an entangled character from moving in any direction away from the attacker until he inflicts at least 5 points of normal damage on the net or succeeds with one of the following full actions.
+
+\begin{itemize}
+\item An \linkskill{Escape Artist} check (DC 20).
+\item A Strength check opposed by the attacker,
+\item A Break check (DC 20).
+\end{itemize}
+A netgun may only be used to attack a target of Tiny to Large size, and has a maximum range of 3 increments (30 ft.).
+
+\section{Primitive Weapons}
+\phantomsection\label{pg:core:330}The SGC has discovered numerous worlds hosting primitive human civilizations, and it's not uncommon for its field teams to come into conflict with these grossly underdeveloped cultures. Though often quite crude, the weapons carried by the peoples of these cultures can be used by proficient wielders to lethal effect. With the Goa`uld's transplantation of so many early Earth cultures, all primitive weapons are based on Earth counterparts in this release. Future books may introduce new (entirely non-human) primitive weapons, as warranted by the topic material,
+
+\textbf{Categories:} Primitive weapons are divided into two categories: primitive melee weapons and primitive thrown weapons.
+
+\begin{itemize}
+\item \textit{Primitive Hand-to-Hand Weapons:} These weapons operate like melee weapons in every way save that they require the \linkfeat{Weapon Group Proficiency} (Primitive) feat to wield most effectively.
+\item \textit{Primitive Thrown Weapons:} These weapons operate like hurled weapons in every way save that they require the \linkfeat{Weapon Group Proficiency} (Primitive) to wield most effectively.
+\end{itemize}
+\textbf{Abilities:} The character's Strength modifier is applied to all primitive melee weapon attack checks, and his Dexterity modifier is applied to all thrown primitive weapon attack checks. The character's Strength modifier is applied to all damage rolls made with a primitive melee or primitive thrown weapon.
+
+\textbf{Feats:} In order to properly use a primitive weapon (whether melee or thrown), the character must possess the \linkfeat{Weapon Group Proficiency} (Melee) feat; otherwise he suffers a -6 penalty with all attack checks made using the weapon,
+
+\textbf{Reloading:} Unless otherwise specified, reloading a primitive weapon that uses ammunition requires one free action.
+
+\oldsubsubsection*{Primitive Weapon Descriptions}
+This section contains special rules for many primitive weapons (some have no special rules beyond their table entries and the general weapon rules in \hyperref[sec:Weapon Basics]{Weapon Basics}. and therefore have no entry in this section).
+
+All primitive weapon entries are presented here and on Table 9.10: Primitive Weapons in alphabetical order, by category.
+
+\itemanchor{atlatldartthrower}\index{Atlatl}\textbf{Atlatl (Dart Thrower):} Designed to hunt prey using darts, an atlatl is a long, curved section of wood. A dart is rested along the atlatl's groove, and when the device is whipped forward with a flick of the wrist, the dart is sent forward at tremendous velocity. Reloading an atlatl after each shot requires one half action. When a character requisitions this weapon, he gains enough darts to last him the duration of the current mission,
+
+\itemanchor{blowgun}\index{Blowgun}\textbf{Blowgun:} When a character requisitions this weapon, he gains enough darts to last him the duration of the current mission. Blowgun darts are often poisoned (see page \hyperref[pg:core:398]{\pageref*{pg:core:398}}).
+
+\itemanchor{boomerang}\index{Boomerang}\textbf{Boomerang:} When a character misses using a boomerang, the weapon returns to him and he may catch it as a free action with a successful Dexterity check (DC 13). If this check fails, the weapon deviates from his square according to the rules for grenade-like deviation (see \hyperref[cmb:grenadelikedeviation]{Grenade-Like Deviation}).
+
+\itemanchor{sling}\index{Sling}\textbf{Sling:} When a character requisitions this weapon, he gains enough sling stones to last him the duration of the current mission,
+
+\itemanchor{whip}\index{Whip}\textbf{Whip:} A whip has a range increment of 15 feet and may only be used out to 1 range increment. Within this range, a character may use a whip to make a trip attack (see \hyperref[cmb:triphalfaction]{Trip (Half Action)}). if the character is tripped as a result of his own trip attempt, he may drop the whip to avoid being tripped himself.
+
+\section{Firearms}
+\phantomsection\label{pg:core:331}Firearms are the backbone of the SGC's weapons inventory. Whether you're covering a teammates' assault upon an enemy stronghold or reducing replicators to their component blocks, firearms are the pinnacle of small-arm weapons efficiency on Earth. Likewise, most alien weapons---devised on similar principles and for use by characters with the same basic physiology---are also included in this weapons group.
+
+\textbf{Categories:} Firearms are divided into four categories: handguns, rifles, shotguns, and submachineguns, with a fifth non-weapon section devoted to ammunition.
+
+\begin{itemize}
+\item \textit{Handguns:} Handguns include two sub-categories of weapon---pistols and revolvers. Pistols generally keep ammunition in a magazine, making them quick to reload, but more susceptible to malfunctions: Revolvers hold ammunition in a rotating cylinder that aligns ammunition with the firing mechanism and barrel,
+\item \textit{Rifles:} Rifles include two sub-categories of weapon---assault rifles and sniper rifles. Assault rifles are capable of greater rates of fire, while sniper rifles are finely tuned for maximum accuracy.
+\item \textit{Shotguns:} Shotguns are categorized by their ``gauge,'' which is a measure of their bore size. The smaller the gauge number, the larger the bore (i.e. a 10 gauge shotgun has a larger bore than a 20 gauge shotgun). The larger the bore, the larger the projectiles the shotgun fires,
+\item \textit{Submachineguns:} Submachineguns (SMGs) are small, light shoulder-fired weapons that generally use pistol ammunition. They breed some of the best qualities of the pistol (size and concealability) with some of the best qualities of the rifle (high ammunition capacity and rate of fire). However, this combination is achieved at the cost of accuracy---submachineguns are difficult to control, which results in negative accuracy modifiers.
+\end{itemize}
+\textbf{Abilities:} The character's Dexterity modifier is applied to all firearm weapon attack checks. No ability score modifiers are applied to firearm damage rolls,
+
+\textbf{Feats:} In order to properly use a handgun, the character must possess the \linkfeat{Weapon Group Proficiency} (Handguns) feat; otherwise he suffers a -6 penalty with all attack checks made using the weapon. In order to properly use a rifle, shotgun, or submachinegun, he must possess the \linkfeat{Weapon Group Proficiency} (Rifles) feat, or else he suffers a -4 penalty with all attack checks made using the weapon.
+
+\textbf{Recoil:} All firearms are subject to recoil (see below).
+
+\textbf{Fire Modes:} Firearms are further defined by their fire modes---the rates at which they may be fired.
+
+\begin{itemize}
+\item \textit{Single-Shot Mode:} While in single-shot mode, a weapon may make standard half action attacks (see \hyperref[cmb:standardattackhalfaction]{Standard Attack (Half Action)}). Unless specified otherwise in a weapon's description, a character possessing the \linkfeat{Speed Trigger} feat may fire a single-shot weapon as if it's in burst mode (even if the weapon isn't typically capable of burst mode), so long as sufficient ammunition remains.
+\item \textit{Burst Mode:} While in burst mode, a weapon may make burst attacks (see \hyperref[cmb:burstattackhalfaction]{Burst Attack (Half Action)}).
+\item \textit{Strafe Mode:} While in strafe mode, a weapon may make either autofire or strafe attacks (see pages \hyperref[pg:core:362]{\pageref*{pg:core:362}} and \hyperref[pg:core:364]{\pageref*{pg:core:364}}, respectively).
+\end{itemize}
+A weapon may only fire in a mode that it naturally possesses or which the character may impose upon it (e.g. with the \linkfeat{Speed Trigger} feat). Each weapon's natural fire modes are listed at the head of the weapon's category description section and on the respective tables. Switching between fire modes requires a simple flip of a switch, and is a free action unless otherwise noted.
+
+\phantomsection\label{pg:core:332}\textbf{Recoil:} Many firearms possess a recoil rating, representing the chance that the weapon's ``kick'' will throw the user's aim off. When a character makes an autofire, burst, or strafe attack using any firearm capable of the attack, and his Strength is lower than the firearm's recoil rating, he suffers a -1 gear penalty with his attack check. When the character holds a firearm with two hands, his Strength is increased by 2 for the purposes of calculating recoil penalties.
+
+\textbf{Accessories:} A firearm may usually be augmented with one or more accessories (see \hyperref[gear:accessories]{Weapon Accessories}). Accessories may be attached to a firearm in up to four mount locations, as defined by the weapon's category. Each firearm's available accessory mounts are listed at the head of the weapon's category description section.
+
+\textbf{Caliber/Gauge:} Finally, each firearm is defined by its ammunition types (e.g. NATO, Makarov, etc.) and sizes (e.g. 9mm, .45, etc.). These are also known as the weapon's available ``calibers,'' or in the case of a shotgun, its ``gauges.'' Some firearms list more than one caliber or gauge---this means that there are several models of the weapon, each of which may fire one of the listed ammunition options. Unless otherwise stated, no firearm may fire more than one ammunition type and size. A firearm's caliber or gauge must be chosen when the weapon is requisitioned.
+
+\textbf{Reloading:} Unless otherwise specified, reloading a handgun, rifle, or SMG requires one half action. Shotguns must be reloaded manually (see the Reload action, page
+
+\oldsubsubsection*{Firearms Descriptions}
+This section contains special rules for many firearms. All firearm entries are presented here and on the Tables which follow.
+
+\oldsubsubsection*{Pistol Descriptions}
+A pistol is a one-handed weapon, though two hands may be used to steady the weapon, allowing the character to take the brace action without the necessary stable surface (see \hyperref[cmb:bracehalfaction]{Brace (Half Action)}).
+
+\textbf{Fire Modes:} Single-shot mode only,
+
+\textbf{Accessories:} Accessories may be attached to a pistol's barrel and rail mounts only (see \hyperref[gear:accessories]{Weapon Accessories}).
+
+\itemanchor{berettamodelg2fsitaly}\phantomsection\label{weapon:Beretta Model 92/92FS}\index{Beretta Model 92FS}\textbf{Beretta Model 92FS (Italy):} The Beretta Model 92 became the U.S. Military's sidearm in 1985. This model improves on the original with a reshaped trigger guard to allow better two-hand gripping.
+
+\phantomsection\label{weapon:Colt M1911A1}\index{Colt M1911A1}\textbf{Colt M1911A1 (USA):} By far the most successful pistol of the 20th Century, this firearm has set many standards yet to be broken. Reliable, durable, and lethal, the M1911 has incredible punch, and is known to take opponents down at even extreme pistol range.
+
+\itemanchor{fnfivesevenbelgium}\phantomsection\label{weapon:FN Five-seveN}\index{FN Five-seveN}\textbf{FN Five-seveN (Belgium):} The Five-seveN is FN's contribution to the next generation of pistol warfare, designed to be used in tandem with the P90 submachinegun. Both weapons use the same custom-built ammunition, a somewhat longer round than usual for pistols of this size.
+
+\itemanchor{glock17austria}\phantomsection\label{weapon:Glock 17}\index{Glock 17}\textbf{Glock 17 (Austria):} This semi-automatic pistol founded the broad and varied Glock family. Winning the Austrian Army Trials in 1983, the Glock 17 was adopted as the standard-issué weapon of Austrian military and law enforcement, and went on to capture the attention of similar agencies and gun enthusiasts the world over.
+
+\phantomsection\label{weapon:HK SOCOM}\index{H\&K SOCOM}\textbf{H\&K SOCOM (USA):} This enormous weapon features a customized laser aiming module with infrared capability.
+
+\itemanchor{magnumresearchdeserteagleusa}\phantomsection\label{weapon:Magnum Research Desert Eagle}\index{Magnum Research Desert Eagle}\textbf{Magnum Research Desert Eagle (USA):} Partly due to its size but mostly due to its role in scores of Hollywood movies, the Desert Eagle is one of the most popular weapons of all time. It also has the distinction of being the first pistol tooled for the powerful .50 AE (Action Express) round, a feat considered impossible before this pistol achieved it.
+
+\itemanchor{makarovgmmrussia}\phantomsection\label{weapon:Makarov Pistol}\index{Makarov 9mm}\textbf{Makarov 9mm (Russia):} Following WWII, many countries who liked the design of the Walther PP developed their own versions of the weapon without a license. This is one such weapon, developed by the Russian military. Continuing their long tradition, the Russians rechambered the weapon to fire their own ammunition, preventing captured weapons from being used against them.
+
+
+\itemanchor{sigsauerp226}\index{SIG Sauer P226}\textbf{SIG Sauer P226:}\booktag{S1} This ultra-reliable Swiss-made weapon is the standard-issue sidearm of the NID, and is also in service with several legitimate government agencies and the US Navy's SEAL teams. The P226 can be acquired in three different calibers: 9mm, .357 SIG, or .40 S\&W.
+
+\oldsubsubsection*{Revolver Descriptions}
+A revolver is a one-handed weapon, though two hands may be used to steady the weapon, allowing the character to take the brace action without the necessary stable surface (see \hyperref[cmb:bracehalfaction]{Brace (Half Action)}).
+
+\textbf{Fire Modes:} Single-shot mode only.
+
+\textbf{Accessories:} Accessories may be attached to a revolver's barrel and rail mounts only (see \hyperref[gear:accessories]{Weapon Accessories}). Due to the open space between a revolver's firing mechanism and the rear surface of its cylinder, a suppressor may not be attached to a revolver.
+
+\phantomsection\label{weapon:SW Model 10}\index{S\&W Model 10}\textbf{S\&W Model 10 (USA):} Also known as the ``S\&W M\&P'' (for ``Military \& Police''), this double-action revolver has been in active production for nearly 50 years and is now the standard sidearm for countless law enforcement and military personnel.
+
+\phantomsection\label{weapon:SW Model 29}\index{S\&W Model 29}\textbf{S\&W Model 29 (USA):} Best known as the weapon Dirty Harry carried, this double-action revolver was for many years renowned as one of the most powerful revolvers in the world.
+
+\oldsubsubsection*{Assault Rifle Descriptions}
+An assault rifle is a two-handed weapon, though it may be used in one hand with a -4 accuracy penalty with attack checks made using it.
+
+\textbf{Fire Modes:} Single-shot, burst only, or strafe mode.
+
+\textbf{Accessories:} Accessories may be attached to all four of an assault rifle's mounts---barrel, grip, rail, and under barrel (see \hyperref[gear:accessories]{Weapon Accessories}).
+
+\itemanchor{coltcar15usa}\phantomsection\label{weapon:Colt CAR-15}\index{Colt CAR-15}\textbf{Colt CAR-15 (USA):} Based on the classic M16 design, this rifle was favored by Special Forces units in Vietnam, including SEAL teams. The CAR-15 may be fired in single-shot or strafe mode only,
+
+\itemanchor{coltm16a3usa}\phantomsection\label{weapon:Colt M16A3}\index{Colt M16A3}\textbf{Colt M16A3 (USA):} The popular M16 was revamped in the 1980s, adding a larger barrel to accept the new SS109 cartridge designed in Belgium by FN. This gave the weapon a flatter trajectory, with less chance that bullets would tumble off course after they left the muzzle. Burst fire was also added to the weapon's fire selector, as well as a new grip and an integral dual-aperture peephole sight.
+
+\phantomsection\label{weapon:Kalashnikov AK-47}\index{Kalashnikov AK-47}\textbf{Kalashnikov AK-47 (Russia):} The AK-47 has the honor of being the most copied weapon in the history of assault rifles. Literally hundreds of nations have cloned this rugged weapon over the years, What makes it so popular is its action---the tolerance is so loose that it's practically impossible to jam it up. Foreign particles just build up inside it with little effect beyond marginal accuracy loss, and only conscious neglect can cause it to fail.
+
+\phantomsection\label{weapon:Kalashnikov AK-107}\index{Kalashnikov AK-107}\textbf{Kalashnikov AK-107 (Russia):} This modernized version of the AK-47 experiences increased accuracy, especially during full-automatic actions. When using this weapon, the character gains a +1 accuracy bonus with all attack checks made during autofire and strafe actions.
+
+
+\itemanchor{coltm4a1}\index{Colt M4A1}\textbf{Colt M4A1:}\booktag{S1} The M4A1 is the fully automatic carbine version of the M16 assault rifle. It is six inches shorter and a pound lighter than current-generation M16s, featuring a shorter barrel and an adjustable four-position telescoping stock. The M4A1 also replaces the M16's carrying handle with a flat top suitable for mounting a variety of optics. The M4A1 can accept virtually any accessory or under-barrel weapon that the M16 can, including the M203 grenade launcher, and uses the same magazines as the M16.
+
+The M4A1's adjustable stock allows any Medium-sized character with an average or near-average human physique (total Strength and Constitution between 20 and 32) to spend a full action to adjust the weapon to fit his arm length and shooting stance. A character who has done this gains the benefits of the custom stock (CU) quality.
+
+\itemanchor{kalashnikovak74}\index{Kalashnikov AK-74}\textbf{Kalashnikov AK-74:}\booktag{S1} The modernized version of the classic AK-47 design shares its parent's reputation for durability, but is re-tooled for the modern 5.45$\times$39mm round.
+
+\oldsubsubsection*{Sniper Rifle Descriptions}
+A sniper rifle is a two-handed weapon, and may not be used in one hand.
+
+\textbf{Fire Modes:} Single-shot mode only.
+
+\textbf{Accessories:} Accessories may be attached to all four of a sniper rifle's mounts---barrel, grip, rail, and underbarrel (see \hyperref[gear:accessories]{Weapon Accessories}).
+
+\textbf{Special:} A standard attack action requires one full action with a sniper rifle (in order for the character to take advantage of the weapon's increased accuracy). A sniper rifle may be fired with one half action, but its threat range becomes 20.
+
+\phantomsection\label{weapon:Barrett M82A1}\index{Barrett M82A1}\textbf{Barrett M82A1 `Light Fifty' (USA):} The M82A1 is one of the most recognizable big bore weapons ever made. It's appeared in movies, books, and TV shows, and is wildly popular in computer games. In practice, the weapon can drop almost anyone and disable almost anything not protected by heavy armor of some kind.
+
+\phantomsection\label{weapon:Dragunov SVU}\index{Dragunov SVU}\textbf{Dragunov SVU (Russia):} In 1996, Dragunov updated its SVD model, converting it to a bullpup configuration and adding several accessories, including a standard suppressor attached to the barrel mount and a telescopic sight attached to the rail mount. The Dragunov SVU is used primarily by Russian Internal Affair Ministry forces and Chechnyan OMON forces (the Russian Police Detachment of Special Designation, a reserve force deployed under special circumstances and in especially dangerous hot spots).
+
+
+\itemanchor{dragunovsvd}\index{Dragunov SVD}\textbf{Dragunov SVD:}\booktag{S1} This highly accurate rifle has been standard issue for the Russian (formerly Soviet) Army since its introduction in 1963. It was developed as what is now called a ``designated marksman's rifle.'' Soviet infantry organizational procedures called for a marksman armed with an SVD in every rifle squad, rather than the American deployment of smaller numbers of independent sniper teams. Russian SG teams try to follow their accustomed doctrine and deploy with a designated marksman carrying an SVD if a qualified shooter is available.
+
+\itemanchor{hkmsg90}\index{H\&K MSG-90}\textbf{H\&K MSG-90:}\booktag{S1} The latest in H\&K's series of sniper rifles based on the venerable G3 platform, the MSG-90 is in limited US military service. This includes the SGC. where it is the standard sniper rifle for most SG teams.
+
+\itemanchor{remingtonm24sniperweaponsystem}\index{Remington M24 Sniper Weapon System}\textbf{Remington M24 Sniper Weapon System:}\booktag{S1} Like its elder brother, the M40A1, the US Army's M24 is based on the Remington Model 700. Most M24s are chambered for the military standard 7.62x51mm NATO round, but a few have been adapted to .300 Winchester Magnum instead. The M24 is not SGC standard-issue, but does see rare use in the hands of Army sharpshooters who, like their Marine counterparts, prefer to go with what they know.
+
+\itemanchor{remingtonm40a1}\index{Remington M40A1}\textbf{Remington M40A1:}\booktag{S1} Based on the venerable Remington Model 700 hunting rifle, the M40A1 has been the standard-issue sniper rifle for the US Marine Corps since the 1970s. Snipers attached to Marine Combat Unit SG teams use this weapon in place of the MSG-90.
+
+\textit{Note:} The Barrett M82A1, Dragunov SVD and SVU, and H\&K MSG-90 have detachable magazines and can be reloaded with a single half action. The Remington M24 and M40A1 have internal magazines which must be loaded with individual rounds at a rate of three per half action.
+
+\oldsubsubsection*{Shotgun Descriptions}
+A shotgun is a two-handed weapon, and may not be used in one hand.
+
+\textbf{Fire Modes:} Single-shot mode only.
+
+\textbf{Accessories:} Accessories may be attached to a shotgun's barrel, grip, and rail mounts only (see \hyperref[gear:accessories]{Weapon Accessories}).
+
+\textbf{Special:} A shotgun may fire either shot or slugs. The choice of ammunition type alters the shotgun's basic mechanics (see \hyperref[sec:Firearms Ammunition]{Firearms Ammunition}).
+
+Further, the \linkfeat{Increased Precision} and \linkfeat{Precise Shot} feats have no effect upon attacks with shotguns.
+
+Finally, shotguns are notoriously dangerous when bystanders, hostages, or even teammates and allies are located anywhere near the line of fire. Whenever the character scores an error with a shotgun attack against a target located adjacent to one or more bystanders, the GM may spend 2 action dice to activate the critical miss as a successful attack against one bystander adjacent to the target. If the bystander is located within the same square as the target (e.g. they're grappling), this critical failure may be activated at a cost of only 1 action die.
+
+\itemanchor{benellim1super90italy}\phantomsection\label{weapon:Benelli M1 Super 90}\index{Benelli M1 Super 90}\textbf{Benelli M1 Super 90 (Italy):} This inertia-recoil bolt shotgun is arguably the fastest semi-automatic shotgun on the market today. A highly skilled user can unload all seven shots before the first shell hits the ground. This weapon may be fired in single-shot, burst, or strafe mode. Each burst attack uses up only 2 shots (whether the burst action is wide or narrow).
+
+\itemanchor{franchispass5italy}\phantomsection\label{weapon:Franchi SPAS-15}\index{Franchi SPAS-15}\textbf{Franchi SPAS-15 (Italy):} This modern update of the popular SPAS-12 allows the character to switch from gas to manual operation for specialty ammunition and to clear jams, and from pump action to semi-automatic fire. It also features two swap-out stocks (solid and wire-frame), several barrel attachments, and a detachable box magazine, None of these features have mechanical effects beyond the weapon's basic statistics on Table 9.11.
+
+\itemanchor{gurzaks23russia}\phantomsection\label{weapon:Gurza KS-23}\index{Gurza KS-23}\textbf{Gurza KS-23 (Russia):} This powerful pump-action shotgun is designed to punch through heavy protection, including vehicle armor and reinforced doors.
+
+\phantomsection\label{weapon:Ithaca MAG-10}\index{Ithaca MAG-10 Roadblocker}\textbf{Ithaca MAG-10 Roadblocker (USA):} One of very few semi-automatic 10-gauge shotguns in existence, the Ithaca MAG-10 Roadblocker is specially built for police use and to disable vehicles (with a 10-gauge slug, it can punch entirely through nearly any civilian car's engine block). The MAG-10's large shells preclude high ammunition capacity (it carries only two shots at a time), but the weapon makes up for this with sheer stopping power. When firing slugs, this weapon gains the armor-piercing quality.
+
+\itemanchor{winchester1300usa}\phantomsection\label{weapon:Winchester 1300}\index{Winchester 1300}\textbf{Winchester 1300 (USA):} The Winchester 1300 features a detachable bayonet and a heat shield around the barrel.
+
+
+\itemanchor{franchispas12}\index{Franchi SPAS-12}\textbf{Franchi SPAS-12:}\booktag{S1} The predecessor of the SPAS-15, the SPAS-12 has a more civilian appearance, with an eight-round tube magazine under the barrel rather than its descendant's detachable box magazine.
+
+\itemanchor{daewoousas12}\index{Daewoo USAS-12}\textbf{Daewoo USAS-12:}\booktag{S1} Vaguely similar in overall appearance to the M16 series of assault rifles, the USAS-12 is a fully automatic shotgun fed from a drum magazine. Extensive use of polymer in its construction keeps its weight down, which is a blessing to the SGC personnel who carry it in the field---but automatic fire makes it recoil like a jackhammer.
+
+\itemanchor{mossbergmodel500bullpup}\index{Mossberg Model 500 Bullpup}\textbf{Mossberg Model 500 Bullpup:}\booktag{S1} This civilian-market pump-action shotgun saw brief use during the first US Air Force mission to Abydos, prior to the establishment of the first SG teams. It is no longer a first choice weapon, but several Model 500s remain in the SGC's armories.
+
+\textit{Note:} The Daewoo USAS-12 and Franchi SPAS-15 have detachable magazines and can be reloaded with a single half action. The Benelli M1 Super 90, Franchi SPAS-12, Gurza KS-23, Ithaca MAG-10 Roadblocker, and Winchester 1300 have internal magazines which must be loaded with individual shells at a rate of three per half action.
+
+\oldsubsubsection*{Submachinegun Descriptions}
+A submachinegun is a two-handed weapon, and may not be used in one hand.
+
+\textbf{Fire Modes:} Burst or strafe mode only.
+
+\textbf{Accessories:} Accessories may be attached to a submachinegun's barrel and grip mounts only (see \hyperref[gear:accessories]{Weapon Accessories}).
+
+\itemanchor{czscorpionczechoslovakia}\phantomsection\label{weapon:CZ Scorpion}\index{CZ Scorpion}\textbf{CZ Scorpion (Czechoslovakia):} Common amongst Eastern-block Mafia, the Scorpion breaks the rules for a submachinegun and may be fired in single-shot, burst, or strafe mode.
+
+\phantomsection\label{weapon:FN P90}\index{FN P90 Personal Defense Weapon}\textbf{FN P90 Personal Defense Weapon (Belgium):} This original submachinegun was built for military use and is illegal in the civilian sector. Its construction was precipitated by the observation that about two-thirds of an army---vehicle crews, officers, cooks, and other support personnel---didn't carry a rifle, nor did they need to. This bullpup SMG was devised to arm them.
+
+The P90's clear plastic magazine runs parallel to the weapon's barrel and interlocks with the gun via a turntable-like device that rotates the bullets 90 degrees, aligning them with the bore and feeding them into the path of the bolt.
+
+Perhaps the greatest strength of the P90 is its armor-penetrating ability, which has been publicly demonstrated in several high-profile counter-terrorist operations. This trait has earned the P90 a place in the armories of many Special Forces units, including the SGC,
+
+\phantomsection\label{weapon:HK MP5A3}\index{H\&K MP5A3}\textbf{H\&K MP5A3 (Germany):} Featured in dozens if not hundreds of films, TV shows, and books both high-profile and low-budget, the MP5 (Maschinepistole 5) took Hollywood by storm in the 1990s. Today, the MP5 has a permanent home in pop culture, and is the first weapon many people consider when they think of SMGs. In practice, the MP5 is used by police and soldiers alike, due in no small part to its highly modular design, which can accept nearly any peripheral with ease. It can also be disassembled without tools---a powerful bonus when away from home, or trapped behind enemy lines,
+
+\itemanchor{ingrammac10usa}\phantomsection\label{weapon:Ingram MAC-10}\index{Ingram MAC-10}\textbf{Ingram MAC-10 (USA):} This compact recoil-operated submachinegun packs an incredible amount of firepower into a small package. Capable of firing 1100-1600 rounds per minute, the only thing that kept the MAC-10 from achieving a permanent place in the hands of world militaries was the dissolution of Ingram, Inc., its manufacturer. The MAC-10 is still popular with certain urban Special Forces teams and ``building sweepers.''
+
+
+\itemanchor{hkmp5k}\index{H\&K MP5K}\textbf{H\&K MP5K:}\booktag{S1} The -K (for kurz, or ``short'') variant of the MP5 is small enough to be slung under an overcoat or carried in a briefcase. This stripped-down SMG has no stock and a minimal barrel just long enough to mount a vertical grip to give the shooter some semblance of control. The MP5K is not in SGC use, but is one of the standard weapons of NID agents desiring portable fully automatic firepower. MP5Ks can use standard MP5 magazines, but are more frequently seen with discreet 15-round magazines instead.
+
+\itemanchor{imimicrouzi}\index{IMI Micro-Uzi}\textbf{IMI Micro-Uzi:}\booktag{S1} The smallest member of Israel Military Industries' venerable Uzi family is extremely easy to maintain and operate. Its balance and small size make it easy to fire with one hand, though controllability in fully automatic mode is something of a joke. Like the MP5K, the Micro-Uzi is an NID weapon and is not found in SGC hands.
+
+\itemanchor{kalashnikovaks74u}\index{Kalashnikov AKS-74U}\textbf{Kalashnikov AKS-74U:}\booktag{S1} This compact derivative of the AK-74 was originally designed for vehicle crews and airborne troops, providing them with the power of an assault rifle without the bulk. Its reduced mass makes it extremely difficult to control when fired in fully automatic mode. The AKS-74U is the standard-issue primary weapon of Russian SG teams.
+
+\oldsubsubsection*{Special Weapon Descriptions}
+
+\itemanchor{daninjectco2injectionrifle}\index{Dan-Inject CO2 Injection Rifle}\textbf{Dan-Inject CO2 Injection Rifle:}\booktag{S1} This compressed gas dart rifle is used to inject targets at a distance. Made of black anodized aluminum and stainless steel, this CO2powered rifle has a telescopic sight and can fire up to 3 shots on a single gas cartridge, taking a full action to reload both the magazine and gas charge. The 1.5ml darts can be loaded with any liquid. This weapon may be used in single-shot mode only.
+
+\textit{Special:} If the target does not take any of the projectile's 1d4 in damage (wound or vitality), the dart has failed to penetrate and the liquid does not enter the target's system. A standard attack action requires one full action (in order for the character to take advantage of the weapon's increased accuracy).
+
+\oldsubsubsection*{Low-Tech Firearm Descriptions}
+
+These weapons come from \textit{First Steps} (marked FS).
+
+SG teams visiting worlds with levels of technology lower than that of present-day Earth may encounter cultures using parallel-evolved firearms. The following information is meant to provide GMs with a broad overview of the capabilities and characteristics of firearms in use on worlds with medieval, Renaissance, and industrial levels of technological development.
+
+All of the following weapon types are technically available to SGC personnel as relics or reproductions. However, SG team members are highly unlikely to receive permission to carry such weapons on missions, as modern weapons are readily available to the SGC.
+
+Ammunition requisitioned for a low-tech firearm includes separate supplies of gunpowder, projectiles, and other associated supplies sufficient to make up the specified quantity of shots, rather than coming in modern self-contained cartridges. For the sake of simplicity, characters do not need to separately requisition each component required for a shot. Specialized ammunition types are not available for the following weapons.
+
+None of the following weapons can accept firearm accessories in any mounting location,
+
+Finally, it is worth mentioning that the traits presented in Table 3.5: Low-Tech Firearms are intended to represent generic weapons of a given type, not specific historical firearms. Consequently, the GM should feel free to introduce a wide range of variations on these basic types to represent local variations of designs.
+
+\textbf{\textit{Early Medieval Firearms}}\booktag{FS}\par
+Primitive firearms are available on some worlds with early medieval technology levels. These tend to be literal
+
+``hand cannons''---man-portable weapons that are little more than scaled-down cannon designs. The wielder fires the weapon by placing a lit ``match''---a length of slow-burning fuse---inside a touch-hole at his end of the weapon, bringing it into direct contact with the loaded gunpowder, Hand cannons typically use stone balls as ammunition. Normally, a hand cannon is shared between a gunner and his assistant, with the assistant providing a second pair of hands for reloading and a strong back for carrying ammunition, Hand-cannons are muzzleloading weapons, requiring their users to manually ram powder and a projectile down the barrel.
+
+Because of their reliance on open flame, hand cannons are extremely sensitive to weather. They're useful only in clear weather or when firing from covered positions. In any kind of damp conditions, units using hand cannons are fortunate if one in ten weapons actually fires.
+
+\textit{Mechanics:} Hand cannons are purposes of proficiency. A standard attack with a hand cannon is a full action. If the character is not braced, he suffers 1d8 subdual damage and must make a Fortitude save as if this damage had been inflicted by a weapon with the takedown (TD) quality.
+
+Reloading a hand cannon requires the character---and a single assistant, if one is available---to spend a total of 20 half actions. If a character is not proficient with the weapon, he must spend a full action for each half action he would normally take to reload. The \linkfeat{Quick Reload} feat has no effect on the speed with which a character can reload a hand cannon. A character may not reload a hand cannon while prone.
+
+The error range of a hand cannon is increased by 2 in rain or snow (e.g. an error range of 1-3 becomes 1-5), and by 5 in a storm.
+
+\textbf{\textit{Late Medieval Firearms}}\booktag{FS}\par
+The first progressive development of hand cannons, matchlocks use an external mechanism to hold a length of burning fuse, rather than requiring the shooter to insert it into the weapon by hand. Matchlocks are easier to load and fire than their predecessors, but share hand cannons' vulnerability to wet conditions.
+
+\textit{Mechanics:} Matchlock pistols are considered handguns for purposes of proficiency, and matchlock muskets are considered rifles. A standard attack with a matchlock firearm is a half action.
+
+Reloading a matchlock requires the character to spend a total of 12 half actions for a large weapon and 8 fora small weapon. If the character is not proficient with the weapon, he must spend a full action for each half action he would normally take to reload. The \linkfeat{Quick Reload} feat halves the number of half actions required. A character may not reload a large matchlock while prone.
+
+The error range of a matchlock is increased by 2 in rain or snow (e.g. an error range of 1-3 becomes 1-5), and by 5 in a storm,
+
+\textbf{\textit{Renaissance Firearms}}\booktag{FS}\par
+Flintlocks eliminate most of the problems that matchlocks have regarding the need to keep a length of match burning at all times. Instead, a flintlock''s firing mechanism incorporates a clamp that holds a piece of flint. When the wielder pulls the trigger, the flint hits a striking surface, generating sparks that in turn ignite the weapon's powder charge.
+
+Flintlocks were the first firearms to feature relatively common designs holding multiple rounds of ammunition. These designs feature a separate barrel and firing mechanism for each round, or a single firing mechanism with a set of barrels that must be rotated manually before each shot.
+
+Wheellock firearms are also renaissance-level technology, which use a spinning metal wheel and striking surface to generate sparks, rather than flint and steel. They are identical to flintlocks for game purposes,
+
+\textit{Mechanics:} Flintlock pistols are considered handguns for purposes of proficiency, and flintlock muskets are considered rifles. A standard attack with a flintlock firearm is a half action. A character may not fire flintlock weapons in burst or strafe mode, regardless of class abilities, feats, or other effects that would otherwise allow him to do so.
+
+Reloading a flintlock requires the character to spend a total of 12 half actions per round for a large weapon and 8 per round for a small weapon. If the character is not proficient with the weapon, he must spend a full action for each half action he would normally take to reload. The \linkfeat{Quick Reload} feat halves the number of half actions required. A character may not reload a large flintlock while prone,
+
+The error range of a flintlock is increased by 2 in a storm (e.g. an error range of 1-2 becomes 1-4).
+
+\textbf{\textit{Industrial Firearms}}\booktag{FS}\par
+On planets with industrial age levels of technology, percussion cap firearms are state of the art, and to a trained historian are usually one of the first signs of industrialization being applied to warfare. These weapons use mercury fulminate or another impact-sensitive explosive compound to initiate the explosion of their gunpowder, rather than relying on direct flame or sparks. Percussion cap handguns are usually revolvers, with a basic configuration familiar to 21st-century Earth natives. Military rifles using percussion caps are almost always single-shot, but some heavy civilian hunting models may use double-barreled configurations.
+
+\textit{Mechanics:} Percussion cap revolvers are considered handguns for purposes of proficiency, and percussion cap rifles are considered rifles. A standard attack with a percussion cap firearm is a half action.
+
+Reloading a percussion cap firearm requires the character to spend a total of 5 half actions per round being loaded for a large weapon and 3 per round for a small weapon. If the character is not proficient with the weapon, he must spend a full action for each half action he would normally take to reload. The \linkfeat{Quick Reload} feat halves the number of half actions required (rounded down). A character may not reload a large percussion cap firearm while prone.
+
+
+\section{Firearms Ammunition}
+Firearms are requisitioned empty, and unless otherwise stated, all ammunition---including the first load---must be requisitioned separately. Magazines are free and come with ammunition requisitioned. This section describes all types of firearms ammunition commonly found in the Stargate SG-1 setting.
+
+\textbf{Categories:} Firearms ammunition is divided into two categories; bullets and shells.
+
+\begin{itemize}
+\item \phantomsection\label{weapon:Bullets}\textit{Bullets:} Bullets are used in handguns, rifles, and SMGs (and may not be used in shotguns). Unless otherwise stated, all handguns and SMGs may share bullets of the same caliber (e.g. a .45 ACP handgun and a .45 ACP SMG may swap ammunition freely). Rifle bullets are longer, and may not be used in handguns or SMGs, or vice versa.
+\item \textit{Shells:} Shells are used in shotguns (and may not be used in handguns, rifles, and SMGs).
+\end{itemize}
+\textbf{Caliber/Gauge:} As discussed under Firearms (see \hyperref[sec:Firearms]{Firearms}), each firearm is defined by its ammunition types and sizes (a handgun, rifle, or SMG's ``caliber,'' or a shotgun's ``gauge''). Once again, unless otherwise stated, no firearm may fire more than one ammunition type and size, and a firearm's caliber or gauge must be chosen when the weapon is requisitioned.
+
+\textbf{Mixing Ammunition:} Unless otherwise specified (see tracer ammunition in the next column), a character may never mix ammunition within one magazine/clip,
+
+\oldsubsubsection*{Firearms Ammunition Descriptions}
+This section contains special rules for many ammunition types. All ammunition entries are presented here and on Tables 9.12 in alphabetical order, by category.
+
+Some ammunition affects hard and soft targets differently---for more information about hard and soft targets, see \hyperref[sec:Weapon Basics]{Weapon Basics}.
+
+\oldsubsubsection*{Bullet Types}
+Unless otherwise stated, the following ammunition types may only be requisitioned for handguns, rifles, and SMGs,
+
+\itemanchor{armorpiercingap}\textbf{Armor Piercing (AP):} When a character uses a firearm loaded with armor piercing ammunition, the target's damage reduction is reduced by 2 (to a minimum of 0),
+
+\phantomsection\label{weapon:Blank}\textbf{Blank:} When a character uses a firearm loaded with blanks, he inflicts no damage unless he performs a coup de grace action (see \hyperref[cmb:coupdegracefullaction]{Coup de Grace (Full Action)}), in which case he inflicts only \textonehalf{} the weapon's standard damage (rounded down).
+
+\phantomsection\label{pg:core:337}\itemanchor{fullmetaljacketfmj}\textbf{Full Metal Jacket (FMJ):} Also known as ``military ball,'' this is the most common bullet type---unless otherwise specified, all handguns, rifles, and SMGs are assumed to be loaded with FMJ ammunition. There are no special rules for using FMJ ammunition.
+
+\phantomsection\label{weapon:Hollow Point}\textbf{Hollow Point:} The nose of a hollow point bullet features a small cavity, which mushrooms out when the round strikes a target. This rips large holes in soft, unarmored targets, but has virtually no effect on hard targets, such as body armor. When a character uses a firearm loaded with hollow point bullets, he inflicts an additional +3 damage per successful hit, but his error range is also increased by 1. A hard target suffers no damage from a firearm attack using hollow point bullets (though if the target is wearing armor, he still suffers 2 points of subdual damage due to bruising---see \hyperref[cmb:subdualdamage]{Subdual Damage}),
+
+\itemanchor{safetyslugsss}\textbf{Safety Slugs (SS):} A safety slug is a low powered bullet designed not to damage scenery, offering minimum penetration at the expense of limited damage potential. Sample scenarios in which safety slugs are useful include airplane interiors during flight and storming enemy strongholds where hostages are being held.
+
+When a character uses a firearm loaded with safety slug ammunition, he suffers a -2 gear penalty to each damage die rolled (to a minimum of 1 damage per damage die). Further, when a character uses a pistol or SMG loaded with safety slug ammunition, his error range is increased by 1 (e.g. an error range of 1 becomes 1-2). Finally, the target's damage reduction (if any) is doubled against these bullets.
+
+\phantomsection\label{weapon:Tracer (T)}\textbf{Tracer (T):} The tip of a tracer bullet is coated with phosphorus that ignites when fired, enabling the character to view where the rounds are impacting and adjust his fire accordingly,
+
+Tracer ammunition is not commonly used on its own, but mixed into a magazine of either FMJ or AP ammunition. When 1 out of every 10 bullets in a magazine containing either of these ammunition types is replaced with a tracer round, a character using a firearm loaded with the magazine gains a +2 gear bonus with his attack checks (in addition to the effects of either full metal jacket or armor piercing ammunition). Tracer bullets may not be used in conjunction with blanks, hollow point bullets, or safety slugs.
+
+Tracer bullets may only be used in rifles and SMGs.
+
+\oldsubsubsection*{Shell Types}
+Unless otherwise stated, the following ammunition types may only be requisitioned for shotguns,
+
+\phantomsection\label{weapon:Blank (Shell)}\textbf{Blank:} When a character uses a shotgun loaded with blank shells, he inflicts no damage unless he performs a coup de grace action (see \hyperref[cmb:coupdegracefullaction]{Coup de Grace (Full Action)}), in which case he inflicts only \textonehalf{} the weapon's standard damage (rounded down).
+
+\phantomsection\label{weapon:Non-Lethal}\textbf{Non-Lethal:} A non-lethal shell contains plastic or rubber pellets intended for crowd control. When a character uses a shotgun loaded with non-lethal shells, his attacks gain the takedown quality, Further, he may only inflict subdual damage. He does not suffer the standard attack check penalty for converting normal to subdual damage.
+
+\phantomsection\label{weapon:Shot}\textbf{Shot:} Shot shells are loaded with dozens of small projectiles designed to tear through soft (and preferably fleshy) targets. This is the most common shell type---unless otherwise specified, all shotguns are assumed to be loaded with shot shells. When a character uses a shotgun loaded with shot shells, the following effects apply.
+
+\begin{itemize}
+\item The character's damage values are reduced by 1d4 for each range increment the attack travels.
+\item The character may choose to attack two targets with each shot. These targets must be adjacent to one another and must both be within the character's line of sight. The character makes an attack check against each of the targets as standard, though his damage value is reduced by 1d4 against both targets (in addition to the damage reduction suffered for range). This attack option is not available when the character makes an autofire or strafe attack.
+\end{itemize}
+\phantomsection\label{weapon:Slug}\textbf{Slug:} Slugs are single projectiles (the shotgun equivalent of bullets). Commonly used for hunting, slugs are also good for use against barricades and for forced entry. When a character uses a shotgun loaded with slugs, his attacks gain the takedown quality.
+
+\section{Tactical Weapons}
+Tactical weapons are field support gear, intended to sweep clean entire sectors of enemy space---usually of everything, including personnel, vehicles, and buildings. Some tactical weapons, like the horrifying flamethrower, focus their devastating might on people rather than scenery, but this is the exception rather than the rule. Tactical weapons are the SGC's most carefully fielded resource, used only in direct conflict with clear threats to the Earth.
+
+\textbf{Categories:} Tactical weapons are divided into four categories: flamethrowers, grenade launchers, machineguns, and rocket launchers, with a fifth non-weapon section devoted to ammunition.
+
+\begin{itemize}
+\item \textit{Flamethrowers:} Flamethrowers are typically comprised of a backpack frame (into which a fuel canister is loaded) and a long nozzle with a trigger assembly. This design can inflict awesome damage on a target character or surrounding scenery, but is also quite susceptible to accidents and enemy attacks.
+\item \textit{Grenade Launchers:} Grenade launchers include two sub-categories---standalone models (which may be used on their own) and underbarrel models (which are attached to an assault rifle's underbarrel mount). Both models are difficult to aim, but cause significant devastation.
+\item \textit{Machineguns:} Machineguns are fully automatic weapons designed to provide massive amounts of firepower for a sustained period.
+\item \textit{Rocket Launchers:} Rocket launchers are man-portable, shoulder-fired weapons that direct high-power explosive rockets across remarkable distances. They have little recoil, but their large ``backblast'' area can give away an otherwise well-concealed position.
+\end{itemize}
+\textbf{Abilities:} The character's Dexterity modifier is applied to attack checks made with all tactical weapons included in this book. No ability score modifiers are applied to tactical weapon damage rolls.
+
+\textbf{Feats:} In order to properly use a tactical weapon, the character must possess the \linkfeat{Weapon Group Proficiency} (Tactical) feat; otherwise he suffers a -4 penalty with all attack checks made using the weapon.
+
+\textbf{Recoil:} Many tactical weapons possess a recoil rating, representing the chance that the weapon's ``kick'' will throw the user's aim off. When a character makes an autofire, burst, or strafe attack using any tactical weapon capable of the attack, and his Strength is lower than the weapon's recoil rating, he suffers a -1 gear penalty with his attack check. When the character holds a tactical weapon with two hands, his Strength is increased by 2 for the purposes of calculating recoil penalties.
+
+\textbf{Reloading:} Unless otherwise specified, reloading a flamethrower or machinegun requires one full action. Grenade launchers and rocket launchers must be reloaded manually (see the Reload action, \hyperref[cmb:reloadhalfaction]{Reload (Half Action)}).
+
+\oldsubsubsection*{Tactical Weapon Descriptions}
+This section contains special rules for many tactical weapons (some have no special rules beyond their table entries and the general weapon rules in \hyperref[sec:Weapon Basics]{Weapon Basics}, and therefore have no entry in this section).
+
+All tactical weapon entries are presented here and on Table 9.13: Tactical Weapons in alphabetical order, by category.
+
+\oldsubsubsection*{Flamethrowers}
+A flamethrower is a two-handed weapon, and may not be used in one hand.
+
+\textbf{Fire Modes:} Single-shot or strafe mode only (see the next column).
+
+\textbf{Accessories:} Accessories may not be attached to a flamethrower,
+
+\textbf{Special:} When a character makes an attack using a flamethrower, he gains a +1 bonus with his attack check for each previous consecutive action during which he's used the weapon to attack the same target (e.g. when a character's uses three consecutive actions to attack one target with a flamethrower, he gains a +3 bonus with his fourth consecutive attack against the same target). Also, any target successfully hit by a flamethrower may catch fire (see
+
+Unless otherwise specified, a flamethrower may only be fired in single-shot or strafe mode, and may not be used for autofire or burst actions (even if the character possesses the \linkfeat{Speed Trigger} feat or a similar ability). When a flamethrower is used to perform a cover fire or suppressive fire action (see pages \hyperref[pg:core:362]{\pageref*{pg:core:362}} and \hyperref[pg:core:365]{\pageref*{pg:core:365}}, respectively), it uses up 3 shots.
+
+This vast pyrotechnic fury doesn't come without risk, however---when an opponent scores a critical hit against a character wielding a flamethrower, he may spend two extra action dice to target a vulnerable spot on the weapon. In this case, the opponent's attack inflicts no damage unless it's a blast weapon (in which case, the character is subject to the blast damage as standard), but it causes the flamethrower to discharge. The character suffers damage as if he was hit by the Flamethrower himself and the weapon is ruined.
+
+Finally, if at any time the flamethrower's damage threshold rises to 4 (see page \hyperref[pg:core:295b]{\pageref*{pg:core:295b}}), the weapon explodes, inflicting a base damage value of 2d6, plus an additional 1d6 per shot remaining in the weapon, with a blast increment of 5 ft. (1 square).
+
+\itemanchor{lposorussia}\index{LPO-50}\textbf{LPO-50 (Russia):} This Russian torch was the standard Warsaw Pact flamethrower until very recently, and is still in use by many Warsaw Pact countries today,
+
+\itemanchor{m9a1usa}\index{M9A1}\textbf{M9A1 (USA):} Though out of service since the Geneva Convention mandate, this flamethrower is still fielded by many current and former U.S. and NATO allies.
+
+\oldsubsubsection*{Grenade Launchers}\phantomsection\label{weapon:Grenade Launchers}
+A grenade launcher is a two-handed weapon, and may not be used in one hand. Unlike other two-handed weapons, an underbarrel grenade launcher may be used in the same two hands as the rifle to which it's attached.
+
+\textbf{Fire Modes:} Single-shot mode only (see the next column).
+
+\textbf{Accessories:} Accessories may not be attached to a grenade launcher,
+
+\textbf{Special:} Grenade launchers are difficult to aim. When a character makes an attack using a grenade launcher, he suffers a -1 accuracy penalty with all attack checks made using the weapon.
+
+A grenade launcher's damage, error, threat, and blast increment values are determined by its ammunition (see \hyperref[wpn:tacammo]{Tactical Weapon Ammunition}).
+
+Grenade launchers inflict blast damage and are subject to grenade-like deviation (see \hyperref[cmb:grenadelikedeviation]{Grenade-Like Deviation}).
+
+Unless otherwise specified, a grenade launcher may only be fired in single-shot mode, and may not be used for autofire, burst, or strafe actions (even if the character possesses the \linkfeat{Speed Trigger} feat or a similar ability). A grenade launcher must be reloaded after every shot, a task requiring one half action unless the character possesses the \linkfeat{Quick Reload} feat.
+
+Finally, when a character makes an attack while carrying a rifle with an underbarrel grenade launcher, he must specify which of the two weapons he uses during each action.
+
+\itemanchor{coltm203usa}\index{Colt M203}\textbf{Colt M203 (USA):} This pump-action grenade launcher may be carried and used as a standalone model or attached to the underbarrel mount of any assault rifle.
+
+
+\itemanchor{kbpgp25}\index{KBP GP-25}\textbf{KBP GP-25:}\booktag{S1} The Russian underbarrel grenade launcher is very similar in basic function to the American M203. It fires 40mm ammunition, which is not interchangeable with American 40mm grenades. The GP-25 sacrifices range for decreased weight, and will only attach to an AK-series assault rifle or submachinegun.
+
+\oldsubsubsection*{Machineguns}
+A machinegun is a two-handed weapon, and may not be used in one hand.
+
+\textbf{Fire Modes:} Strafe mode only.
+
+\textbf{Accessories:} Accessories may be attached to all four of a machinegun's mounts---barrel, grip, rail, and underbarrel (see \hyperref[gear:accessories]{Weapon Accessories}).
+
+\itemanchor{kalashnikovpkrussia}\index{Kalashnikov PK}\textbf{Kalashnikov PK (Russia):} One of the most widely duplicated general-purpose machineguns in the world, the gas-operated, belt-fed, bipod-mounted PK design is seen in Bulgaria, China, Poland, and Romania. Made with machined and stamped parts, this weapon strikes a nice balance between durability, functionality, and portability.
+
+\index{Maremont M60E4 LMG}\textbf{Maremont M60E4 LMG (USA):} The M60E4 is a lightened and improved version of the original M60 series, which was plagued by malfunctions and poor troop reception throughout its tenure with the U.S. military.
+
+
+\itemanchor{browningm2hb}\index{Browning M2HB}\textbf{Browning M2HB:}\booktag{S1} The Browning ``Ma Deuce'' .50 caliber heavy machine gun has been in service since World War II with only minor changes to its design. This weapon is technically man-portable in the sense that it can be picked up and moved, but its design makes it impossible to use unsupported. The M2HB must be mounted on a tripod (44 pounds, included in any requisition), vehicle, or other solid structure to be fired. Unlike most machine guns, the M2HB can be fired in single-shot mode, and has seen limited use as a sniping weapon.
+
+The SGC does not typically issue M2HBs to SG teams due to these limitations, outside of specific situations where FREDs can be used in offensive roles. Typically, M2HBs are emplaced as part of the standard defenses of the gate room, the Alpha Site, and other critical fixed positions.
+
+\itemanchor{fnm249saw}\index{FN M249 SAW}\textbf{FN M249 SAW:}\booktag{S1} The Belgian-made M249 SAW (Squad Automatic Weapon) is the standard 5.56$\times$45mm light support weapon of the American military. It is normally fed from a 200-round disintegrating belt held under the weapon in either a cloth bag or a plastic case, but can accept standard M16 magazines in a pinch.
+
+\itemanchor{fnm240g}\index{FN M240G}\textbf{FN M240G:}\booktag{S1} The 7.62$\times$51mm M240 medium machine gun was introduced in the 1990s to replace the aging M60E4 in US service. It has none of its predecessor's reputation for unreliability and has been favorably received as both a vehicle-mounted weapon (in its M240B configuration) and an infantry support weapon. The M240G sees limited use in the SGC. primarily in the hands of Marine Combat Unit teams whose commanders want a heavier base of fire than that provided by the M249.
+
+\oldsubsubsection*{Rocket Launchers}
+A rocket launcher is a two-handed weapon, and may not be used in one hand.
+
+\textbf{Fire Modes:} Single-shot mode only (see below).
+
+\textbf{Accessories:} Accessories may not be attached to a rocket launcher,
+
+\textbf{Special:} Rocket launchers are difficult to aim. When a character makes an attack using a rocket launcher, he suffers a -2 accuracy penalty with all attack checks made using the weapon.
+
+A rocket launcher's damage, error, threat, and blast increment values are determined by its ammunition (see \hyperref[wpn:tacammo]{Tactical Weapon Ammunition}).
+
+Rocket launchers inflict blast damage and are subject to grenade-like deviation (see \hyperref[cmb:grenadelikedeviation]{Grenade-Like Deviation}).
+
+Unless otherwise specified, a rocket launcher may only be fired in single-shot mode, and may not be used for autofire or burst actions (even if the character possesses the \linkfeat{Speed Trigger} feat or a similar ability). A rocket launcher must be reloaded after every shot, a task requiring one half action unless the character possesses the \linkfeat{Quick Reload} feat.
+
+Finally, when fired, a rocket launcher gives off significant `backblast' (smoke and discharge from the rear of the weapon and in some cases trailing behind the rocket to its target as well), Consequently, anyone looking in the character's direction when or after he fires a rocket launcher gains a +4 circumstance bonus with \linkskill{Spot} checks made to notice the character's location. This bonus increases to +10 at night.
+
+\itemanchor{hughesstingerivantiaircraftmissilelauncherusa}\index{Hughes Stinger IV Anti-Aircraft Missile Launcher}\textbf{Hughes Stinger IV Anti-Aircraft Missile Launcher (USA):} First fielded by British SAS troops during the Falklands conflict, this laser-guided rocket system may be configured to fire rockets at ``fast-burn,'' producing high speeds for use against air targets, or at a slower burn for use against ground units. The Stinger's unique computer system operates all aspects of target acquisition and rocket launch, including in-flight control of the missile via passive IR and UV tracking. Stinger missiles have been adapted to many other weapons systems, but the original platform remains one of the strongest tactical weapons available. The Stinger IV uses a proprietary rocket that may not be used in other launchers; neither may the Stinger IV be loaded with other rocket types.
+
+
+\itemanchor{raytheonfim92stingerantiaircraftmissilelauncher}\index{Raytheon FIM-92 ``Stinger'' Anti-Aircraft Missile Launcher}\textbf{Raytheon FIM-92 ``Stinger'' Anti-Aircraft Missile Launcher (corrected):}\booktag{S1} The FIM-92 Stinger has been the standard US man-portable surface-to-air missile since 1982, when it replaced the Vietnam-era Redeye. The Stinger uses dual infrared and ultraviolet tracking to defeat countermeasures, and its Mach 2 airspeed and high-explosive warhead have been repeatedly proven in battle. The most recent variant, Stinger-RMP (Reprogrammable MicroProcessor) Block II, can accept tracking software upgrades in order to be deployed against new threats. The SGC has taken full advantage of this capability in deploying Stingers against Goa'uld death gliders, whose low combat airspeed places them fully within the Stinger's kill envelope.
+
+Despite cinematic evidence to the contrary, the Stinger is incapable of acquiring ground targets and is highly ineffective against them even if fired ``dumb'' (1--10 error range and -8 to attacks). The Stinger launcher/guidance unit itself weighs 5 pounds, and each individual rocket in its disposable launch tube (2 gear picks per rocket) weighs 23 pounds.
+
+\oldsubsubsection*{Tactical Weapon Ammunition}\phantomsection\label{wpn:tacammo}
+Tactical weapons are requisitioned empty, and unless otherwise stated, all ammunition---including the first load---must be requisitioned separately. All rules for tactical weapons ammunition are found on Table 9.14 (see above),
+
+\textbf{Categories:} Tactical ammunition is divided into three categories: fuel canisters (for flamethrowers), tactical grenades (for grenade launchers), and rockets (for rocket launchers), Machineguns are loaded with standard bullets (see Firearms Ammunition).

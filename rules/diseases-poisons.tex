@@ -1,0 +1,216 @@
+% Disease and Poison: core rulebook pages 398-399 (rules) and 440-441 (Table 11.25),
+% plus the Kandaran Fever from Living Gods.
+
+\section{Disease and Poison}\label{sec:disease-poison}\phantomsection\label{pg:core:398}
+Few tactics are as heinous as the use of poison, and few situations hit as close to home as becoming infected with a virulent disease. These rules simulate the danger inherent with contagions by striking directly at a character's abilities.
+
+\oldsubsubsection*{Delivery Methods}\phantomsection\label{dis:delivery}
+The method of delivery must be declared when the contagion is requisitioned or introduced into play. Unless specified otherwise, any disease or poison may be delivered by contact, ingestion, inhalation, or injury, as follows.
+
+\begin{itemize}
+\item \textbf{Contact:} This type of contagion is delivered when a character touches an infected object or person. To deliver it to an unwilling target, a character must succeed with a melee touch attack.
+\item \textbf{Ingestion:} This type of contagion is delivered when a character eats infected food or drinks infected water. To deliver it to an unwilling target, a character must succeed with a melee attack using a prepared syringe that reduces the target's wound points by at least 1 (after damage reduction, hardness, and other effects are applied).
+\item \textbf{Inhalation:} This type of contagion is delivered when a character breathes infected air. A character may only avoid this type of contagion by holding his breath (see \hyperref[env:holdingbreath]{Holding One's Breath}).
+\item \textbf{Injury:} This type of contagion is delivered when a character is physically hurt by an attack with an infected weapon or object. To deliver it to an unwilling target, a character must succeed with an attack using a prepared weapon that reduces the target's wound points by at least 1 (after damage reduction, hardness, and other effects are applied).
+\end{itemize}
+
+A character may deliver any type of contagion to a helpless, bound, sleeping, or unconscious target with 1 half action.
+
+\oldsubsubsection*{Contagious Diseases}\phantomsection\label{dis:contagious}
+Contagious diseases are flagged on \hyperref[tab:diseases-poisons]{Table: Diseases and Poisons}. A character is considered to be at risk of contracting a contagious disease during any 24-hour period when either of the following conditions applies, as well as for one 24-hour period following the last time either of the following conditions applies (i.e. the character is still at risk up to 24 hours after the last time he's exposed to the contagion).
+
+\begin{itemize}
+\item The character comes in physical contact with a person infected with a contact-delivered disease.
+\item The character is located within 100 ft. of a person infected with an airborne (inhalation-delivered) disease for 10 rounds or more.
+\end{itemize}
+
+At the end of any 24-hour period during which a character is at risk, he must succeed with the disease's primary save or contract the disease.
+
+Even if every infected person to whom the character is exposed recover during a 24-hour period, the character is still considered to be at risk during that period, and must still make a save at its end. Only when all at risk characters and all infected persons succeed with their saves (or die) by the end of the 24-hour period following the last at risk exposure is a contagious disease considered to be contained within that group.
+
+\oldsubsubsection*{Infection and Incubation}\phantomsection\label{dis:incubation}
+Diseases and poisons don't typically affect an infected character immediately, but rather incubate over a number of rounds, minutes, days, weeks, or even years before their effects are felt. Once a character is exposed to a disease or poison (by accident or delivery), the contagion's primary phase onset time begins ticking down, lowering by 1 at the end of each increment (e.g. at the end of each round, day, week, year, etc.). When the primary onset time runs out, the character must succeed with the listed primary phase save or suffer the listed primary phase damage or effect.
+
+Thereafter, the contagion's secondary phase onset time begins ticking down. When that onset time runs out, the character must succeed with the listed secondary phase save or suffer the listed secondary phase damage or effect.
+
+Should the character survive both of a contagion's phases, he's out of the woods and recovers.
+
+\oldsubsubsection*{Persistent Exposure}\phantomsection\label{dis:persistent}
+Under some rare circumstances---such as when locked in a gas-filled room---a character may suffer prolonged or concentrated exposure to a contagion. Under these circumstances, the GM may rule that the exposure is persistent, and that the contagion's secondary phase repeats one or more times, or even until the character somehow escapes his predicament. For an example of persistent exposure, see the gas vent trap on \hyperref[tab:traps]{Table: Traps}.
+
+\oldsubsubsection*{Healing from Disease and Poison}\phantomsection\label{dis:healing}\phantomsection\label{pg:core:399}
+Use of the \linkskill{First Aid} skill can halt a poison's advance for up to 10 rounds or a disease's advance for up to 5 onset time increments (e.g. days, weeks, or years). A critical success with the \linkskill{First Aid} skill heals a case of poison or disease.
+
+Further, the GM may rule that a character treated in a hospital gains a circumstance bonus of between +1 and +8 when making saves to avoid poison and disease effects, based on the hospital's location in the world, its resources, and the knowledge of its doctors.
+
+Finally, when a character receives the proper antidote or vaccine, he immediately recovers.
+
+Barring those options, a character must ride out the effects of a poison or disease, hoping that his save results or ability scores are high enough to withstand the contagion's onslaught.
+
+\textit{Special Note:} When a character suffers temporary ability damage from a disease or poison, the damage heals at the standard rate (1 point per ability per day), even when the character has yet to recover from the contagion.
+
+\oldsubsubsection*{Creating and Modifying Diseases}\phantomsection\label{dis:creating}
+Poisons---like much of the material in this book---are left open enough to double for off-world parallels, but diseases are often characterized by their names. We've provided a number of sample Earth diseases on \hyperref[tab:diseases-poisons]{Table: Diseases and Poisons}, any one of which might appear under a different name on another world, but an industrious GM may also use the following rules to modify these existing diseases or create his own.
+
+To create a disease, the GM simply chooses from the following options and add up the challenge rating numbers to arrive at the disease's full challenge rating.
+
+\textbf{Primary Phase Save DC:} A disease's primary save DC generally ranges from 10 to 30, as follows.
+
+\begin{coltable}{Disease Primary Save DC}{>{\raggedright\arraybackslash}X c}
+\textbf{Primary Save DC} & \textbf{CR}\\
+10--11 & 0\\
+12 & 1\\
+13--14 & 2\\
+15--16 & 3\\
+17--18 & 4\\
+19--20 & 5\\
+21--22 & 6\\
+23--24 & 7\\
+25--26 & 8\\
+27--28 & 9\\
+29--30 & 10\\
+\end{coltable}
+
+The GM may expand this range if he wishes to create truly frightening or weakened viruses.
+
+\textbf{Secondary Phase Save DC:} A disease's secondary save DC is based on its primary save DC, as follows.
+
+\begin{coltable}{Disease Secondary Save DC}{>{\raggedright\arraybackslash}X c}
+\textbf{Secondary Save DC} & \textbf{CR}\\
+Up to Primary save DC +1 & $-1$\\
+Primary save DC +2 & 0\\
+Primary save DC +3 to +4 & 1\\
+Primary save DC +5 to +6 & 2\\
+Primary save DC +7 to +8 & 3\\
+Primary save DC +9 to +10 & 4\\
+\end{coltable}
+
+An average disease possesses a secondary phase save DC equal to its primary phase save DC +2, representing its slightly increased virulence late during its incubation.
+
+\textbf{Primary Phase Damage:} A disease's challenge rating is increased by 1 for each ability past the first that's reduced by 1 when a victim fails the disease's primary phase save. No known disease reduces any one ability by more than 1 during its primary phase.
+
+Additionally, a disease's challenge rating is increased by 2 for each permanent ability decrease inflicted during its primary phase.
+
+\textbf{Secondary Phase Damage:} A disease's challenge rating is increased by 1 for each ability past the first that's reduced when a victim fails the disease's secondary phase save. Additionally, its challenge rating is increased by 1 for each half-permanent ability decrease inflicted during its primary phase, and by 2 for each fully permanent ability decrease inflicted during its primary phase (per the ** and \dag{} footnotes on \hyperref[tab:diseases-poisons]{Table: Diseases and Poisons}).
+
+Finally, a disease's challenge rating is increased according to the size of the largest single ability decrease, as follows.
+
+\begin{coltable}{Disease Highest Ability Decrease}{>{\raggedright\arraybackslash}X c}
+\textbf{Highest Ability Decrease} & \textbf{CR}\\
+1 or 1d2 & 0\\
+1d3 & 1\\
+1d4 & 2\\
+1d6 & 3\\
+2d4 or 1d8 & 4\\
+1d10 & 5\\
+2d6 or 1d12 & 6\\
+\end{coltable}
+
+\textbf{Onset Times:} Onset times are always chosen to simulate the disease's incubation period, and never affect a disease's challenge rating.
+
+\textbf{Contagious:} If the disease is contagious, its full challenge rating is increased by 1.
+
+\textbf{Additional Effects:} Additionally, if the disease features one or more unusual effects, the GM may increase or decrease its challenge rating by up to 4, accordingly (e.g. the CR of chickenpox is reduced by 1 because it cannot be contracted by the same character twice, and malaria's tendency to crop up again and again increases its CR by 2).
+
+\oldsubsubsection*{Assigning Ability Damage}\phantomsection\label{dis:abilitydamage}
+Lastly, it's important to tailor each disease's ability damage to its in-game effects, as follows.
+
+\begin{coltable}{Disease Ability Damage}{l >{\raggedright\arraybackslash}X}
+\textbf{Ability} & \textbf{Effect}\\
+Strength & Muscle damage, fatigue\\
+Dexterity & Nerve damage, lack of coordination\\
+Constitution & Cellular or genetic damage, generally poor health\\
+Intelligence & Mental disorder(s), loss of knowledge or memory\\
+Wisdom & Dementia, inability to connect memories of knowledge\\
+Charisma & Disfiguring damage, personality-affecting disorder(s)\\
+\end{coltable}
+
+%% ---------------------------------------------------------------- Table 11.25
+\clearpage
+\phantomsection\label{pg:core:440}\phantomsection\label{pg:core:441}
+{\scriptsize\setlength{\tabcolsep}{3pt}\rowcolors{3}{white}{stargateblue}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.16\linewidth}>{\centering\arraybackslash}p{0.025\linewidth}>{\raggedright\arraybackslash}p{0.085\linewidth}>{\raggedright\arraybackslash}p{0.1\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.085\linewidth}>{\raggedright\arraybackslash}p{0.1\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}}
+\caption{Diseases and Poisons}\label{tab:diseases-poisons}\\
+& & \multicolumn{3}{c}{\textbf{Primary Phase}} & \multicolumn{3}{c}{\textbf{Secondary Phase}}\\
+\textbf{Contagion} & \textbf{CR} & \textbf{Onset Time} & \textbf{Save} & \textbf{Damage/Effect} & \textbf{Onset Time} & \textbf{Save} & \textbf{Damage/Effect}\\
+\endfirsthead
+& & \multicolumn{3}{c}{\textbf{Primary Phase}} & \multicolumn{3}{c}{\textbf{Secondary Phase}}\\
+\textbf{Contagion} & \textbf{CR} & \textbf{Onset Time} & \textbf{Save} & \textbf{Damage/Effect} & \textbf{Onset Time} & \textbf{Save} & \textbf{Damage/Effect}\\
+\endhead
+\multicolumn{8}{l}{\textit{Diseases}}\\
+\subrow Infection, minor & 1 & 1d2 days & Fort~(DC~12) & 1 Con & 1d2 days & Fort~(DC~14) & 1 Con\\
+\subrow E coli & 1 & 2d6 days & Fort~(DC~12) & 1 Con & 1d6 days & Fort~(DC~14) & 1d2 Con\\
+\subrow Cold* & 2 & 1d6 days & Fort~(DC~12) & 1 Con & 1d4 days & Fort~(DC~14) & 1 Con\\
+\subrow Chickenpox*\ddag & 2 & 1d4 days & Fort~(DC~16) & 1 Cha & 1d10 days & Fort~(DC~16) & 1 Cha\\
+\subrow Infection, moderate & 3 & 1d4 days & Fort~(DC~12) & 1 Con & 1d4 days & Fort~(DC~14) & 1d4 Con\\
+\subrow Influenza (flu)* & 3 & 1d6 days & Fort~(DC~13) & 1 Con & 1d4 days & Fort~(DC~15) & 1d2 Con\\
+\subrow Pneumonia* & 4 & 1d6 days & Fort~(DC~14) & 1 Con & 1d4 days & Fort~(DC~16) & 1d3 Con\\
+\subrow Dengue fever & 4 & 2d4 days & Fort~(DC~14) & 1 Con & 1d4 days & Fort~(DC~16) & 1d4 Con\\
+\subrow Measles* & 5 & 2d10 days & Fort~(DC~14) & 1 Con, 1 Cha & 2d10 days & Fort~(DC~16) & 1d2 Con, 1d2 Cha\\
+\subrow Infection, severe & 5 & 1d4 days & Fort~(DC~14) & 1 Con & 1d4 days & Fort~(DC~16) & 1d6 Con\\
+\subrow Black Fever & 5 & 2d4 days & Fort~(DC~13) & 1 Con & 1d4 days & Fort~(DC~15) & 1d3 Con, 1d2 Cha**\\
+\subrow Typhus fever & 6 & 2d10 days & Fort~(DC~13) & 1 Con, 1 Str & 1d10 days & Fort~(DC~15) & 1d4 Con, 1d4 Str\\
+\subrow Malaria*$\Delta$ & 6 & 1d6 days & Fort~(DC~12) & 1 Con & 1d4 days & Fort~(DC~14) & 1d3 Con**\\
+\subrow Flesh-eating virus (necrotizing faciitis)* & 6 & 1d6 days & Fort~(DC~13) & 1 Con & 1d4 days & Fort~(DC~15) & 1d2 Con, 1d2 Str\dag\\
+\subrow Tetanus (lockjaw) & 7 & 1d4 days & Fort~(DC~14) & 1 Con, 1 Str & 1d4 days & Fort~(DC~16) & 1d4 Con**, 1d4 Str\\
+\subrow Hanta virus & 7 & 1d6 weeks & Fort~(DC~15) & 1 Con, 1 Str & 1d10 days & Fort~(DC~17) & 1d4 Con, 1d4 Str\\
+\subrow Marburg hemorrhagic fever* & 7 & 2d6 days & Fort~(DC~16) & 1 Con & 1d6 days & Fort~(DC~18) & 1d4 Con, 1d4 Str\\
+\subrow Yellow fever & 8 & 2d4 days & Fort~(DC~14) & 1 Con, 1 Dex & 1d4 days & Fort~(DC~16) & 1d2 Con\dag, 1d2 Dex\dag\\
+\subrow Severe Acute Respiratory Syndrome (SARS)* & 8 & 1d6 days & Fort~(DC~15) & 1 Con & 1d4 days & Fort~(DC~17) & 1d6 Con**\\
+\subrow Leprosy* & 8 & 2d4 years & Fort~(DC~14) & 1 Dex & 2d4 years & Fort~(DC~16) & 1d6 Dex, 1d6 Cha**\\
+\subrow Encephalitis/ Meningitis* & 9 & 1d6 days & Fort~(DC~14) & 1 Con & 1d6 days & Fort~(DC~16) & 1d6 Int**, 1d6 Wis**\\
+\subrow Anthrax & 9 & 1d6 days & Fort~(DC~16) & 1 Con, 1 Str & 1d4 days & Fort~(DC~18) & 1d8 Con, 1d8 Str\\
+\subrow Tuberculosis* & 10 & 1d8 days & Fort~(DC~13) & 1 Str & 1d6 days & Fort~(DC~15) & 1d2 Con\dag, 1d4 Str\dag\\
+\subrow Lupus* & 10 & 2d4 years & Fort~(DC~14) & 1 Str, 1 Cha & 2d4 years & Fort~(DC~16) & 1d4 Con**, 1d6 Str, 1 Cha\\
+\subrow Smallpox* & 10 & 2d6 days & Fort~(DC~18) & 1 Con, 1 Cha & 1d6 days & Fort~(DC~20) & 1d6 Con, 1d6 Cha\\
+\subrow Dementia & 11 & 4d6 months & Fort~(DC~14) & 1 Int, 1 Cha & 2d6 months & Fort~(DC~16) & 1d6 Int\dag, 1d4 Cha\dag\\
+\subrow Lassa fever* & 11 & 1d3 weeks & Fort~(DC~12) & 1 Str & 2d4 days & Fort~(DC~20) & 2d6 Con\\
+\subrow Cancer & 12 & 1d6+1 months & Fort~(DC~18) & 1 Con & 1d10+2 weeks & Fort~(DC~22) & 1d12 Con, 1d8 Str\\
+\subrow Bubonic plague* & 18 & 2d4 days & Fort~(DC~24) & 1 Con, 1 Str & 2d6 days & Fort~(DC~26) & 2d6 Con\dag, 2d6 Str\\
+\subrow Ebola* & 24 & 2d10 days & Fort~(DC~30) & 1 Con, 1 Str, 1 Dex & 1d10 days & Fort~(DC~32) & 2d6 Con\dag, 2d6 Str**, 2d6 Dex\\
+\subrow Kandaran Fever\booktag{LG} & --- & \multicolumn{6}{l}{Special (see \hyperref[lgr:thekandaranfever]{The Kandaran Fever})}\\
+\multicolumn{8}{l}{\textit{Basic Poisons}}\\
+\subrow Dementia poison & 6 & 2d6~rounds & Fort~(DC~12) & 1d4 Int & 2d6~rounds & Fort~(DC~12) & 1d6 Int\\
+\subrow Knockout poison & 8 & 2d6~rounds & Fort~(DC~12) & Stunned & 2d6~rounds & Fort~(DC~12) & Unconscious\\
+\subrow Lethal poison & 6 & 2d6~rounds & Fort~(DC~12) & 1d4 Con & 2d6~rounds & Fort~(DC~12) & 1d6 Con\\
+\subrow Nerve poison & 6 & 2d6~rounds & Fort~(DC~12) & 1d4 Dex & 2d6~rounds & Fort~(DC~12) & 1d6 Dex\\
+\subrow Paralytic poison & 8 & 2d6~rounds & Fort~(DC~12) & Staggered & 2d6~rounds & Fort~(DC~12) & Paralyzed\\
+\subrow Paranoia poison & 6 & 2d6~rounds & Fort~(DC~12) & 1d4 Cha & 2d6~rounds & Fort~(DC~12) & 1d6 Cha\\
+\subrow Truth serum\phantomsection\label{dis:truthserum} & 6 & Special (see below) & Fort~(DC~12) & 1d4 Wis & Special (see below) & Fort~(DC~12) & 1d6 Wis\\
+\subrow Weakening poison & 6 & 2d6~rounds & Fort~(DC~12) & 1d4 Str & 2d6~rounds & Fort~(DC~12) & 1d6 Str\\
+\multicolumn{8}{l}{\textit{Improved Poisons}}\\
+\subrow Dementia poison, improved & 12 & 1d6~rounds & Fort~(DC~16) & 1d6 Int & 1d6~rounds & Fort~(DC~16) & 1d8 Int\\
+\subrow Knockout poison, improved & 14 & 1d6~rounds & Fort~(DC~16) & Stunned & 1d6~rounds & Fort~(DC~16) & Unconscious\\
+\subrow Lethal poison, improved & 12 & 1d6~rounds & Fort~(DC~16) & 1d6 Con & 1d6~rounds & Fort~(DC~16) & 1d8 Con\\
+\subrow Nerve poison, improved & 12 & 1d6~rounds & Fort~(DC~16) & 1d6 Dex & 1d6~rounds & Fort~(DC~16) & 1d8 Dex\\
+\subrow Paralytic poison, improved & 14 & 1d6~rounds & Fort~(DC~16) & Staggered & 1d6~rounds & Fort~(DC~16) & Paralyzed\\
+\subrow Paranoia poison, improved & 12 & 1d6~rounds & Fort~(DC~16) & 1d6 Cha & 1d6~rounds & Fort~(DC~16) & 1d8 Cha\\
+\subrow Truth serum, improved & 12 & Special (see below) & Fort~(DC~16) & 1d6 Wis & Special (see below) & Fort~(DC~16) & 1d8 Wis\\
+\subrow Weakening poison, improved & 12 & 1d6~rounds & Fort~(DC~16) & 1d6 Str & 1d6~rounds & Fort~(DC~16) & 1d8 Str\\
+\multicolumn{8}{l}{\textit{Advanced Poisons}}\\
+\subrow Dementia poison, advanced & 18 & 1d4~rounds & Fort~(DC~20) & 1d8 Int & 1d4~rounds & Fort~(DC~20) & 1d10 Int\\
+\subrow Knockout poison, advanced & 20 & 1d4~rounds & Fort~(DC~20) & Stunned & 1d4~rounds & Fort~(DC~20) & Unconscious\\
+\subrow Lethal poison, advanced & 18 & 1d4~rounds & Fort~(DC~20) & 1d8 Con & 1d4~rounds & Fort~(DC~20) & 1d10 Con\\
+\subrow Nerve poison, advanced & 18 & 1d4~rounds & Fort~(DC~20) & 1d8 Dex & 1d4~rounds & Fort~(DC~20) & 1d10 Dex\\
+\subrow Paralytic poison, advanced & 20 & 1d4~rounds & Fort~(DC~20) & Staggered & 1d4~rounds & Fort~(DC~20) & Paralyzed\\
+\subrow Paranoia poison, advanced & 18 & 1d4~rounds & Fort~(DC~20) & 1d8 Cha & 1d4~rounds & Fort~(DC~20) & 1d10 Cha\\
+\subrow Truth serum, advanced & 18 & Special (see below) & Fort~(DC~20) & 1d8 Wis & Special (see below) & Fort~(DC~20) & 1d10 Wis\\
+\subrow Weakening poison, advanced & 18 & 1d4~rounds & Fort~(DC~20) & 1d8 Str & 1d4~rounds & Fort~(DC~20) & 1d10 Str\\
+\end{longtable}}
+
+{\footnotesize
+\noindent * This disease is contagious (see \hyperref[dis:contagious]{Contagious Diseases}).\\
+** One-half of this ability damage is permanent (rounded down).\\
+\dag{} All of this ability damage is permanent.\\
+\ddag{} Once a character has contracted this disease once, he may never contract it again.\\
+$\Delta$ Malaria is incredibly hard to share off permanently. Even after a character recovers from the disease, there's a non-cumulative 50\% chance that he contracts it again each time he suffers 1 or more points of Con damage thereafter. Only after avoiding re-infection three times in a row is the character completely cured.
+
+\textbf{Truth Serum:} Both onset times for this poison are 1d4 rounds + a number of rounds determined as follows.
+\begin{itemize}
+\item Basic truth serum: The character's Con score $\times$ \textonehalf{} (rounded down).
+\item Improved truth serum: The character's Con score $\times$ \sfrac{1}{3} (rounded down).
+\item Advanced truth serum: The character's Con score $\times$ \textonequarter{} (rounded down).
+\end{itemize}\par}
+
+\oldsubsubsection*{The Kandaran Fever\booktag{LG}}\phantomsection\label{lgr:thekandaranfever}
+One of a seemingly endless number of diseases designed by Nirrti, the Kandaran Fever was unleashed in the water supply of the planet of the same name, to devastating effect. The natives are immune to it, but off-world visitors may contract it by drinking the water or eating the native fruit (GM's discretion). More information can be found in \textit{Living Gods}, page 89.

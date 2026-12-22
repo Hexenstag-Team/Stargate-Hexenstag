@@ -1,0 +1,927 @@
+% Chases and Vehicle Guide, First Steps chapter four, part 1 (PDF pages 115-137).
+% Built by work/veh/build_veh.py; page 115, the tables and the Dominion sidebar were done by hand.
+
+Most official SGC missions take place off-world, where protocol severely restricts vehicle use, limiting a player character team to a handful of pre-approved models. Vehicle options during Earth-based missions initiated by team members are limited to the characters' personal vehicles, while officially sanctioned missions at home open the field quite a bit more.
+
+This section presents the bulk of the vehicles that might be required in a \textit{Stargate SG-1} game, with special attention paid to the vehicles seen on the TV show. Should the GM or players wish additional vehicle options, they are encouraged to purchase the \textit{Spycraft Soldier/Wheelman Class Guide} and other \textit{Spycraft} and \textit{Shadowforce Archer} products.
+
+The standard \textit{Spycraft} game engine leaves the details of vehicles --- their names, makes, models, etc. --- open for the players to define, instead presenting generic statistics for vehicle classes and a multitude of options to customize each. This format remains here, with only the \textit{Stargate SG-1} vehicles fleshed out in detail.
+
+A complete list of available vehicles is located on Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide at the end of this section \textit{(see Table~\ref{tab:master-vehicle-guide})}. The following sections detail special rules that apply to vehicles in general and certain vehicle categories, as well rules for choosing and improving vehicles gained through resource points, rank, personal belongings, and other means.
+
+\section{Vehicle and Ordnance Classes}
+
+The \textit{Stargate SG-1} vehicle rules draw a line between vehicles controlled and crewed by single characters and small teams (such as cars, planes, and boats) and massive spacecraft crewed by dozens, hundreds, or even thousands (such as the X-303, Asgard fleet ships, and Goa'uld pyramid ships). Vehicles are thus designated as either \textbf{galaxy class} or \textbf{planetary class}, as follows.
+
+\textbf{Planetary Class Vehicles:} These vehicles fall within the standard \textit{Stargate SG-1} size scale (ranging from Fine to Colossal), and are easily measured in dimension, scale, and mass against characters and other objects. Galaxy class weapons may not be installed on planetary class vehicles.
+
+\textbf{Galaxy Class Vehicles:} These monstrous vehicles are generally miles in length and thousands or tens of thousands of tons in weight. Their incredible mass makes them wildly resistant to conventional weapons, obstacles, and even crashes with all but another galaxy class vehicle or an object of equivalent mass and force (such as an asteroid or a planet). It also allows them to wield a class of weapons generations beyond standard vehicular options such as grenade launchers and plane-ported bombs. These weapons --- galaxy class ordnance --- are most accurate against galaxy class vehicles, though they can also be used to devastating effect against smaller vehicles and even personnel in rare circumstances. Galaxy class vehicles are measured by five new size categories above Colossal --- ``Galaxy-1'' through ``Galaxy-5'' from smallest to largest, respectively.
+
+This class division has many effects during chases and vehicular combat (see \hyperref[sec:Chases and Vehicle Combat]{Chases and Vehicle Combat}), and sharply impacts the use of vehicular ordnance. The Stargate SG-1 game system draws a sharp line between three classes of ordnance, as follows.
+
+\phantomsection\label{veh:personnelclassweapons}\textbf{Personnel Class Weapons:} These are constructed for use against people, and are described at great length in the Stargate SG-1 core rulebook. Using these weapons against vehicles tends to have lessened effect, if only because vehicles are so much tougher---and often better armored---than soft, human targets.
+
+\phantomsection\label{veh:planetaryclassweapons}\textbf{Planetary Class Weapons:} These weapons are constructed for use against planetary class vehicles and atmospheric structures. They generally pack far greater punch than their smaller cousins but are consequently much harder to use against small, fast-moving targets (like people and personal vehicles), and have less effect against unarmored opposition.
+
+\phantomsection\label{veh:galaxyclassweapons}\textbf{Galaxy Class Weapons:} These weapons are constructed for use against galaxy class vehicles, to bombard planets, and for similarly large-scale operations. They are nearly useless against personnel and planetary class vehicles---their tracking systems can scarcely make out targets that small---but they pack the significant punch required to stymie or even destroy galaxy class vehicles.
+
+Both planetary and galaxy class weapons are described in greater detail, with supporting mechanics, in the Ordnance Qualities section (see \hyperref[veh:ordnancequalities]{Ordnance Qualities}).
+
+\section{Vehicle Categories}
+The Stargate SG-1 Vehicle Guide divides transport into eight categories, based on skill use, utility, and the backdrop within which each vehicle is typically used---air vehicles, armored and heavy vehicles, cars and trucks, drones, mounts, personal vehicles, space vehicles, and water vehicles,
+
+\textit{Special Note:} Space vehicles and vehicles built and distributed by the SGC and alien cultures are unavailable without GM permission (i.e., as part of a mission profile), even as part of a character's rank package or personal belongings.
+
+\oldsubsubsection*{Air Vehicles}\phantomsection\label{veh:airvehicles}
+\phantomsection\label{veh:abilityskill}\textbf{Ability/Skill:} Dexterity/Pilot.
+
+\phantomsection\label{veh:subcategories}\textbf{Sub-Categories:} Fixed-wing air vehicles (e.g. planes), lighter-than-air vehicles (e.g. blimps), rotor-wing air vehicles (e.g. helicopters).
+
+\oldsubsubsection*{Armored and Heavy Vehicles}\phantomsection\label{veh:armoredandheavyvehicles}
+\textbf{Ability/Skill:} Dexterity/Driver.
+
+\textbf{Sub-Categories:} Railed armored and heavy vehicles (e.g. trains), tracked armored and heavy vehicles (e.g. tanks), wheeled armored and heavy vehicles (e.g. APCs).
+
+\oldsubsubsection*{Cars and Trucks}\phantomsection\label{veh:carsandtrucks}
+\textbf{Ability/Skill:} Dexterity/Driver.
+
+\textbf{Sub-Categories:} Cars, trucks.
+
+\oldsubsubsection*{Drones}\phantomsection\label{veh:drones}
+\phantomsection\label{pg:fs:115}\textbf{Ability/Skill:} Wisdom/Pilot. (for air drones), Wisdom/Driver (for ground drones), Wisdom/Pilot (for space drones), Wisdom/Boating (for water drones). Due to a drone's complex controls and the general disorientation when using a drone, its operator suffers a -5 circumstance penalty with all vehicle skill checks made using it.
+
+\textbf{Sub-Categories:} Air drones (e.g. UAVs), ground drones (e.g. MALPs), space drones (e.g. probes), water drones (e.g. fan-driven camera pods).
+
+\phantomsection\label{veh:dronecombat}\textbf{Drone Combat:} Vehicular combat tests a drone operator's ability to the limit. Operators suffer a -10 circumstance penalty with all attack checks made using a drone. This penalty is reduced by 1 for each of the following conditions that apply.
+
+\begin{itemize}
+\item The drone is equipped with an enhanced sensors suite (see \hyperref[veh:enhancedsensorssuite]{enhanced sensors suite}).
+\item The operator uses a custom interface (see \hyperref[veh:drones]{Drones}).
+\item The operator possesses 5 or more ranks in Computers or Hobby (Video Games).
+\item The operator has line of sight to the drone.
+\end{itemize}
+An operator may aim a drone-mounted weapon per the standard combat rules, but may only take the brace action by bringing the vehicle to a complete halt (including landing a flying drone or settling an aquatic drone to the bottom or against a fixed structure).
+
+\phantomsection\label{veh:dronecontrol}\textbf{Drone Control:} A drone's controls may be as simple as a hand-held remote unit (for drones used only within the operator's line of sight) to full cockpits with video monitors to provide the operator visual cues even when the drone is out of his line of sight (and to produce the illusion of being inside the drone while it's in use). Unless otherwise specified, the cost of a full cockpit control station is included in the price of each drone. Such a control station is required to benefit from an enhanced sensor suite (see \hyperref[veh:qualitydescriptions]{Quality Descriptions}).
+
+The use of a control signal also means that drones are susceptible to jamming and other forms of electronic warfare. A drone's signal power rating is listed in parentheses with its control link (CLK) quality on Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide (see Table~\ref{tab:master-vehicle-guide}). If a ground, water, rotor-wing, or lighter-than-air drone loses contact with its control station, it freezes in place. When a fixed-wing drone loses contact with its control station, it flies in a straight line at minimum speed. A drone may be equipped with the automated control system quality (ACS), providing it with rudimentary skills to carry out an assigned mission even when not under direct outside control (see \hyperref[veh:qualitydescriptions]{Quality Descriptions}). A drone may also be fitted with an automated attack system (AAS) modification (see \hyperref[veh:qualitydescriptions]{Quality Descriptions}).
+
+All drone skill and attack check modifiers are summarized on the Drone Control Modifiers Table, to the right.
+
+\begin{table}[!htbp]
+\caption{Drone Control Modifiers}\label{tab:drone-control}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c c}
+\textbf{Drone Action/Condition} & \textbf{Maneuver Checks} & \textbf{Attack Checks}\\
+Any & -5 & -10\\
+Drone Operations feat & +2 & +2\\
+Enhanced sensor suite quality & +1 & +2\\
+\hyperref[veh:droneinterfacesoftware]{Drone interface software} & +1 & +2\\
+5+ ranks in Computers or Hobby (Video Games) & +1 & +2\\
+Character has line of sight to drone & +1 & +1\\
+\end{tabularx}
+\end{table}
+
+\phantomsection\label{veh:droneinterfacesoftware}\textbf{Drone Interface Software:} A character with dedicated interface software gains a +1 gear bonus with skill checks made to control the drone and a +2 gear bonus with attack checks made using the drone. This software may be requisitioned from the SGC at a cost of 2 RP or scripted with a successful Computers check (DC 20). This program requires 2 days to script and may not be created with a computer possessing a power rating below +2.
+
+\phantomsection\label{veh:dronesensors}\textbf{Drone Sensors:} The most common use of drones is to provide intelligence through on-board cameras, video recorders, or audio equipment. The operator gains an immediate sense of what the drone ``sees'' and may use the information accordingly. In most cases, however, the operator is entirely reliant upon the drone's sensors to gather this intelligence---sensors which are rarely as acute as the human eye and ear. Consequently, all Spot, Search, and Listen checks made remotely through a drone suffer a -5 circumstance penalty. This penalty is reduced by the same conditions that reduce drone combat penalties (see \hyperref[sec:Vehicle and Ordnance Classes]{Vehicle and Ordnance Classes}). The modified penalty is applied to both the check result and the skill's check cap (see page \hyperref[pg:core:307]{\pageref*{pg:core:307}}).
+
+\phantomsection\label{veh:lineofsight}\textbf{Line of Sight:} The difficulty inherent in controlling a drone can be offset by specialized training and line of sight. The Drone Operations feat grants a +2 gear bonus with standard drone vehicle skill and attack checks (see \hyperref[veh:modificationdescriptions]{Modification Descriptions}). Without this feat, an operator possessing line of sight to a drone he's operating gains a +1 gear bonus with standard drone vehicle skill and attack checks. These gear bonuses do not stack, so a character possessing the Drone Operations feat gains no further benefit from having line of sight to the drone he controls.
+
+\oldsubsubsection*{Mounts}\phantomsection\label{veh:mounts}
+\textbf{Ability/Skill:} Charisma/Handle Animal.
+
+\textbf{Sub-Categories:} None.
+
+\phantomsection\label{veh:animaldrawnvehicles}\textbf{Animal-Drawn Vehicles:} Many vehicles, such as wagons, are drawn by animals. These vehicles possess the animal-drawn vehicle (ADV) quality that defines the number of animals required for the vehicle to operate at peak speeds (see \hyperref[veh:qualitydescriptions]{Quality Descriptions}).
+
+Each successful attack against an animal-drawn vehicle is assumed to hit the drawn vehicle (where the driver is located), rather than the animals pulling it, though a character may target an animal on a vehicle team by accepting a -2 circumstance penalty with their attack check.
+
+When 1 animal within a multi-animal team is killed, the vehicle must stop moving unless someone releases the dead animal from the team chain. This requires a successful Escape Artist check (DC 15), as well as proximity to the chain (i.e. for the character to be riding one of the other animals or be at the very front of the vehicle, as determined by the situation and the GM).
+
+Finally, the listed speed and MPH for animal-drawn vehicles assumes a full team. When a vehicle is drawn by a larger or smaller team, its speed and MPH are modified as shown on the Animal-Drawn Vehicle Speeds table, below,
+
+\begin{table}[!htbp]
+\caption{Animal-Drawn Vehicle Speeds}\label{tab:animal-drawn-speeds}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c c}
+\textbf{Team Size} & \textbf{Speed} & \textbf{MPH}\\
+Half-team to Team -1* & -10 ft. & -1/2\\
+Team -1 & -5 ft. & -1/2\\
+Team +1 & +5 ft. & +1/2\\
+Team +1 to double team & +10 ft. & +1/2\\
+\end{tabularx}
+\par\smallskip\footnotesize * Animal drawn vehicles may not be pulled by less than half a full team or more than twice a full team.
+\end{table}
+
+\phantomsection\label{veh:mountcombat}\textbf{Mount Combat:} When a rider's mount is not engaged in another activity (such as a chase or a ``vehicular'' combat), he may direct it to make an attack against any target within its reach. If the rider also makes one or more attacks during the same round, he must make a successful Handle Animal check (DC 10) to convince the mount to attack as well. This check is required even if both the rider and the mount attack the same target.
+
+\phantomsection\label{veh:mountdamage}\textbf{Mount Damage:} Mounts suffer damage and damage conditions as characters. Healing a mount also follows the standard character rules, though a character gains a +2 synergy bonus with First Aid checks made to heal an animal when he possesses 5 or more ranks in the Handle Animal skill. Statistics for an average specimen of each mount type are included in the ``vehicle'' descriptions section (see \hyperref[sec:Vehicle Descriptions]{Vehicle Descriptions}).
+
+\phantomsection\label{veh:qualitiesmodificationsandordnance}\textbf{Qualities, Modifications, and Ordnance:} These options may not be installed on a mount. A mount may only benefit from the options listed in its Master Vehicle Guide table entry.
+
+\oldsubsubsection*{Personal Vehicles}\phantomsection\label{veh:personalvehicles}
+\textbf{Ability/Skill:} Dexterity/Balance.
+
+\textbf{Sub-Categories:} Personal air vehicles (e.g. hang gliders), personal ground vehicles (e.g. motorcycles), personal space vehicles (e.g. space sleds), personal water vehicles (e.g. jet-skis).
+
+\oldsubsubsection*{Space Vehicles}\phantomsection\label{veh:spacevehicles}
+\textbf{Ability/Skill:} Dexterity/Pilot.
+
+\textbf{Sub-Categories:} Galaxy class vehicles (e.g. Goa'uld pyramid ships), planetary class space vehicles (e.g. death gliders).
+
+\oldsubsubsection*{Water Vehicles}\phantomsection\label{veh:watervehicles}
+\textbf{Ability/Skill:} Dexterity/Boating.
+
+\textbf{Sub-Categories:} Surface water vehicles (e.g.
+
+destroyers), submersible water vehicles (e.g. submarines).
+
+\section{Vehicle Qualities}
+Many vehicles share one or more special mechanical distinctions, or qualities, inherent in their design, construction, or operation. These qualities provide special rules for the use or effects of that vehicle. Further, some qualities represent improvements over a typical vehicle of the same type.
+
+\phantomsection\label{veh:requirements}\textbf{Requirements:} Each quality fills a number of vehicle option slots. When a quality requires more options slots than are currently free on the vehicle, it may not be installed. Further, each quality may only be installed on a vehicle of the listed minimum size.
+
+\textit{Cost:} During the Gearing Up phase only, a character may use resource points to add qualities to vehicle he already possesses, or one that he's just requisitioned (including a vehicle gained from rank and as part of the character's personal belongings). The cost of each quality is included in its description and on Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide (see Table~\ref{tab:master-vehicle-guide}). Qualities with a cost of ``N/A'' are unavailable for individual purchase and are only allowed on vehicles that already possess them, as shown on Table~\ref{tab:master-vehicle-guide}.
+
+Vehicle qualities may never be installed in the field.
+
+When a character adds a second or later quality to the same vehicle, the new weapon's RP cost is increased by +2 per previous quality already installed in the same vehicle,
+
+\textit{Example:} Lt. Wilson installs a third quality into the same vehicle. The new quality's RP cost is 4 higher than its listed cost.
+
+The cost of each installed quality---including the multiple quality cost---is added to the vehicle's total RP cost. If a character pays this cost with his custom ride resource points, the SGC replaces the vehicle with all successfully installed qualities when it's lost or destroyed. If the cost is paid from the character's operation gear budget, the SGC does not replace the vehicle. =
+
+\phantomsection\label{veh:codes}\textbf{Codes:} Each vehicle quality is identified on the Master Vehicle Guide Table with a three-letter code.
+
+\textit{Special Note:} The benefits of any quality flagged with an asterisk are lost unless the vehicle's pilot possesses at least 1 rank in the vehicle's pertinent control skill.
+
+\oldsubsubsection*{Quality Descriptions}\phantomsection\label{veh:qualitydescriptions}
+\phantomsection\label{veh:airlock}\textbf{Air Lock (AIR):} A vehicle with this quality is equipped with an air lock, allowing characters to enter and leave the vehicle in hostile environments---such as space, underwater, or a cloud of poison gas---without endangering those inside. The air lock's door and wall hardness, wound points, and Break DC are equal to that of the vehicle's hull. The room can equalize with the environment within or outside the vehicle over the course of 2 rounds per 5-ft. square of air lock floor space. The air lock's floor space must be determined when the vehicle is requisitioned (to a maximum of 6 squares or \textonehalf{} the vehicle's available option slots, whichever is lower). Each square of air lock floor space takes up 2 available option slots. \textit{Cost:} 1 RP per square of air lock floor space.
+
+\phantomsection\label{veh:airrefueling}\textbf{Air Refueling* (ARF):} This quality may only be installed on an air or space vehicle. A vehicle with this quality is equipped with a standard mid-air refueling tank and may take on fuel while in flight from an appropriately equipped airborne refueler. Given steady refueling, this aircraft can remain aloft indefinitely (or until a critical failure or other condition forces it to land). \textit{Cost:} 2 RP.
+
+\phantomsection\label{veh:animaldrawnvehicle}\textbf{Animal-Drawn Vehicle* (ADV):} This quality may only be installed on a ground vehicle. A vehicle with this quality is drawn by one or more animals, such as work horses (see \hyperref[sec:Chases and Vehicle Combat]{Chases and Vehicle Combat}). The vehicle's listed speed and MPH values assume a full team of animals listed in parentheses with this quality. When a larger or smaller team draws the vehicle, its speed and MPH are modified as shown on Table~\ref{tab:animal-drawn-speeds}: Animal-Drawn Vehicle Speeds (see \hyperref[veh:mounts]{Mounts}). Animal-drawn vehicles may not be pulled by less than a half team or more than a double team. \textit{Cost:} N/A.
+
+\phantomsection\label{veh:automatedattacksystem}\textbf{Automated Attack System (AAS):} A vehicular weapon is assumed to be manually operated from a seat, gyrosphere, or harness at the weapon's location. When a manually operated weapon is fired, the character's initiative and attack bonuses---and other combat values---are used to determine whether the attack hits.
+
+A weapon installed on a vehicle with this quality, however, may be operated by an automated targeting system. This system has two settings: ``manual'' (when all the vehicle's weapons operate as described above) and ``alert'' (when the system actively scans the vehicle's surroundings within a set range, attacking opponents who venture within the scanned zone using its own initiative and attack bonus).
+
+When this system is set to ``alert,'' the character must designate a range out to which the system watches for enemies (to a maximum of 5,000 feet), and identify which of the vehicles' weapons are ``on alert.'' The system may thereafter be left alone for up to 1 month without requiring more power (in the form of two rechargeable batteries the characters receive with the system, and which the team is assumed to be continually recharging unless the GM or circumstances determine otherwise).
+
+\begin{sidebox}{Electronic Interference}
+Any vehicle that is guided by sensors---mainly those with the non-visual sensors quality (see \hyperref[veh:qualitydescriptions]{Quality Descriptions})---may be misled using electronic interference. This is treated as an attack action with the following characteristics:
+
+\textbf{Sensor Suppression (Full Action)}
+
+Using gear or vehicular options capable of electronic interference, you may attempt to confuse a vehicle's sensors. Make an Electronics check, adding the pertinent power rating of your gear or any bonus in your vehicular option description. This check is opposed by an Electronics check generated by whomever is. in charge of the target vehicle's electronics gear, who adds the sensor rating listed after his vehicle's Non-Visual Sensors quality on Table~\ref{tab:master-vehicle-guide}. If the target vehicle is automated or otherwise unmanned, simply roll 1d20, adding the target's sensor rating (if any) and automated attack and initiative bonus (if any). If the check succeeds, the target vehicle's driver suffers a penalty to all vehicle-based skill checks (including maneuver checks) equal to the difference between the opposed Electronics checks (to a maximum of -4). With a critical success, this penalty is doubled. If the check fails, the electronic interference has no effect (though you may try again during your next action). With a critical failure, you may not retry sensor suppression unless you either choose a new target or use a piece of gear with a higher bonus to retry against the same target.
+
+\end{sidebox}
+When an enemy comes within the designated range, the GM or one of the players rolls 1d20 and adds the system's base +2 initiative bonus to determine when it attacks. Each round that an enemy target is within the specified range on the system's initiative count, the system makes as many standard attacks against that target as possible with each weapon that's on alert. If more than one target is within range, the system fires upon the closest until it's killed or destroyed, then moves on to the next nearest threat. For each attack, the GM or one of the players rolls 1d20 and adds the system's base +2 attack check bonus, comparing the result to the target's Defense as usual. This process continues until there are no enemies left within range, the vehicles' weapons run out of ammunition, or the system runs out of power.
+
+Switching between manual control and alert requires 1 full action. A character may operate a vehicular weapon set to manual while an automated system is engaging enemy targets with any number of other vehicular weapons set to alert, using their own initiative and attack check bonuses as usual. Only one automated system may be installed on any single vehicle at any given time.
+
+\textit{Cost:} 2 RP, + 1 RP per additional +1 bonus to both the system's initiative and attack checks (to a maximum check bonus equal to the highest character level of any one character on the team),
+
+\phantomsection\label{veh:automatedcontrolsystem}\textbf{Automated Control System* (ACS):} A vehicle with this quality possesses a control system capable of basic maneuvers and some decision-making ability. providing a base +1 gear bonus with all maneuver checks made when set to ``auto-pilot.'' A character may not combine his vehicle skill bonus with this gear bonus. \textit{Cost:} 2 RP, +1 RP per additional +1 gear bonus (to a maximum gear bonus of +4).
+
+\phantomsection\label{veh:chaff}\textbf{Chaff (CHF):} A vehicle with this quality possesses sensors that watch for radar-guided attacks, scattering packets of metallic foil upon activation to create an enormous target for the radar to track instead. This grants the vehicle a base +2 gear bonus to Defense against attacks made with a weapon possessing the radar-guided (RA) quality (see \hyperref[veh:ordnancedescriptions]{Ordnance Descriptions}). \textit{Cost:} 1 RP, +1 RP per additional +1 gear bonus (to a maximum gear bonus of +6).
+
+\phantomsection\label{pg:fs:118}\phantomsection\label{veh:controllink}\textbf{Control Link* (CLK):} A vehicle with this quality is fitted for remote operation as a drone. It possesses a base +1 control signal power rating that counters attempts to interrupt its operation via electronic interference (see page \hyperref[pg:core:298]{\pageref*{pg:core:298}}, and the sidebar to the left). \textit{Cost:} 3 RP, +1 RP per additional +1 power rating (max. +4).
+
+\phantomsection\label{veh:decoys}\textbf{Decoys (DEC):} A vehicle with this quality possesses sensors that watch for infrared-guided attacks, launching small drones upon activation to mimic the vehicle's thermal signature. This grants the vehicle a base +2 gear bonus to Defense against attacks made with a weapon possessing the infrared-guided (1G) quality (see \hyperref[veh:ordnancequalities]{Ordnance Qualities}).
+
+\textit{Cost:} 1 RP, +1 RP per additional +1 gear bonus (to a maximum gear bonus of +6).
+
+\phantomsection\label{veh:enclosedengineblock}\textbf{Enclosed Engine Block (EEB):} A vehicle with this quality features an engine that's remotely positioned or surrounded by reinforced metal, making it difficult to damage. The vehicle therefore ignores the first critical hit scored against its engine during each session. \textit{Cost:} 2 RP.
+
+\phantomsection\label{veh:enhancedsensorssuite}\textbf{Enhanced Sensors Suite* (ESS):} A vehicle with this quality features numerous cameras and sensors to help maintain the best possible sense of the vehicle's surroundings when the pilot remotely controls the vehicle. This grants a base +2 gear bonus with maneuver checks made by remote. \textit{Cost:} 1 RP, +1 per additioral +1 gear bonus (to a maximum gear bonus of +4).
+
+\phantomsection\label{pg:fs:119}\phantomsection\label{veh:escapepod}\textbf{Escape Pod (ESP):} A vehicle with this quality features one ejection seat or escape pod that automatically jettisons when the vehicle's wound points are reduced to 0 or less, thereafter drifting to earth using the statistics for a jettisoned escape pod personal air vehicle (see Table~\ref{tab:master-vehicle-guide}). The seat's occupant must be declared at the start of any vehicular scene, and may at the time of activation override the jettison sequence as a free action if he wishes. \textit{Cost:} 1 RP, +1 RP per additional ejection pod (max, equal to vehicle's total occupancy).
+
+\phantomsection\label{veh:exotic}\textbf{Exotic (EXO):} A vehicle with this quality is unusual, either due to its unique controls or peculiar abilities, and a pilot suffers a -4 penalty with all maneuver checks made while operating it. This penalty is reduced by 1 for each week during which the character operates the vehicle for 20 hours or more. \textit{Cost:} N/A.
+
+\phantomsection\label{veh:explosive}\textbf{Explosive (EXP):} A vehicle with this quality tends to explode when badly damaged---commonly as a backdrop to fleeing characters. When this vehicle's wound points are reduced to 0 or less, the GM may spend 2 action dice to cause the vehicle to explode, inflicting blast damage as if a self-destruct modification was activated (see \hyperref[veh:modificationdescriptions]{Modification Descriptions}). \textit{Cost:} N/A,
+
+\phantomsection\label{veh:extraoptions}\textbf{Extra Options (EOP):} This quality may only be installed on a vehicle of Small size or larger. A vehicle with this quality can host more qualities, modifications, and weapons than others of its type. Common with military vehicles, this quality increases a vehicle's available option slots by 2. \textit{Cost:} 1 RP, +1 per additional +1 option slot (for each upgrade, the vehicle must be 1 size category larger as well---i.e. Large for +3 option slots or Huge for +4 option slots).
+
+\phantomsection\label{veh:flares}\textbf{Flares (FLR):} A vehicle with this quality possesses sensors that watch for heat-seeking attacks, ejecting high-temperature flares upon activation to create a hotter target than the vehicle's engines. This grants the vehicle a base +2 gear bonus to Defense against attacks made with a weapon possessing the heat-seeking (HS) quality (see \hyperref[veh:ordnancequalities]{Ordnance Qualities}). \textit{Cost:} 1 RP, +1 RP per additional +1 gear bonus (to a maximum gear bonus of +6).
+
+\phantomsection\label{veh:flybywirecontrols}\textbf{Fly by Wire Controls* (FBW):} A vehicle with this quality possesses a system that creates redundancy in the vehicle's control systems, mitigating the chance of crippling damage to the vehicle's controls: The vehicle ignores the first critical hit scored against its guidance, steering, or bridge during each session. \textit{Cost:} 3 RP.
+
+\phantomsection\label{veh:heavyarmor}\textbf{Heavy Armor (HVA):} A vehicle with this quality is designed for combat and makes the best use of its armor. When an opponent scores a threat when attacking this vehicle, the opponent must spend 1 extra action die to activate the critical hit. \textit{Cost:} 2 RP.
+
+\begin{sidebox}{Improvement Packages}
+During the Gearing Up phase only, a character may opt to requisition multiple vehicle improvements at the same time, gaining a discount with all of them. Whena character chooses to add'5 or more qualities, modifications, and weapons to a vehicle during the Gearing Up phase, the combined cost of all the improvements is reduced to \textonehalf{} standard (rounded up).
+
+\textit{Example:} Lt. Wilson requisitions a truck for use during a mission on Earth. During the Gearing Up phase, he chooses to improve the vehicle with the rugged quality (2 RP), a five-point harness modification (3 RP), a 7.62mm vehicular machinegun (1 RP), a light vehicular flamethrower (4 RP), and the linked ordnance modification (2 RP). Typically, these improvements would cost a total of 12 RP above and beyond the vehicle's cost, but because there are five of them, Lt. Wilson's actual cost is only 6 RP.
+
+As shown in this example, it's the actual number of improvements, not the number of RP spent, that triggers this discount.
+
+\textit{Special Note:} A vehicular weapon enhanced with any number of ordnance qualities is still considered only 1 improvement for the purposes of gaining this discount. When a weapon is included in an improvement package, however, both its cost and the costs of all added ordnance qualities are reduced as above.
+
+\textit{Example:} Lt. Wilson improves a ship with a 7.62mm vehicular machinegun (1 RP), and two light heat seeking guided missile launchers (3 RP each), each possessing the dependable quality (2 RP each). He does not benefit from the improvement package discount, as these items only count as 4 improvements and he needs 5 to trigger the discount.
+
+\end{sidebox}
+\phantomsection\label{veh:hyperspacedrive}\textbf{Hyperspace Drive (HYP):} A vehicle with this quality is capable of interstellar travel. \textit{Cost:} N/A.
+
+\phantomsection\label{veh:jammingcountermeasures}\textbf{Jamming Counter-Measures (JCM):} A vehicle with this quality possesses sensors that watch for optically-guided attacks (also known as TV-guided attacks), sending powerful pulses at the incoming threat to scramble and confuse its guidance system. This grants the vehicle a base +2 gear bonus to Defense against attacks made with a weapon possessing the TV-guided (TV) quality (see \hyperref[veh:ordnancedescriptions]{Ordnance Descriptions}). \textit{Cost:} 1 RP, +1 RP per additional +1 gear bonus (to a maximum gear bonus of +6).
+
+\phantomsection\label{veh:lifesupport}\textbf{Life Support (LSP):} A vehicle with this quality is sealed against the outside environment and atmosphere---including water---and features air reserves and food stocks capable of sustaining its full occupancy with a sealed environment for 60 days. \textit{Cost:} 1 RP, +1 per additional 60 days (max. 360 for water vehicles, no max. for space vehicles).
+
+\phantomsection\label{veh:livingquarters}\textbf{Living Quarters (LVQ):} A vehicle with this quality is equipped with sufficient beds, restrooms, and basic living necessities to house its full occupancy. \textit{Cost:} 1 RP.
+
+\phantomsection\label{veh:maintenancefriendly}\textbf{Maintenance Friendly* (MTF):} A vehicle with this quality features readily accessible and particularly easy to repair components, reducing the required time for each Mechanics check made to repair the vehicle to \textonehalf{} standard (rounded down). \textit{Cost:} N/A.
+
+\phantomsection\label{veh:nonvisualsensors}\textbf{Non-Visual Sensors (NVS):} A vehicle with this quality features no windows and must rely upon its sensors to navigate. These sensors possess a base +2 signal power rating that counters attempts to jam or mislead them via electronic interference (see page \hyperref[pg:core:298]{\pageref*{pg:core:298}}, and page \hyperref[pg:fs:118]{\pageref*{pg:fs:118}}). \textit{Cost:} N/A, +1 RP per additional +2 power rating (max. +10).
+
+\phantomsection\label{veh:offroad}\textbf{Off Road* (ORD):} This quality may only be installed on a ground vehicle. A vehicle with this quality is well prepared for the challenges of off-road driving, limiting the negative impact of many surface conditions (see \hyperref[chs:surface]{Surface}). \textit{Cost:} N/A.
+
+\phantomsection\label{pg:fs:120}\phantomsection\label{veh:opentop}\textbf{Open Top* (OPT):} A vehicle with this quality leaves the pilot exposed to enemies, allowing them to target him or his passengers instead of the vehicle. When attacked, the driver and any passenger benefits from the listed cover Defense bonus. The pilot must possess at least 1 rank with the appropriate vehicle skill in order to provide this cover Defense bonus to he and his passengers---his opponents' option to target the vehicle's occupants applies regardless. \textit{Cost:} N/A.
+
+\phantomsection\label{veh:opticalcloakingdevice}\textbf{Optical Cloaking Device (OCD):} A vehicle with this quality may be rendered near invisible to the naked eye. As a full action, the pilot may trigger this device, granting the vehicle the benefits of total concealment from outside view (ace the \hyperref[sec:Attacking]{Stargate SG-1 core rulebook, page 368}). \textit{Cost:} N/A,
+
+\phantomsection\label{veh:proximitysensors}\textbf{Proximity Sensors (PRS):} This quality may only be installed on a space vehicle. A space vehicle with this quality features sensors capable of detecting the presence of other vehicles. When a character is stationed at the sensor, he may make a Search check once per hour, adding the sensor's base signal power rating of +2 to his result; otherwise, the GM rolls 1d20 once per hour and adds the sensor's base signal power rating.
+
+When any vehicle approaches within 100,000 ft., its pilot must make a Hide check opposed by the current proximity sensor result. If the approaching vehicle possesses the sensor cloaking quality, its pilot gains a +6 gear bonus with this Hide check (see right).
+
+If the proximity sensor's result is higher, it notices the approaching vehicle and alerts its operator, or sounds an alert within the ship otherwise.
+
+\textit{Cost:} 4 RP, +2 RP per additional 100,000 ft. range and +2 signal power rating (to a maximum range of 500,000 ft. and a maximum signal power rating of +10).
+
+\phantomsection\label{veh:reactivearmor}\textbf{Reactive Armor (RAR):} A vehicle with this quality is protected by advanced hull plating. When an opponent scores a threat when attacking this vehicle, the opponent must spend 1 extra action die to activate the critical hit.
+
+/ with a weapon possessing the armor-piercing (AP) quality Further, any successful attack against the vehicle made loses the benefits of that quality. Finally, any successful attack against the vehicle made with a weapon possessing the armor-defeating (AD) quality benefits from the armorpiercing (AP) quality instead. \textit{Cost:} 4 RP.
+
+\phantomsection\label{veh:refueler}\textbf{Refueler* (RFL):} This quality may only be installed on an air or space vehicle. A vehicle with this quality is equipped to aerially refuel other aircraft possessing the air refueling (ARF) quality (see \hyperref[veh:qualitydescriptions]{Quality Descriptions}). \textit{Cost:} 2 RP.
+
+\phantomsection\label{veh:repairteams}\textbf{Repair Teams (RPT):} A vehicle with this quality houses one or more repair teams who respond to emergency damage and restore lost wound points. The first time the vehicle suffers damage during each scene only, the pilot may choose to either reduce the damage suffered by 5 per repair team. Also, at the end of each scene, the vehicle's wound point damage is reduced by 5 per repair team. No skill checks are required to conduct any of these repairs. \textit{Cost:} 1 RP per repair team (to a maximum number of teams equal to 1/5 the vehicle's occupancy).
+
+\phantomsection\label{veh:rugged}\textbf{Rugged (RGD):} A vehicle with this quality is especially tough, possessing 2 additional points of hardness. \textit{Cost:} 2 RP, +1 RP per additional 1 point of hardness (max. 4).
+
+\phantomsection\label{veh:sensorcloakingdevice}\textbf{Sensor Cloaking Device (SCD):} A vehicle with this quality may be rendered near invisible to space vehicle sensors. As a full action, the pilot may trigger this device, granting the vehicle a +6 gear bonus with Hide checks opposing Search checks prompted by proximity sensors (see left). \textit{Cost:} N/A.
+
+\phantomsection\label{veh:shields}\textbf{Shields (SLD):} This quality may only be installed on a space vehicle. A vehicle with this quality is protected against damage by an exterior shield that grants it 25 vitality points. This vitality operates in all ways like a character's vitality, absorbing all damage not inflicted with a critical hit or another effect that applies the damage directly to the vehicle's wounds. When a vehicle's shield vitality is exhausted, all damage applies directly to the vehicle's wounds as standard. A vehicle's shield vitality recharges at the rate of 1 vitality per round during combat, or 2 vitality per round when the vehicle is idle. \textit{Cost:} 2 RP, +1 RP per additional 25 vitality (max. equal to 4 of the ship's total wound points, rounded up).
+
+\phantomsection\label{veh:snowready}\textbf{Snow Ready (SRD):} This quality may only be installed on a ground vehicle. A vehicle with this quality features spiked treads or other devices to produce traction on snow and ice, greatly limiting the negative impact of many surface conditions (see \hyperref[chs:surface]{Surface}). \textit{Cost:} 1 RP.
+
+\phantomsection\label{veh:stealthdesign}\textbf{Stealth Design (SDS):} A vehicle with this quality possesses sensors that watch for sonar-guided attacks, baffling them with diversionary audio data or simply silencing the vehicle altogether. This grants the vehicle a base +2 gear bonus to Defense against attacks made with a weapon possessing the sonar-guided (SN) quality (see \hyperref[veh:ordnancedescriptions]{Ordnance Descriptions}). \textit{Cost:} 1 RP, +1 RP per additional +1 gear bonus (to a maximum gear bonus of +6).
+
+\phantomsection\label{veh:stealthtechnology}\textbf{Stealth Technology* (STC):} A vehicle with this quality uses a combination of radar-absorbent, sonar-absorbent, and transparent materials to ``cloak'' its electronic signature. This grants the vehicle's pilot a +2 gear bonus with Hide checks made to keep the vehicle from being noticed by radar and sonar. \textit{Cost:} 1 RP, +1 RP per additional +2 gear bonus (to a maximum gear bonus of +8).
+
+\phantomsection\label{veh:thermalprotectionsystem}\textbf{Thermal Protection System (TPS):} This quality may only be installed on a space vehicle. A vehicle with this quality grantsa +10 gear bonus to Pilot checks made during atmospheric re-entry (see \hyperref[env:atmosphericentry]{Atmospheric Entry}). \textit{Cost:} 2 RP.
+
+\phantomsection\label{veh:tracked}\textbf{Tracked (TRK):} This quality may only be installed on a ground vehicle. A vehicle with this quality moves upon a set of tank treads, greatly limiting the negative impact of many surface conditions (see \hyperref[chs:surface]{Surface}). \textit{Cost:} N/A.
+
+\phantomsection\label{veh:vehiclebay}\textbf{Vehicle Bay (VBY):} A vehicle with this quality may store, maintain, and launch up to a number of smaller craft determined by the vehicle's size, as shown on Table~\ref{tab:vehicle-bays}: Vehicle Bays (see below). These stored vehicles must be requisitioned separately. \textit{Cost:} 4 RP.
+
+\begin{table}[!htbp]
+\caption{Vehicle Bays}\label{tab:vehicle-bays}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{l >{\raggedright\arraybackslash}X}
+\textbf{Vehicle Size} & \textbf{Bay Capacity*}\\
+Colossal & Up to 8 Large or 16 Medium vehicles\\
+Galaxy-1 & Up to 8 Huge, 16 Large, or 32 Medium vehicles\\
+Galaxy-2 & Up to 4 Gargantuan, 12 Huge, 40 Large, or 80 Medium vehicles\\
+Galaxy-3 & Up to 8 Gargantuan, 16 Huge, 32 Huge, 64 Large, or 128 Medium vehicles\\
+Galaxy-4 & Up to 4 Colossal, 12 Gargantuan, 24 Huge, 96 Large, or 192 Medium vehicles\\
+Galaxy-5 & Up to 8 Colossal, 16 Gargantuan, 32 Huge, 64 Huge, 128 Large, or 256 Medium vehicles\\
+\end{tabularx}
+\par\smallskip\footnotesize * These vehicles may be stored in more than one physical bay, but the capacity remains the same for all combined bays on board the vehicle. All vehicle bay critical hits affect this total, rather than individual bays (though for flavor purposes, the GM may describe otherwise).
+\end{table}
+
+\phantomsection\label{veh:verticaltakeoffandlanding}\textbf{Vertical Take-Off and Landing* (VTL):} This quality may only be installed on an air or space vehicle. A vehicle with this quality may hover in place and even back up, sideslip, climb, or descend without forward movement. It may also take off and land vertically, like a helicopter. \textit{Cost:} 2 RP.
+
+\phantomsection\label{veh:waldos}\textbf{Waldos* (WAL):} A vehicle with this quality is fitted with robotic arms, allowing the operator to manipulate objects adjacent to the vehicle with a Strength score determined by the vehicle's size, as follows.
+
+\begin{table}[!htbp]
+\phantomsection\label{tab:waldo-strength}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c}
+\textbf{Vehicle Size} & \textbf{Waldo Strength}\\
+Fine & 4\\
+Diminutive & 8\\
+Tiny & 10\\
+Small & 11\\
+Medium & 12\\
+Large & 13\\
+Huge & 14\\
+Gargantuan & 16\\
+Colossal & 20\\
+\end{tabularx}
+\end{table}
+
+\phantomsection\label{pg:fs:121}The operator may use the robotic arms to use the following skills: Climb, Craft, Escape Artist, First Aid, Mechanics, and Open Lock. The operator's Dexterity is used for all Dex-based skill checks made using the robotic arms, which are also subject to the standard penalties applied to drone vehicle skill checks (see \hyperref[sec:Vehicle and Ordnance Classes]{Vehicle and Ordnance Classes}). \textit{Cost:} 3 RP.
+
+\section{Masterwork Modifications}
+Beyond the qualities a vehicle may possess by virtue of its design, a vehicle may be augmented with various stock upgrades and custom enhancement packages, allowing it to excel beyond the limits of the model's standard performance. Unlike qualities, masterwork modifications need not be chosen when the vehicle is requisitioned, nor must they be installed by SGC personnel---they may be installed in the field, by the characters (see \linkskill{Mechanics}).
+
+\textbf{Requirements:} Each modification fills a number of vehicle option slots. When a modification requires more options slots than are currently free on the vehicle, it may not be installed. Further, each modification may only be installed on a vehicle of the listed minimum size.
+
+\textit{Cost:} During the Gearing Up phase, a character may use resource points to add masterwork modifications to vehicle he already possesses, or one that he's just requisitioned (including a vehicle gained from rank and as part of the character's personal belongings). The cost of each modification is included in its description and on Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide. A character may also install a masterwork modification in the field with the Mechanics skill (see \linkskill{Mechanics}).
+
+When a character adds a second or later modification to the same vehicle, the new modification's RP cost is increased by +2 per previous modification to the same vehicle.
+
+\textit{Example:} Lt. Wilson installs a third modification into the same vehicle. The new modification's RP cost is 4 higher than its listed cost.
+
+The cost of each installed modification---including the multiple modification cost---is added to the vehicle's total RP cost. If a character pays this cost with his custom ride resource points, the SGC replaces the vehicle with all successfully installed modifications when it's lost or destroyed. If the cost is paid from the character's operation gear budget, the SGC does not replace the vehicle,
+
+\textbf{Codes:} Each masterwork modification is identified on the Master Vehicle Guide Table with a three-letter code.
+
+\textit{Special Note:} The benefits of any modification flagged with an asterisk are lost unless the vehicle's pilot possesses at least t rank in the vehicle's appropriate control skill.
+
+\oldsubsubsection*{Modification Descriptions}\phantomsection\label{veh:modificationdescriptions}
+\phantomsection\label{veh:advancedsecuritymeasures}\textbf{Advanced Security Measures (ASM):} A vehicle with this modification is fitted with state of the art locks and other security measures to discourage thieves. This increases the DCs of Open Lock checks made to open or start the vehicle without the proper access code/key/card by 4. \textit{Cost:} 2 RP, +1 per additional DC increase of 2 (to a maximum DC increase of 8).
+
+\phantomsection\label{veh:allwheeldrive}\textbf{All-Wheel Drive* (AWD):} This modification may only be installed on a ground vehicle. A vehicle with this modification has independently-driven front and rear axles, providing superior traction on slick and unstable surfaces. This reduces Driver skill check penalties inflicted by surface conditions to \textonehalf{} standard, rounded down (see \hyperref[chs:surface]{Surface} for more information about surface conditions). This reduction is made after any benefits from the off-road and tracked qualities are applied (see pages \hyperref[pg:fs:120]{\pageref*{pg:fs:120}} and \hyperref[pg:fs:121]{\pageref*{pg:fs:121}}, reapectively). Due to the system's weight, however, the vehicle's speed and MPH values are reduced by 10\% each (rounded down). \textit{Cost:} 2 RP.
+
+\phantomsection\label{veh:brakesracing}\textbf{Brakes, Racing* (RCB):} This modification may only be installed on a ground vehicle. A vehicle with this modification is fitted with a full professional racing brake kit that grants its driver a +2 gear bonus with obstacle and crash checks. \textit{Cost:} 3 RP, +2 RP per additional +2 gear bonus (to a maximum gear bonus of +6).
+
+\phantomsection\label{veh:brakessport}\textbf{Brakes, Sport* (SPB):} This modification may only be installed on a ground vehicle. A vehicle with this modification is fitted with slightly oversized, computer-controlled brakes, providing it with superior obstacle avoidance and granting its driver a +2 gear bonus with obstacle checks. \textit{Cost:} 2 RP, +1 RP per additional +2 gear bonus (to a maximum gear bonus of +6).
+
+\phantomsection\label{veh:bulletproofwindows}\textbf{Bulletproof Windows (BPW):} A vehicle with this modification features reinforced windows that grant 4 points of damage reduction to any occupant injured with a window critical hit (see \pgrange{pg:fs:174}{pg:fs:175}). \textit{Cost:} 1 RP.
+
+\phantomsection\label{veh:camouflage}\textbf{Camouflage* (CMF):} A vehicle with this modification gains a +2 gear bonus with Hide checks made within one type of terrain chosen from aquatic, arctic, black, desert, forest, jungle, mountain, sand, snow, swamp, and urban. \textit{Cost:} 1 RP per terrain.
+
+\phantomsection\label{veh:combatcomputer}\textbf{Combat Computer* (CCP):} A vehicle with this modification features a system that tracks other vehicles, displaying the information on a dashboard video screen to facilitate easy kills. During a vehicular scene (see \hyperref[sec:Chases and Vehicle Combat]{Chases and Vehicle Combat}), when the pilot attempts a collision, contact, demolition derby, herd, lure, target, or roost maneuver, he gains a +4 gear bonus with his maneuver check. \textit{Cost:} 3 RP.
+
+\phantomsection\label{veh:concealedweaponport}\textbf{Concealed Weapon Port (CWP):} A vehicle with this modification houses a hidden weapon within its shell. When the port is closed, the weapon's concealment DC becomes 25. Opening the port requires 1 half action, and restores the weapon's standard concealment DC until it's closed again. A separate concealed weapon port must be requisitioned for each vehicular weapon the character wishes to hide in this fashion. \textit{Cost:} 2 RP + the weapon's cost.
+
+\phantomsection\label{veh:fieldexpedientarmor}\textbf{Field-Expedient Armor (FEA):} A vehicle with this modification has been given makeshift field work to protect it from small arms fire. This usually involves welding metal plates over vulnerable areas. The vehicle gains 5 additional points of hardness against damage inflicted by personnel attacks (this hardness is completely ineffective against planetary and galaxy class ordnance). This protection is obvious to anyone looking in the vehicle's direction. \textit{Cost:} 1 RP.
+
+\phantomsection\label{veh:firesuppressionsystem}\textbf{Fire Suppression System (FSS):} A vehicle with this modification is protected with flame-retardant fittings and features a halon spray system or similar fire extinguishing gear. Any fire damage the vehicle suffers is reduced to \textonehalf{} (rounded down), after the vehicle's hardness and other effects are applied. Further, at the end of each round, there's a 50\% chance that any fire on board the vehicle is extinguished. \textit{Cost:} 1 RP.
+
+\phantomsection\label{pg:fs:123}\phantomsection\label{veh:fivepointharness}\textbf{Five-Point Harness (FPH):} A vehicle with this modification possesses an elaborate set of harnesses and restraints to protect the driver and passengers during a collision, keeping them from bouncing around inside the vehicle's cabin. When the vehicle fails a crash check, each occupant suffers only \textonequarter{} the damage inflicted upon the vehicle, unless one of the conditions applies to cause him to suffer the full damage as described on \hyperref[chs:skillchecks]{Skill Checks}. \textit{Cost:} 3 RP.
+
+\phantomsection\label{veh:gyrostabilizedweapon}\textbf{Gyro Stabilized Weapon* (GSW):} A vehicle with this modification features 1 weapon mounted into a special gyro-stabilized bracket that helps to keep it steady as the vehicle moves. The velocity penalty applied to attack checks made with the weapon is reduced to \textonehalf{} standard, rounded down (see \hyperref[chs:step5obstacles2]{Step 5: Obstacles}). \textit{Cost:} 1 RP per weapon.
+
+\phantomsection\label{veh:hiddencargocompartment}\textbf{Hidden Cargo Compartment (HCC):} A vehicle with this modification is fitted to secretly carry a quantity of cargo determined by the vehicle's size, as shown on Table~\ref{tab:hidden-compartment}: Hidden Compartment Volume, below. Gear stored within the compartment effectively cannot be discovered without X-ray technology unless the vehicle is dismantled. Opening the compartment requires 1 half action, and restores the gear's standard concealment DC until it's closed again.
+
+\begin{table}[!htbp]
+\caption{Hidden Compartment Volume}\label{tab:hidden-compartment}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{l >{\raggedright\arraybackslash}X}
+\textbf{Vehicle Size} & \textbf{Compartment Volume*}\\
+Fine & One cubic inch (may store control crystals)\\
+Diminutive & Twelve cubic inches (may store a handgun, several computer disks, or a paperback book)\\
+Tiny & One cubic foot (may store 1 item smaller than a breadbox)\\
+Small & Three cubic feet (may store nearly any firearm, and several of most)\\
+Medium & Nine cubic feet (may store personal gear and armor for 1 character)\\
+Large & One cubic yard (may store 1 Small character, or 1 Medium character very uncomfortably)\\
+Huge & Two cubic yards (may store 1 Medium character, or 2 Small or Medium characters very uncomfortably)\\
+Gargantuan & One 5-ft.\,$\times$\,5-ft. square (may store a small group of characters or 1 Medium vehicle and its maintenance parts)\\
+Colossal & Nine 5-ft.\,$\times$\,5-ft. squares (may store 2 Large vehicles and their maintenance parts)\\
+\end{tabularx}
+\par\smallskip\footnotesize * A Small animal or character may fit comfortably within one single cubic yard. A Medium animal or character may fit within one single cubic yard if bound or otherwise immobilized, and fits comfortably within 2 cubic yards.
+\end{table}
+
+When the vehicle suffers a weapon critical hit, this compartment is included in the list of ``weapons'' that might be damaged. Any damage inflicted upon this compartment is applied in full to each item contained within.
+
+\textit{Cost:} 2 RP, +1 per compartment option, chosen from the following list.
+
+\begin{itemize}
+\item Armored Compartment: The cargo stored in the vehicle's hidden compartment is extremely well protected, gaining an additional +5 hardness above and beyond the vehicle's hardness.
+\item Ditch Switch: As a half action taken at the vehicle's standard controls, the character may discretely eject the compartment's contents. Anyone observing the vehicle when the contents are ejected may make a Spot check opposed by the character's Hide skill to notice the action. The character gains a +8 gear bonus with this Hide skill check if the vehicle is located on the ground or a +4 gear bonus if the vehicle is airborne or in space.
+\item Enlarged Compartment: The compartment's volume is calculated as if the vehicle's size is one category bigger.
+\item Hidden Controls*: This option may only be installed into a vehicle of Large size or bigger. An extra set of vehicle controls are located in the compartment, along with view screens from which to observe the vehicle's exterior. When operating a vehicle using these controls, the character suffers the standard remote control drone penalties (see \hyperref[veh:modificationdescriptions]{Modification Descriptions}).
+\item Life Support: The hidden compartment contains enough food and water to sustain 1 character for up to 3 days. Further, the compartment is environmentally sealed and includes a self-contained air supply for one person for up to 72 hours.
+\item Spoil Sport Switch: As a half action taken at the vehicle's standard controls, the character may trigger this device, inflicting 6d6 fire damage per round upon the compartment's contents for 10 rounds or until they're reduced to ash, whichever comes first. Once triggered, this device must be replaced at a proper SGC facility, and the DC to find the compartment drops to 20 until it's replaced and the compartment is repaired.
+\end{itemize}
+\phantomsection\label{veh:holographicemitter}\textbf{Holographic Emitter (HLE):} A vehicle with this modification can emit a holographic image of the operator or any 1 location within the operator's line of sight to any vehicle within 100,000 ft. or the surface of any planet the operator's vehicle currently orbits. Unless modified, the image is identical to the character and displays all his actions and words, or the operator's current field of view (including all events occurring therein). The image may be maintained for up to 1 minute.
+
+Modifying the image requires 1 minute and a successful Computers programming check (DC 30). With success, the character may alter up to 30\% of the image to his taste (per the GM's discretion).
+
+\textit{Cost:} 2 RP, +1 RP per minute of operation beyond the first (to a maximum operation time of 10 minutes).
+
+\phantomsection\label{veh:hot}\textbf{Hot (HOT):} A vehicle with this modification simply oozes style, elegance, or panache. The character gains a +1 gear bonus with all Charisma-based skill checks when associated with the vehicle (usually when both he and the vehicle are within the target's line of sight). Cost:1 RP, +1 RP per additional +1 gear bonus (to a maximum gear bonus of +6).
+
+\phantomsection\label{veh:increasedhandling}\textbf{Increased Handling* (IHD):} A vehicle with this modification features improved handling. This may be accomplished by replacing a ground vehicle's sway bars, redesigning a plane's flaps or a jet's ailerons, or adding supplementary rudders or steering jets to a boat. This modification has one of the following effects.
+
+\begin{itemize}
+\item If the vehicle's handling modifier is currently +0 or positive when this modification is applied, then it's increased by +2.
+\item If the vehicle's handling modifier is negative when this modification is applied, then it's increased by +4.
+\end{itemize}
+\textit{Cost:} 3 RP (for up to Large-sized vehicles), 5 RP (for bigger vehicles),
+
+\phantomsection\label{veh:increasedspeed}\textbf{Increased Speed* (ISD):} A vehicle with this modification features improved speed, usually by way of a newer engine model or by stripping out its non-essential parts to lighten its weight. The vehicle's speed and MPH values are each increased by 10\% (rounded up). \textit{Cost:} 4 RP, +2 RP per additional +10\% speed and MPH (to a maximum speed and MPH increase of +30\%).
+
+\phantomsection\label{veh:jammingtechnology}\textbf{Jamming Technology (JMT):} A vehicle with this modification is fitted with gear that can confuse other vehicle sensors (such as those aboard a submarine). This allows the character manning the gear to attempt electronic interference with a signal power rating of +2 (see \hyperref[veh:ordnancequalities]{Ordnance Qualities}). \textit{Cost:} 2 RP, +1 RP per additional +1 signal power rating (to a maximum power rating of +8).
+
+\phantomsection\label{veh:linkedordnance}\textbf{Linked Ordnance* (LNO):} A vehicle with this modification features two or more weapons set to fire together as a lethal battery. When each linked ordnance modification is installed, the character must designated which weapons already installed on the vehicle are to be linked. Thereafter, each of the linked weapons may be fired separately or all may be fired in tandem with one attack check (either both the linked weapons hit or both miss). The character may not fire smaller groups of linked weapons unless he requisitions this modification once more per group.
+
+\textit{Example:} Lt. Wilson requisitions the linked ordnance modification, designating 3 machineguns to be linked. He may fire any one of them per the standard combat rules or fire all three at once. If he wishes to fire two of the guns, he must requisition a separate link for them.
+
+\textit{Cost:} 4 RP + weapons' cost.
+
+\phantomsection\label{veh:probabilitycomputer}\textbf{Probability Computer* (PBC):} A vehicle with this modification features a system that tracks miscellaneous variables, displaying the information on a dashboard video screen to help the pilot stay one step ahead of his opponents. During a vehicular scene (see \hyperref[sec:Chases and Vehicle Combat]{Chases and Vehicle Combat}), when the pilot attempts an action, brake, chicken, confuse, evasion, or speed maneuver, he gains a +4 gear bonus with his maneuver check. \textit{Cost:} 3 RP.
+
+\phantomsection\label{veh:selfdestructcharge}\textbf{Self-Destruct Charge (SDC):} A vehicle with this modification is fitted with an explosive device. The self destruct charge may be activated in person or activated remotely, set to count down any desired time period before detonating). In both cases, the activation process requires 1 full action. When the device triggers, vehicle's wounds are immediately reduced to -25 (total destruction). The blast damage inflicted by the detonation, and its blast increment, are determined by the vehicle's size, as shown on Table~\ref{tab:self-destruct}: Self Destruct Blast Damage (see below). Those outside the vehicle may make a Reflex save to reduce this damage per the standard rules (see the Stargate SG-2 core rulebook, page 369); those within the vehicle aren't so lucky, and must suffer the damage as if they failed their Reflex save. \textit{Cost:} 5 RF.
+
+\begin{table}[!htbp]
+\caption{Self Destruct Blast Damage}\label{tab:self-destruct}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{l l >{\raggedright\arraybackslash}X}
+\textbf{Vehicle Size} & \textbf{Damage} & \textbf{Blast Increment}\\
+Fine & 1 & None (damage applied only to person holding the vehicle, if applicable)\\
+Diminutive & 2 & None (same square only)\\
+Tiny & 1d4 & 5 ft.\\
+Small & 2d4 & 5 ft.\\
+Medium & 4d4 & 5 ft.\\
+Large & 4d6 & 10 ft.\\
+Huge & 4d8 & 10 ft.\\
+Gargantuan & 4d10 & 10 ft.\\
+Colossal & 4d12 & 15 ft.\\
+Galaxy-1 & 4d20 & 100 ft.\\
+Galaxy-2 & 4d20+25 & 500 ft.\\
+Galaxy-3 & 4d20+50 & 1,000 ft.\\
+Galaxy-4 & 4d20+75 & 2,000 ft.\\
+Galaxy-5 & 4d20+100 & 1 mile\\
+\end{tabularx}
+\end{table}
+
+\phantomsection\label{veh:tacticalmappingcomputer}\textbf{Tactical Mapping Computer* (TMC):} A vehicle with this modification features a system that tracks local terrain, displaying the information on a dashboard video screen to facilitate acts of outlandish vehicular daring. During a vehicular scene (see \hyperref[sec:Chases and Vehicle Combat]{Chases and Vehicle Combat}), when the pilot attempts a charge, fecing shift, outfox, shortcut, stunt, terrain shift, trick, or tail maneuver, he gains a +4 gear bonus with his maneuver check. \textit{Cost:} 3 RP.
+
+\phantomsection\label{veh:tracersecuritysystem}\textbf{Tracer Security System (TSS):} A vehicle with this modification is ``chipped'' for easy tracking in case it's stolen. Unless the vebicle is opened and started with the designated access code/key/card, or bypassed with a successful Electronics check (DC 35), this system immediately broadcasts its location out to a range of 20 miles. On Earth, the signal is picked up by satellite and broadcast globally. This signal continues until the system is found and disabled. Finding the tracer security system requires 3 hours and a successfu: Mechanics check (DC 30). Disabling the tracer security system requires 1 additional hour and a second successful Mechanics check (DC 30). \textit{Cost:} 2 RP.
+
+\phantomsection\label{veh:tractorbeam}\textbf{Tractor Beam (TRB):} This modification may only be installed on a space vehicle of Colossal size or larger. A vehicle with this modification has the ability to ``catch'' another ship in mid-flight.
+
+The pilot or any occupant may activate the tractor beam as a half action, designating any 1 ship within 50,000 ft. as the target, making a ranged touch attack and adding the tractor beam's base signal power rating of +4. This attack check is opposed by the target ship pilot's vehicle skill. The larger of the two vehicles gains a +4 circumstance bonus with this opposed check per size category of size difference between the vehicles. If the ranged attack is successful, the target vessel is captured and may be dragged by the vehicle possessing the tractor beam, which thereafter suffers the vehicle skill check penalties for dragging a connected vehicle until the target vehicle escapes or is released (see \hyperref[chs:connectedvehicles]{Connected Vehicles} for more about connected vehicles).
+
+A captured vessel's pilot may spend 1 half action to make another vehicle skill check opposed by the tractor beam operator's original ranged touch attack result once per round during a vehicular scene or once per minute otherwise.
+
+\textit{Cost:} 4 RP, +2 RP per additional 50,000 ft. range and +2 signal power rating (to a maximum range of 250,000 ft. and a maximum signal power rating of +10).
+
+\phantomsection\label{veh:transportationsystem}\textbf{Transportation System (TRS):} A vehicle with this modification features a system of immediate transport to the surface of a world it currently orbits. Activating the transportation system requires 1 half action, at which point the activating character must designate an approved location or signal as the destination, as well as up to 3 adjacent characters to be transported with him. At the start of the activating character's initiative count during the following round, the designated characters arrive at the destination.
+
+Approved locations are typically immobile platforms (such as transportation ring circles), while a signal must possess a power rating of at least +9 to function as a transportation receiver. The GM must approve all uses of a transportation system.
+
+For additional Goa'uld transportation ring rules, see the Stargate SG-1 core rulebook, page 419.
+
+\textit{Cost:} 4 RP. The Asgard possess a transportation system that requires no destination signal or location, and which may transport any number of characters over obscene distances. This modification is standard on some Asgard vessels, but may not be requisitioned with resource points,
+
+\phantomsection\label{veh:turret}\textbf{Turret (TRT):} A vehicle with this modification features a weapon turret that can target any bearing (see \hyperref[sec:Vehicular Ordnance]{Vehicular Ordnance} for more information about vehicular weapon bearings). When requisitioned, the character designates the turret as a top-mounted or belly-mounted turret and 1 weapon to be housed within. Both turret models allow the housed weapon to fire in any of the four horizontal bearings (forward, left, right, and to the rear). as well as either up or down, based on the turret's placement. \textit{Cost:} 3 RP, +2 per additional turret,
+
+\phantomsection\label{veh:weaponcradle}\textbf{Weapon Cradle (WPC):} This modification may only be installed on a vehicle of Medium size or smaller. A vehicle with this modification features a weapon cradle that can house a modified firearm (most small vehicles are unable to mount vehicular ordnance, making this a reasonable alternative). Up to 2 weapon cradles may be installed on any vehicle of the appropriate size. Each weapon cradle allows the vehicle to carry 1 weapon, as follows.
+
+\begin{table}[!htbp]
+\phantomsection\label{tab:weapon-cradle}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{l >{\raggedright\arraybackslash}X}
+\textbf{Vehicle Size} & \textbf{Mountable Firearms}\\
+Fine & Backup pistol (ammunition capacity 1)\\
+Diminutive & Backup pistol\\
+Tiny & Backup or pocket pistol\\
+Small & Handgun or bolt action rifle\\
+Medium & Handgun, SMG, rifle, or shotgun\\
+\end{tabularx}
+\end{table}
+
+When a weapon cradle is installed, it's assumed that the mounted firearm is an integral part of the vehicle and may not be detached. Optionally, the designer may designate that the mounted firearm may be removed and used normally (commonly by unlocking several clamps, a process that requires 1 half action)
+
+\textit{Cost:} 2 RP per cradle, +1 RP for detachable weapon + weapon Cost.
+
+\phantomsection\label{veh:whispermode}\textbf{Whisper Mode (WSM):} This modification may only be installed on a non-space vehicle. A vehicle with this modification is specially modified to run silently. Activating whisper mode requires 1 half action, after which the vehicle's Defense is reduced by 2 and its speed and cruising MPH are each reduced to \textonehalf{} standard (rounded up). This modification greatly reduces the vehicle's noise emissions, however, granting the pilot a +15 gear bonus with Hide checks opposing Listen checks made to locate the vehicle. \textit{Cost:} 4 RP.
+
+\section{Vehicular Ordnance}
+Especially in a universe populated by such aggressive alien species as the Goa'uld, the SGC and other forces often find it necessary to mount heavy weapons on their vehicles,
+
+\textbf{Requirements:} Each weapon fills a number of vehicle option slots. When a weapon requires more options slots than are currently free on the vehicle, it may not be installed. Further, each weapon may only be installed on a vehicle of the listed minimum size.
+
+\textit{Cost:} During the Gearing Up phase, a character may use resource points to add ordnance to vehicle he already possesses, or one that he's just requisitioned (including a vehicle gained from rank and as part of the character's personal belongings). The cost of each weapon is included in its description and on Table~\ref{tab:master-vehicle-guide}; Master Vehicle Guide (see Table~\ref{tab:master-vehicle-guide}).
+
+A character may also install a weapon in the field with the Mechanics skill (see \linkskill{Mechanics}).
+
+Unlike vehicular qualities and masterwork modifications, the cost of ordnance does not change based on the number of previous weapons installed in the same vehicle.
+
+The cost of each installed weapon is added to the vehicle's total RP cost. If a character pays this cost with his custom ride resource points, the SGC replaces the vehicle with all successfully installed weapons when it's lost or destroyed. If the cost is paid from the character's operation gear budget, the SGC does not replace the vehicle.
+
+\phantomsection\label{veh:automatedordnance}\textbf{Automated Ordnance:} A vehicular weapon is assumed to be manually operated unless the character decides otherwise. Alternately, the character may upgrade the vehicle with an automated attack system, which can fire the vehicle's weapons according to a set target priority program (see \hyperref[veh:qualitydescriptions]{Quality Descriptions} for more about the automated attack system quality),
+
+\phantomsection\label{veh:bearing}\textbf{Bearing:} Ordnance is assumed to be pointing toward the vehicle's front unless the character decides otherwise. Alternately, at the time of installation, the character may choose to place a weapon on one of the vehicle's sides or its Fear, at no extra cost. A weapon's bearing determines its target options and the modifiers applied when making attacks against them, if any.
+
+A vehicular weapon may fire at any target within its range and visible in the direction toward which it's pointed without penalty. Due to the many shifts and curves a vehicle makes during each round during movement, the weapon may also be used to fire on any target within its range and visible from an adjacent side as well, though these attacks suffer a -4 circumstance penalty.
+
+\textit{Example:} A front-bearing weapon may be used to fire forward with no penalty or to the right or left with a -4 penalty.
+
+A vehicular weapon may never be used to attack targets from the vehicle's opposite side.
+
+At an additional cost, a vehicular weapon may be installed into a top-mounted or belly-mounted turret, allowing it to be fired in any direction without penalty (see \hyperref[veh:modificationdescriptions]{Modification Descriptions} for more about the turret modification).
+
+\phantomsection\label{veh:concealedordnance}\textbf{Concealed Ordnance:} A vehicular weapon is assumed to be apparent to anyone observing the vehicle unless the character decides otherwise. Alternately, at the time of installation, the weapon may be housed within a concealed weapon port (see \hyperref[sec:Masterwork Modifications]{Masterwork Modifications} for more information about this modification).
+
+\textit{Fire Modes:} A vehicular weapon is further defined by its fire mode---the rate at which it may be fired. All ordnance shares the same three basic fire types as firearms (see page \hyperref[pg:core:331]{\pageref*{pg:core:331}}), but many special rules apply as well, representing the difficulty of using vehicular ordnance effectively. All rules for firearms attack modes apply here as well, unless otherwise directed by the information provided in each ordnance description (see \hyperref[veh:ordnancedescriptions]{Ordnance Descriptions}).
+
+\textbf{Linked Ordnance:} A vehicular weapon is assumed to be unconnected to all other weapons installed on the vehicle unless the character decides otherwise. Alternately, the character may link one or more weapons together into a powerful battery of firepower (see \hyperref[veh:modificationdescriptions]{Modification Descriptions} for more information about the linked ordnance modification),
+
+\phantomsection\label{veh:damagingordnance}\textbf{Damaging Ordnance:} Vehicular ordnance is subject to all rules for damaging standard weapons (see page \hyperref[pg:core:295]{\pageref*{pg:core:295}}). For ordnance hardness, damage thresholds, and Break DCs, see Table~\ref{tab:ordnance-durability}: Vehicular Ordnance Durability on the opposite page.
+
+\begin{table}[!htbp]
+\caption{Vehicular Ordnance Durability}\label{tab:ordnance-durability}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c c c}
+\textbf{Ordnance Category} & \textbf{Hardness} & \textbf{Damage Threshold} & \textbf{Break DC}\\
+Bomb Bays (any size) & 12 & 8/15/22/30 & N/A\\
+\hyperref[veh:cannons]{Cannons} & & &\\
+\subrow Up to 1,000mm & 12 & 8/15/22/30 & N/A\\
+\subrow Over 1,000mm & 14 & 9/18/27/35 & N/A\\
+Depth Charges (any size) & 10 & 5/10/15/20 & 30\\
+\hyperref[veh:guidedmissilelaunchers]{Guided Missile Launchers} & & &\\
+\subrow Light to Heavy & 9 & 5/10/15/20 & 25\\
+\subrow Galaxy class (any size) & 11 & 8/15/22/30 & 30\\
+Harpoon Guns (any size) & 8 & 5/10/15/20 & 20\\
+\hyperref[veh:lasers]{Lasers} & & &\\
+\subrow Light to Heavy & 5 & 3/6/9/12 & 15\\
+\subrow Galaxy class (any size) & 8 & 5/10/15/20 & 20\\
+\hyperref[veh:minelayers]{Mine-Layers} & & &\\
+\subrow Light to Super & 10 & 5/10/15/20 & 25\\
+\subrow Galaxy class & 12 & 8/15/22/30 & 30\\
+Torpedo Tubes (any size) & 12 & 8/15/22/30 & N/A\\
+Vehicular Flamethrowers (any size) & 9 & 4/8/12/15 & N/A\\
+Vehicular Grenade Launchers (any size) & 11 & 5/10/15/20 & 15\\
+Vehicular Machineguns (any size) & 13 & 5/10/15/20 & 12\\
+\hyperref[veh:vehicularrocketlaunchers]{Vehicular Rocket Launchers} & 11 & 5/10/15/20 & N/A\\
+\end{tabularx}
+\end{table}
+
+\textbf{Codes:} Ordnance is not identified by code, nor does any vehicular weapon require that a character possess skill ranks in the vehicle's control skill.
+
+\phantomsection\label{veh:strongadvisory}\textbf{Strong Advisory:} The weapons in this section are extremely powerful, not only to represent the very real threat of vehicular weapons but in order to facilitate the devastation they're capable of in the real world (i.e. destroying other vehicles, leveling buildings, and the like), Consequently, the GM is strongly advised to exercise his right to shut down requests for these weapons during missions that might be upset by such heavy firepower. The justification for this action is built into the setting and rules---either the SGC refuses the agents' request or the items simply aren't available for the mission at hand.
+
+\oldsubsubsection*{Ordnance Qualities}\phantomsection\label{veh:ordnancequalities}
+Vehicular ordnance may possess any of the following weapon qualities presented in the Stargate SG-1 core rulebook, without modification.
+
+\textit{Special Note:} The benefits of any ordnance quality flagged with an asterisk---new or old---are lost unless the weapon's user possesses the Tactical Weapon Group Proficiency,
+
+\begin{itemize}
+\item Armor-Defeating* (AD).
+\item Armor-Piercing* (AP),
+\item Awkward (AK).
+\item Dependable* (DP).
+\item Fast-Load* (FL).
+\item Rugged (RG).
+\end{itemize}
+Additionally, vehicular ordnance may possess the following new qualities.
+
+\phantomsection\label{veh:antipersonnel}\textbf{Anti-Personnel* (AN):} A planetary class vehicular weapon with this quality is designed to be used against unarmored targets, and often characters (galaxy class weapons may not possess this quality). When a character fires a planetary class weapon with this quality at a target with an Intelligence score of 1 or more, or against any personal vehicle driven by a character with an Intelligence score of 1 or more, the attack penalty is only -5 instead of the standard -10. Further, threats may be activated as critical hits per the standard Stargate SG-1 rules. \textit{Cost:} N/A.
+
+\phantomsection\label{pg:fs:127}\phantomsection\label{veh:antivehicle}\textbf{Anti-Vehicle* (AV):} A galaxy class vehicular weapon with this quality is designed to be used against planetary class vehicles. When a character fires a galaxy class weapon with this quality at a non-personal vehicle or scenery smaller than Galaxy-1 size (see \hyperref[chap:vehicles]{Chases and Vehicles}), the attack penalty is only -5 instead of the standard -10. Further, threats may be activated as critical hits per the standard Stargate SG-1 rules. \textit{Cost:} N/A.
+
+\phantomsection\label{veh:directfire}\textbf{Direct Fire (DF):} A vehicular weapon with this quality must be pointed straight at a target and fired like a normal firearm (though generally with a much greater range). All standard Stargare combat rules apply when using a direct fire weapon, including range modifiers applied by increment after the first. The character's Dexterity modifier is applied to all direct fire vehicular weapon attack checks. In order to properly use a weapon with this quality, the character must possess the Weapon Proficiency (Tactical) feat; otherwise he suffers a -6 penalty with all attack checks made using the weapon. \textit{Cost:} N/A.
+
+\phantomsection\label{veh:galaxyclass}\textbf{Galaxy Class (GC):} A vehicular weapon with this quality is designed for use against galaxy class vehicles, to bombard planets, and for similarly large-scale operations. Its accuracy and lethality varies based on the nature of the target, as follows.
+
+A character may fire a galaxy class weapon at a vehicle or scenery of Galaxy-1 size or larger without penalty. Additionally, when a character scores a threat under these circumstances, he inflicts the additional damage listed before the slash in parentheses on Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide (see Table~\ref{tab:master-vehicle-guide}). If the character activates the threat as a critical hit, he inflicts the additional damage listed in parentheses in addition to the standard effects for a vehicular critical hit (see \hyperref[chs:vehiclecriticalhits]{Vehicle Critical Hits}). When a character fires a galaxy class vehicular weapon at any non-personal vehicle or scenery smaller than Galaxy-1 size (see \hyperref[chap:vehicles]{Chases and Vehicles}), he suffers a -10 penalty with his attack check. Further, he may not activate threats as critical hits under either of these circumstances. If the weapon also possesses the anti-vehicle quality, however, its attack check penalty against non-personal vehicles and scenery smaller than Galaxy1 size is only -5, and threats may be activated as critical hits per the standard Stargate combat rules. In either case, when a character scores a threat under these circumstances, he inflicts the additional damage listed after the slash in parentheses on Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide. If the character activates the threat as a critical hit, he inflicts the additional damage listed in parentheses in addition to the standard effects for a vehicular critical hit (see \hyperref[chs:vehiclecriticalhits]{Vehicle Critical Hits}).
+
+When a character fires a galaxy class vehicular weapon at a target with an Intelligence score of 1 or more, or any personal vehicle whose driver has an Intelligence of 1 or more, he suffers a -25 penalty with his attack check. Further, he may not activate threats as critical hits under either of these circumstances. Galaxy class weapons may never possess the anti-personnel quality. \textit{Cost:} N/A.
+
+le N/A
+
+\phantomsection\label{veh:heatseeking}\textbf{Heat-Seeking (HS):} A weapon with this quality guides its attacks by thermally tracking heat, which grants a +2 gear bonus with all attack checks made against targets warmer than the backdrop. Unfortunately, this quality also leaves the weapon vulnerable to anti-heat seeking defenses, such as flares (see \hyperref[veh:qualitydescriptions]{Quality Descriptions}). \textit{Cost:} 1 RP.
+
+\phantomsection\label{veh:indirectfire}\textbf{Indirect Fire (IF):} A vehicular weapon with this quality fires in an arc, usually over enormous distances, requiring precise calculations and careful guidance to hit the target All indirect fire ordnance mmiust be used outdoors (or, with the GM's approval, in a very large enclosed space such as the interior of a Dyson Sphere).
+
+A character using an indirect fire vehicular weapon may fire on a target even if he doesn't possess line of sight to the target. In this case, he must be in contact with a second character with line of sight to the target. This second character is called a forward observer, and extends his own line of sight to the agent so long as he remains in contact (via radio, hand signals, etc.).
+
+When attacking a stationary target, the forward observer makes a Spot check with a DC based on the target's size, as follows With success, the character may make a standard attack check against a Defense of 15 (plus any modifiers for range and other factors). If the attack check succeeds, the vehicular weapon hits the target directly. If either the Spot check or the attack check fails, the attack is subject to grenade-like deviation (see the \hyperref[sec:Attacking]{page~\pageref*{sec:Attacking}}).
+
+\begin{table}[!htbp]
+\phantomsection\label{tab:forward-observer-dc}
+\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}X c}
+\textbf{Target Size} & \textbf{DC}\\
+Fine & 40\\
+Diminutive & 35\\
+Tiny & 30\\
+Small & 25\\
+Medium & 20\\
+Large or bigger & 15\\
+\end{tabularx}
+\end{table}
+
+When attacking a moving target, the forward observer makes a Spot check opposed by the highest Listen skill amongst all characters within the target's square. If the Spot check is successful, the character may make a standard attack check against the target's Defense. If the attack check succeeds, the vehicular weapon hits the target directly. If either the Spot check or the attack check fails, the attack is subject to grenade-like deviation (see the \hyperref[sec:Attacking]{page~\pageref*{sec:Attacking}}).
+
+Due to the complexities of indirect fire, the character's Wisdom modifier is applied to all indirect fire vehicular weapon attack checks.
+
+In order to properly use a weapon with this quality, the character must possess the Weapon Proficiency (Tactical) feat; otherwise he suffers a -8 penalty with all attack checks made using this weapon.
+
+\textit{Cost:} N/A.
+
+\phantomsection\label{veh:infraredguided}\textbf{Infrared-Guided (IG):} A weapon with this quality guides its attacks by visually tracking heat, which grants a +2 gear bonus with all attack checks against targets warmer than the backdrop. Unfortunately, this quality also leaves the weapon vulnerable to anti-infrared defenses, such as decoys (see \hyperref[veh:qualitydescriptions]{Quality Descriptions}). \textit{Cost:} 1 RP.
+
+\phantomsection\label{veh:planetaryclass}\textbf{Planetary Class (PC):} A vehicular weapon with this quality is designed for use against planetary class vehicles and atmospheric structures. Its accuracy and lethality varies based on the nature of the target, as follows.
+
+\begin{itemize}
+\item A character may fire a planetary class weapon at any scenery or non-personal vehicle---up to and including a galaxy class vehicle---without penalty. Additionally, when a character scores a threat under these circumstances, he inflicts the additional damage listed in parentheses on Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide (see Table~\ref{tab:master-vehicle-guide}). If the character activates the threat as a critical hit, he inflicts the additional damage listed in parentheses in addition to the standard effects for a vehicular critical hit (see \hyperref[chs:vehiclecriticalhits]{Vehicle Critical Hits}).
+\item When a character fires a planetary class vehicular weapon at a target with an Intelligence score of 1 or more, or any personal vehicle driven by a character with an Intelligence of 1 or more, he suffers a -10 penalty with his attack check. Further, he may not activate threats as critical hits under either of these circumstances. If the weapon also possesses the antipersonnel quality, however, its attack check penalty against non-personal vehicles and scenery smaller than Galaxy-1 siz2 is only -5, and threats may be activated as critical hits per the standard Stargate combat rules Cost: N/A,
+\end{itemize}
+\phantomsection\label{veh:radarguided}\textbf{Radar-Guided (RA):} A weapon with this quality guides its attacks using radar tracking, which grants a +2 gear bonus with all attack checks made against targets visible to radar. Unfortunately, this quality also leaves the weapon vulnerable to anti-radar defenses, such as chaff (see \hyperref[veh:qualitydescriptions]{Quality Descriptions}). \textit{Cost:} 1 RP.
+
+\phantomsection\label{veh:sonarguided}\textbf{Sonar-Guided (SN):} A weapon with this quality guides its attacks using sonar tracking, which grants a +2 gear bonus with all attack checks made against targets audible to sonar. Unfortunately, this quality also leaves the weapon vulnerable to anti-sonar defenses, such as stealth designs (see \hyperref[veh:qualitydescriptions]{Quality Descriptions}). \textit{Cost:} 1 RP.
+
+\phantomsection\label{veh:tvguided}\textbf{TV-Guided (TV):} A weapon with this quality guides its attacks using optical tracking, which grants a +2 gear bonus with all attack checks made at any range within the weapon's line of sight. Unfortunately, this quality also leaves the weapon vulnerable to anti-optics defenses, such as jamming counter-measures (see \hyperref[veh:qualitydescriptions]{Quality Descriptions}). \textit{Cost:} 1 RP.
+
+\oldsubsubsection*{Ordnance Descriptions}\phantomsection\label{veh:ordnancedescriptions}
+\phantomsection\label{veh:bombbays}\textbf{Bomb Bays:} These converted cargo bays are set with harness or clamping systems housing one or more deadly bomb loads.
+
+\textit{Fire Modes:} Strafe mode only. A localized bomb bay attack may strafe up to 4 targets, a standard bomb bay attack may strafe up to 6 targets, and a tactical bomb bay attack may strafe up to 8 targets. Each strafe volley uses up only 1 shot and the character may skip up to 40 ft. between each targeted square without penalty.
+
+When dropping a bomb, the character applies his Wisdom modifier to the attack check instead of his Dexterity modifier. Each failed attack is subject to grenade-like deviation (see the \hyperref[sec:Attacking]{page~\pageref*{sec:Attacking}}), except that the bomb deviates by 3$\times$ the standard number of squares. When an attack with a mine-laying bomb load misses, the entire mine field deviates as one clump of explosives. The GM places the field, which must be situated to include that the new target square.
+
+\phantomsection\label{veh:cannons}\textbf{Cannons:} These enormous artillery pieces are measured by their bore size and typically mounted on tanks, battleships, and the like. In Stargate SG-1, they may also be mounted on spacecraft. Fire Modes: Single-shot mode only. Attacking with a cannon requires 2 half actions which need not be consecutive (thus, a pilot may use the weapon, though usually over 2 or more rounds).
+
+\phantomsection\label{veh:depthchargebays}\textbf{Depth Charge Bays:} These modified cargo areas house deep water explosives which are launched or drop-fed to attack deeper vessels. Fire Modes: Single-shot mode only. Attacking with a depth charge requires 2 half actions which need not be consecutive (thus, a pilot may use the weapon, though usually over 2 or more rounds).
+
+When launching a depth charge, the character applies his Wisdom modifier to the attack check instead of his Dexterity modifier. Each failed attack is subject to standard grenade-like deviation (see the \hyperref[sec:Attacking]{page~\pageref*{sec:Attacking}}). The attack is resolved during the round after the depth charge is dropped, on the attacker's initiative count. A depth charge launched from the side of a ship is only effective to 5 range increments horizontally, but it may alternately be sunk to attack opponents at any depth (the depth of a target isn't taken into consideration for the attack, only the target's horizontal position---if the depth charge is place at the right horizontal position, it's assumed that it sinks to the correct depth to strike the target)
+
+\phantomsection\label{veh:guidedmissilelaunchers}\textbf{Guided Missile Launchers:} These ``smart fire'' airborne projectiles are directed by one of five methods corresponding to the type of launcher requisitioned---heat-seeking, infrared-guided, radar-guided, TV-guided, or wire. In the first four cases, the weapon gains the ordnance quality corresponding with this choice (see the previous two pages for more about these qualities).
+
+Further, guided missile launchers possess both the direct fire (DF) and indirect fire (IF) qualities---the charaeter chooses which firing method he wishes to use when he makes an attack with the weapon.
+
+\textit{Fire Modes:} Single-shot mode only. Attacking with a guided missile launcher requires 2 half actions which need not be consecutive (thus, a pilot may use the weapon, though usually over 2 or more rounds).
+
+\phantomsection\label{veh:harpoonguns}\textbf{Harpoon Guns:} These simple projectile launchers are typically used for whale hunting, sea-borne boarding actions, and similar activities,
+
+\textit{Fire Modes:} Single-shot mode only. Reloading a harpoon gun requires 5 full actions When a vehicle features 1 or more harpoon guns, its pilot gains a +1 gear bonus for each character on board who declares he's firing one of the weapons during Step 1 of a vehicular scene (see \hyperref[chs:step3spendactiondice]{Step 3: Spend Action Dice}), to a maximum bonus equal to the number of harpoon guns on board. Each character who fires a harpoon gun during Step 1 forfeits 1 half action he would typically receive during Step 6.
+
+When a character scores a threat with a harpoon gun, the harpoon becomes embedded into the target, allowing the largest of the two vehicles or characters involved to drag the other (see Connected Vehicles, page \hyperref[pg:fs:155]{\pageref*{pg:fs:155}}).
+
+\phantomsection\label{veh:lasers}\textbf{Lasers:} These next-generation weapons take vehicular combat to the stars.
+
+\textit{Fire Modes:} Single-shot, burst, or strafe mode.
+
+\phantomsection\label{veh:minelayers}\textbf{Mine-Layers:} These weapons drop mines onto the ground, into water, or into space, as dictated by the ammunition chosen (see \hyperref[veh:guidedmissiles]{Guided Missiles}).
+
+\textit{Fire Modes:} Special. Laying a mine field requires 10 minutes (60 rounds) and consumes the weapon's entire ammunition load. The character chooses a 100-ft, X 100-ft. area (for a ground or water field), or a10-mile x 10-mile area (for a space field) and makes a standard attack check (the GM may wish to make this roll instead so the player doesn't know how well-saturated the area is after he's done).
+
+Thereafter, when a vehicle moves through the designated area, its pilot must make an appropriate vehicle skill check opposed by the character's attack check result. With success, the pilot makes it through the field without incident. With failure, the vehicle sets off 1 mine and suffers the weapon's listed damage. With a critical failure, the vehicle sets off 1d3+1 mines and suffers the weapon's listed damage for each. Once 3 mines (or sets of mines) are set off, a field is exhausted. Thereafter, pilots may pass through the area without having to make a vehicle skill check.
+
+A character may not choose to spread mines over the same area two or more times to increase the field's density.
+
+\phantomsection\label{veh:torpedotubes}\textbf{Torpedo Tubes:} These launchers fire submersible missiles at craft below the water line.
+
+\textit{Fire Modes:} Single-shot mode only. Attacking with a torpedo tube requires 2 half actions which need not be consecutive (thus, a pilot may use the weapon, though usually over 2 or more rounds).
+
+When launching a torpedo, the character applies his Wisdom modifier to the attack check instead of his Dexterity modifier. Each failed attack is subject to standard grenade-like deviation (see the \hyperref[sec:Attacking]{page~\pageref*{sec:Attacking}}). The attack is resolved during the round after the torpedo is fired, on the attacker's initiative count.
+
+\phantomsection\label{veh:vehicularflamethrowers}\textbf{Vehicular Flamethrowers:} Only slightly more powerful than their man-portable counterparts, these weapons are most helpful during guerrilla attacks.
+
+\textit{Fire Modes:} Single-shot or strafe mode only. Vehicular flamethrowers are subject to all standard flamethrower rules (see the Stargate SG-1 core rulebook, page 338). Any character, vehicle, building, or object that suffers 1 or more points of damage from a vehicular flamethrower attack---after hardness and damage reduction are applied---catches fire (see the Stargate SG-1 core rulebook, page 432).
+
+\phantomsection\label{veh:vehiculargrenadelaunchers}\textbf{Vehicular Grenade Launchers:} These vehicular advancements possess far greater range than man-portable models and are generally used against lightly armored vehicles and dismounted troops. Vehicular grenade launchers possess both the direct fire (DF) and indirect fire (IF) qualities---the character chooses which firing method he wishes to use when he makes an attack with the weapon.
+
+\textit{Fire Modes:} Single-shot or strafe mode only. Each strafe volley uses up only 2 shots.
+
+\phantomsection\label{veh:vehicularmachineguns}\textbf{Vehicular Machineguns:} Like their man-portable counterparts, these weapons are defined by their caliber. Light 7.62mm vehicular machine guns are used primarily to engage thin-skinned vehicles and lightly armored, dismounted personnel, while heavier models are used against other vehicles and ``vulnerable'' scenery.
+
+\textit{Fire Modes:} Burst or strafe mode only.
+
+\phantomsection\label{veh:vehicularrocketlaunchers}\textbf{Vehicular Rocket Launchers:} These weapons enjoy increased range and punch over their smaller man portable counterparts, but remain at the lower end of the vehicular ordnance spectrum.
+
+\textit{Fire Modes:} Single-shot, burst, or strafe mode only. Each autofire or burst attack uses up only 2 shots.
+
+\section{Vehicular Ordnance Ammunition}
+Vehicular weapons are requisitioned empty, and unless otherwise stated, all ammunition---including the first load---must be requisitioned separately. This section describes all types of vehicular ordnance ammunition commonly found in the Stargate SG-1 setting.
+
+\textit{Categories:} Vehicular ordnance ammunition is divided into eleven categories: bombs, cannon shells, depth charges, flamethrower fuel canisters, grenades, guided missiles, laser power crystals, machinegun bullets, mines, rockets, and torpedoes.
+
+\phantomsection\label{veh:ammunitionsize}\textbf{Ammunition Size:} No vehicular weapon may fire more than one ammunition type and size, and a vehicular weapon's bore size, missile size, etc. must be chosen when the weapon is requisitioned.
+
+\textit{Mixing Ammunition:} Unless otherwise specified, a character may never mix ammunition within one load.
+
+\oldsubsubsection*{Ammunition Descriptions}\phantomsection\label{veh:ammunitiondescriptions}
+This section contains special rules for many ordnance ammunition types. All ammunition entries are presented here and on Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide in alphabetical order, by category.
+
+\phantomsection\label{veh:bombs}\textbf{\textit{Bombs}}\par
+Bomb bays may be loaded with the following ammunition types only.
+
+\phantomsection\label{veh:fragmentation}\textbf{Fragmentation:} Each bomb in this load fills a target area with lethal metal fragments. When a character uses a bay loaded with fragmentation bombs, his attacks gain a blast increment of 5 ft. and their threat ranges are increased by 1.
+
+\phantomsection\label{veh:fuelair}\textbf{Fuel-Air:} Each bomb in this load spreads large amounts of flammable and explosive chemicals across a great area. When a character uses a bay loaded with incendiary bombs, his attacks gain a blast increment of 10 ft. Due to the explosive consumption of oxygen in their blast area, fuel-air bombs do not start fires like cluster bombs and incendiaries.
+
+\phantomsection\label{veh:highexplosive}\textbf{High-Explosive:} Each bomb in this load explodes on impact. When a character uses a bay loaded with high-explosive bombs, his attacks gain a blast increment of 10 ft.
+
+\textbf{High-Explosive Anti-Tank:} Each bomb in this load is tipped with a shaped charge to penetrate heavy armor. When a character uses a bay loaded with high-explosive anti-tank bombs, his attacks gain the armor-defeating quality (see page \hyperref[pg:core:324]{\pageref*{pg:core:324}}). Further, if the character scores a threat with his attack, he must spend 1 less action die to activate the threat as a critical,
+
+\phantomsection\label{veh:incendiary}\textbf{Incendiary:} Each bomb in this load is filled with a napalm-like mixture that splashes out across a wide area upon impact. When a character uses a bay loaded with incendiary bombs, his attacks gain a blast increment of 5 ft. Further, any character, vehicle, building, or object that suffers 1 or more points of damage from an incendiary attack---after hardness and damage reduction are applied---catches fire (see the Stargate SG-1 core rulebook, page 432).
+
+\phantomsection\label{veh:iron}\textbf{Iron:} Each bomb in this load is akin to the classic ``Fat Man'' and ``Little Boy''-style bombs used at the end of World War II. When a character uses a bay loaded with iron bombs, his attacks gain a damage value and blast increment determined by each bomb's weight (see Table~\ref{tab:master-vehicle-guide}; Master Vehicle Guide).
+
+\phantomsection\label{veh:minedropping}\textbf{Mine-Dropping:} Each bomb in this load spreads large numbers of anti-personnel mines across a great area. When a character successfully uses a bay loaded with minedropping bombs, all rules for using a mine-layer apply (see previous page), except that the resulting mine field is 50-ft. x 50-ft. (when using a localized bay), 100-ft. x 100-ft. (when using a standard bay), or 200-ft. X 200-ft. (when using a tactical bay). When triggered, each mine inflicts damage as determined by the bomb's type (see Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide).
+
+\phantomsection\label{veh:naquadah}\textbf{Naquadah:} Each bomb in this load is powered by the same incredible fuel source as the Stargate network. When a character uses a bay loaded with naquadah bombs, his error ranges are increased by 4 and his attacks gain a damage value and blast increment determined by each bomb's weight (see Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide).
+
+\phantomsection\label{veh:naquadria}\textbf{Naquadria:} Each bomb in this load is powered by naquadah's highly unstable yet exceedingly powerful relative mineral. When a character uses a bay loaded with naquadria bombs, his error ranges are increased by 8 and his attacks gain a damage value and blast increment determined by each bomb's weight (see Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide).
+
+\phantomsection\label{veh:precision}\textbf{Precision:} Each bomb in this load features a self correcting guidance system. When a character uses a bay loaded with precision bombs, his threat ranges are increased by 1, his error ranges are decreased by 1, and his attacks gain a damage value and blast increment determined by each bomb's weight (see Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide),
+
+\phantomsection\label{veh:cannonshells}\textbf{\textit{Cannon Shells}}\par
+Cannons may be loaded with the following ammunition types only.
+
+\phantomsection\label{veh:armorpiercing}\textbf{Armor-Piercing (AP):} When a character uses a Cannon loaded with armor-piercing shells, his attacks gain the armor-piercing quality (see page \hyperref[pg:core:324]{\pageref*{pg:core:324}}).
+
+\phantomsection\label{veh:beehive}\textbf{Beehive:} This cannon shell bursts into a cloud of smaller projectiles near the target, shredding everything in its path. When a character uses a cannon loaded with beehive shells, his attacks gain the anti-personnel ordnance quality (see \hyperref[veh:ordnancequalities]{Ordnance Qualities}) and a blast increment of 10 ft
+
+\phantomsection\label{veh:discardingsabot}\textbf{Discarding Sabot (DS):} This cannon shell utilizes a super-dense penetrator accelerated to high speeds by use of a Sabot (an inertia-absorbing shell that falls away after the round is fired). When a character uses acannon loaded with discarding sabot shells, his attacks gain the armor-defeat ing quality (see page \hyperref[pg:core:324]{\pageref*{pg:core:324}}). Further, his range increment is increased by 50 ft.
+
+\phantomsection\label{veh:finstabilized}\textbf{Fin-Stabilized (FS):} This cannon shell features fins to improve its accuracy. When a character uses a cannon loaded with fin-stabilized shells, he gains a +1 gear bonus with his attack checks
+
+\itemanchor{highexplosivehe}\textbf{High-Explosive (HE):} This cannon shell explodes on impact. When a character uses a cannon loaded with highexplosive shells, his attacks gain a blast increment of 10 ft.
+
+\phantomsection\label{veh:highexplosiveantitank}\textbf{High-Explosive Anti-Tank (HEAT):} This cannon shell is tipped with a shaped charge to penetrate heavy armor. When a character uses a cannon loaded with high-explosive anti-tank shells, his attacks gain the armor-defeating quality (see page \hyperref[pg:core:324]{\pageref*{pg:core:324}}). Further, if the character scores a threat with his attack, he must spend 1 less action die to activate the threat as a critical.
+
+\phantomsection\label{veh:whitephosphorus}\textbf{White Phosphorus (WP):} This cannon shell sends out a high-temperature chemical shower on impact. White phosphorous burns extremely hot and bright, and has a gruesome tendency to cling to human flesh---it must be shaved off the bodies of those who survive the initial blast. When a character uses a cannon loaded with white phosphorus shells, his attack gains a blast increment of 5 ft. Further, the target suffers only \textonehalf{} the cannon's listed damage when hit (rounded down), but he must also make a  successful Fortitude save (DC 15) or become blinded for 1d6 rounds by the substance's searing brightness. At the start of each round thereafter, the target suffers another \textonehalf{} the cannon's listed damage (rounded down). This process continues for 20 rounds or until the character or someone else makes a successful First Aid check (DC 18). This skill check requires 2 full actions to perform. Vehicles and scenery are automatically set on fire by white phosphorous (see the Stargate SG-1 core rulebook, page 432).
+
+\phantomsection\label{veh:depthcharges}\textbf{\textit{Depth Charges}}\par
+Depth charge bays may be loaded with only one ammunition type, which possesses a blast increment of 20 ft. underwater or 10 ft. in air or on the surface.
+
+\phantomsection\label{veh:flamethrowerfuelcanisters}\textbf{\textit{Flamethrower Fuel Canisters}}\par
+Vehicular flamethrowers may be loaded with only one ammunition type, as listed on Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide (see Table~\ref{tab:master-vehicle-guide}),
+
+\phantomsection\label{veh:grenades}\textbf{\textit{Grenades}}\par
+Vehicular grenade launchers may be loaded with the following ammunition types only.
+
+\phantomsection\label{veh:concussion}\textbf{Concussion:} This grenade explodes with blunt force that's brutally effective---and yet not often lethal---against personnel. When a character uses a launcher loaded with concussion grenades, his attacks inflict subdual damage and gain a blast increment of 10 ft.
+
+\phantomsection\label{veh:grenade-fragmentation}\textbf{Fragmentation:} This grenade fills the target area with lethal metal fragments. When a character uses a launcher loaded with fragmentation grenades, his attacks gain a blast increment of 5 ft. and their threat ranges are increased by 1.
+
+\textbf{Incendiary:} This grenade is filled with a napalm-like mixture that splashes out across a wide area upon impact. When a character uses a jauncher loaded with incendiary grenades, his attacks gain a blast increment of 5 ft. Further, any character, vehicle, building, or object that suffers 1 or more points of damage from an incendiary attack---after hardness and damage reduction are applied---catches fire (see the Stargate SG-1 core rulebook, page 432).
+
+\textbf{White Phosphorus (WP):} This grenade sends out a hightemperature chemical shower on impact. White phosphorous burns extremely hot and bright, and has a gruesome tendency to cling to human flesh---it must be shaved off the bodies of those who survive the initial blast. When a character uses a launcher loaded with white phosphorus grenades, his attack gains a blast increment of 5 ft. Further, the target suffers only \textonehalf{} the cannon's listed damage when hit (rounded down), but he must also make a successful Fortitude save (DC 15) or become blinded for 1d6 rounds by the substance's searing brightness. At the start of each round thereafter, the target suffers another \textonehalf{} the cannon's listed damage (rounded down). This process continues for 20 rounds or until the character or someone else makes a successful First Aid check (DC 18). This skill check requires 2 full actions to perform. Vehicles and scenery are automatically set on fire by white phosphorous (see the Stargate SG-1 core rulebook, page 432).
+
+\phantomsection\label{veh:guidedmissiles}\textbf{\textit{Guided Missiles}}\par
+Guided missile launchers may be loaded with the following ammunition types only.
+
+\textbf{Fragmentation:} This missile fills the target area with lethal metal fragments. When a character uses a launcher loaded with fragmentation missiles, his attacks gain a blast increment of 5 ft. and their threat ranges are increased by 1.
+
+\textbf{High-Explosive (HE):} This missile explodes on impact. When a character uses a launcher loaded with high-explosive missiles, his attacks gain a blast increment of 10 ft.
+
+\textbf{High-Explosive Anti-Tank (HEAT):} This missile is tipped with a shaped charge to penetrate heavy armor. When a character uses a launcher loaded with highexplosive anti-tank missiles, his attacks gain the armordefeating quality (see page \hyperref[pg:core:324]{\pageref*{pg:core:324}}). Further, if the character scores a threat with his attack, he must spend. less action die to activate the threat as a critical.
+
+\phantomsection\label{veh:kinetic}\textbf{Kinetic:} This missile travels at an extremely high speed, making it more difficult to dodge its attacks and helping the projectile to pierce the target more cleanly. When a character uses a launcher loaded with kinetic missiles, he gains a +1 gear bonus with his attack checks,
+
+\phantomsection\label{veh:harpoons}\textbf{\textit{Harpoons}}\par
+Harpoons may be loaded with only one ammunition type, which has no cost. The character is simply assumed to have as much ammunition as he needs unless space restrictions or the GM dictate otherwise.
+
+\phantomsection\label{veh:laserpowercrystals}\textbf{\textit{Laser Power Crystals}}\par
+Lasers may be loaded with the following ammunition types only.
+
+\phantomsection\label{veh:flawed}\textbf{Flawed:} This crystal reduces the weapon's ammunition capacity to \textonehalf{} standard (rounded down).
+
+\phantomsection\label{veh:standard}\textbf{Standard:} This crystal applies no modifiers to the weapon.
+
+\phantomsection\label{veh:flawless}\textbf{Flawless:} This crystal increases the weapon's ammunition capacity to 2$\times$ standard.
+
+\phantomsection\label{veh:machinegunbullets}\textbf{\textit{Machinegun Bullets}}\par
+Vehicular machineguns may be loaded with any standard bullet type (see page \hyperref[pg:core:337]{\pageref*{pg:core:337}}). or the following additional type.
+
+\phantomsection\label{veh:depleteduranium}\textbf{Depleted Uranium (DU):} These bullets are made from an extremely dense lead isotope that provides exceptional killing power against vehicles. When a character uses a machinegun loaded with depleted uranium bullets, his attacks gain the armor-defeating quality (see page \hyperref[pg:core:324]{\pageref*{pg:core:324}}). Further, the character's threat ranges are increased by 1. Finally, any character, vehicle, building, or object that suffers 1 or more points of damage from a depleted uranium attack---after hardness and damage reduction are applied---catches fire (see the Stargate SG-1 core rulebook, page 432).
+
+\phantomsection\label{veh:mines}\textbf{\textit{Mines}}\par
+Mine-layers may be loaded with the following ammunition types only.
+
+\textbf{Anti-Vehicle:} This mine is used as part of a ground field (see \hyperref[veh:ordnancedescriptions]{Ordnance Descriptions}), exploding when a ground vehicle passes over it, inflicting damage to the target's typically weak underbelly.
+
+\phantomsection\label{veh:floating}\textbf{Floating:} This mine is used as part of a space or water field (see \hyperref[veh:ordnancedescriptions]{Ordnance Descriptions}). In the latter case, it may be deployed at depths to threaten submarines (per the standard mine-laying rules) or the like,
+
+\phantomsection\label{veh:rockets}\textbf{\textit{Rockets}}\par
+Rocket launchers may be loaded with the following ammunition types only.
+
+\textbf{Fragmentation:} This rocket fills the target area with lethal metal fragments. When a character uses a launcher loaded with fragmentation rockets, his attacks gain a blast increment of 5 ft. and their threat ranges are increased by 1.
+
+\textbf{High-Explosive (HE):} This rocket explodes on impact. When a character uses a launcher loaded with high-explosive rockets, his attacks gain a blast increment of 10 ft,
+
+\textbf{High-Explosive Anti-Tank (HEAT):} This rocket is tipped with a shaped charge to penetrate heavy armor. When a character uses a launcher loaded with highexplosive anti-tank rockets, his attacks gain the armordefeating quality (see page \hyperref[pg:core:324]{\pageref*{pg:core:324}}). Further, if the character scores a threat with his attack, he must spend 1 less action die to activate the threat as a critical.
+
+\textbf{Kinetic:} This rocket travels at an extremely high speed, making it more difficult to dodge its attacks and helping the projectile to pierce the target more cleanly. When a character uses a launcher loaded with kinetic rockets, he gains \& +1 gear bonus with his attack checks.
+
+\phantomsection\label{veh:torpedoes}\textbf{\textit{Torpedoes}}\par
+A torpedo tube may only be loaded with one ammunition type, based on its size (mini, light, or heavy), as follows.
+
+\phantomsection\label{veh:mini}\textbf{Mini:} This torpedo possesses a blast increment of 20 ft. underwater or 10 ft. in air or on the surface.
+
+\phantomsection\label{veh:light}\textbf{Light:} This torpedo possesses a blast increment of 30 ft. underwater or 15 ft. in air or on the surface.
+
+\phantomsection\label{veh:heavy}\textbf{Heavy:} This torpedo possesses a blast increment of 40 ft. underwater or 20 ft. in air or on the surface,
+
+\section{Vehicle Descriptions}
+This section contains special rules for many vehicles (some have no special rules beyond their Master Vehicle Guide table entries and the general rules for their vehicle type). Unless otherwise stated, all qualities, modifications, and ordnance described within each vehicle entry is merely a recommendation, and must be requisitioned --- and paid for --- separately of the vehicle.
+
+All vehicles entries are presented here in alphabetical order for ease of reference, while Table~\ref{tab:master-vehicle-guide}: Master Vehicle Guide collects them by category.
+
+\itemanchor{asgardchariot}\textbf{Asgard Chariot:} This vehicle is unique in that it requires no crew --- powered by four neutrino ion generators and an advanced computer interface, the entire ship may be controlled by one Asgard. Each chariot features reinforced shield systems and powerful weapon batteries, making them more than a match for most Goa'uld galaxy class cruisers. Asgard chariots are extremely fast and capable of crossing the galaxy in very little time. The war with the Replicators has drastically reduced the number of available chariots, however, making them a rarity within the universe for a good time thereafter.
+
+\itemanchor{asgardmothership}\textbf{Asgard Mother Ship:} One of the most powerful and destructive vehicles in the known universe, this is the pinnacle of Asgard spacecraft design. Immense and capable of bringing awesome ordnance to bear, this ship is nonetheless exceedingly fast, capable of advanced faster-than-light (FTL) travel outside combat. Known advancements include transporters capable of plucking targets from a nearby planet's surface without special gear or a target signal and holographic emitters with extraordinary range. The mother ship most commonly encountered by the SGC is the \textit{Biliskner}.
+
+\itemanchor{boosterpod}\textbf{Booster Pod:} Similar to a jet pack, this item is strapped to a character's back, providing him with propulsion when venturing into space with only a suit.
+
+\itemanchor{camel}\textbf{Camel:} Camels may not be trained to attack, but may attack on their own if provoked (per the GM's discretion).
+
+
+\phantomsection\label{veh:animalstatistics}\textbf{Animal Statistics:} CR 1. SZ: L; Spd 40 ft.; Def: 13; v/wp: 15/15; Init: +0; Atk: Hoof/kick +1 (dmg 1d6+3 subdual): Face: 1 square; Reach 1 square; SA None; SQ None; SV Fort +6, Ref +2, Will +4; Str 14, Dex 10, Con 17, Int 2, Wis 12, Cha 6: Skills: Listen +3, Spot +3.
+
+\phantomsection\label{veh:dronedragonfly}\textbf{Drone, Dragonfly:} This ``micro-drone'' is only 2 to 3 inches long, able to drift on the breeze or maneuver with slight movements of its plastic wings. It's almost impossible to notice at a distance of more than 10 ft., gaining a +20 gear bonus with Hide checks made when not in motion, but it's also fragile and easily jammed.
+
+\phantomsection\label{veh:droneeel}\textbf{Drone, Eel:} This drone is frequently used for underwater recon and to deliver modest explosive loads (up to 5 Ibs,). Any such explosive load must be requisitioned separately.
+
+\phantomsection\label{veh:droneexplosiveordnancedisposal}\textbf{Drone, Explosive Ordnance Disposal (EOD):} This heavy tracked drone is used to approach and disable powerful explosives from a distance. It's equipped with a set of waldos to manipulate the explosives and may be requisitioned with the weapon cradle modification at no extra cost (see \hyperref[veh:modificationdescriptions]{Modification Descriptions}),
+
+\phantomsection\label{veh:dronehoverpod}\textbf{Drone, Hover Pod:} Using ducted air and internal fans to float, this two- to three-foot disc or globe is large enough to mount a single rifle, SMG, or shotgun, or a pair of handguns,
+
+\phantomsection\label{veh:droneminichopper}\textbf{Drone, Mini-Chopper:} This rotor-wing platform is designed to port up to 10 lbs. of gear, typically surveillance equipment and explosives,
+
+\phantomsection\label{veh:dronemobileanalyticlaboratoryprobe}\textbf{Drone, Mobile Analytic Laboratory Probe (MALP):} The MALP is the first SGC team member to explore most planets. Controlled by remote, this wheeled vehicle is sent through the Stargate toscout the area ahead, make sure the gate isn't buried or covered, and confirm it's safe for a team to follow. The MALP is equipped and programmed to collect minor data concerning a target world's atmosphere, temperature, known toxins, and like information, and send it back via radio signal to Earth. MALPs are not built to enter combat, though they are occasionally improved with a weapon cradle (the cest of which is paid separately from the drone). For more information about MALP drones, see the Stargate SG-1 core rulebook, page 343.
+
+\phantomsection\label{veh:dronemobileattackturret}\textbf{Drone, Mobile Attack Turret (MAT):} The SGC's MAT drone is essentially a FRED unit outfitted with larger engine capacity and a rotating weapon turret. The operator pilots the turret along the vehicle using a simplified control stick assembly. The MAT is incapable of movement during any round when its weapon is fired; likewise, its weapon may not be used during a vehicular scene unless the MAT is immobile.
+
+\phantomsection\label{veh:droneoceanseeker}\textbf{Drone, Ocean Seeker:} This fan-driven camera pod is used for undersea exploration by various Earth companies around the world. While somewhat ponderous, this drone is capable of exceptionally deep dives and features a vacuum hose and blowers to clear seabed debris, along with remote operation waldos and superior mapping sonar that grants a +2 gear bonus with all Surveillance checks made underwater.
+
+\phantomsection\label{veh:dronepatrolskimmer}\textbf{Drone, Patrol Skimmer:} About the size of a 1-man hovercraft, this drone is often armed for use as a mobile security platform.
+
+\phantomsection\label{veh:dronerover}\textbf{Drone, Rover:} This small, wheeled drone features a video camera, a robotic arm, and a built-in lockpick kit, allowing its operator to use the Open Lock skill remotely without suffering the -4 gear penalty for not possessing the proper kit (see the Stargate SG-1 core rulebook, page 299). The character must still contend with the drone penalties to skill checks, however (see \hyperref[sec:Vehicle and Ordnance Classes]{Vehicle and Ordnance Classes}).
+
+\phantomsection\label{veh:dronescorpion}\textbf{Drone, Scorpion:} The result of an attempt by the Russians to ``domesticate'' Replicators, this 5-inch long device resembles a robotic scorpion, skittering about on a set of sharp miniature legs. The scorpion's stinger is in fact a hypodermic needle that may administer 1 one dose of any disease or poison the character loads into the drone. This disease or poison must be requisitioned separately from the drone. This drone does not share in the Replicators' ability to reproduce itself.
+
+\phantomsection\label{veh:droneunmannedairbornevehicle}\textbf{Drone, Unmanned Airborne Vehicle (UAV):} The SGC relies upon this airborne drone to scout the surrounding terrain and settlements out to miles in any direction from the gate. Quick, agile, and small, the UAV can cover ground much more quickly than any other option typically available to the SGC. Heavy ground vegetation and other obstructions can render a UAV next to useless, however. For more information about UAV drones, see the Stargate SG-1 core rulebook, page 343.
+
+\phantomsection\label{veh:elephant}\textbf{Elephant:} When trained to attack, an elephant may be directed to trample up to 4 opponents of Large size or smaller within the elephant's standard move, charge, or run range (as appropriate to the situation). This requires the character to perform 1 full round attack action. The rider makes a separate attack roll against each target with his Handle Animal skill (applying his Charisma modifier). With each successful hit, the elephant inflicts 2d8+15 normal damage.
+
+\textbf{Animal Statistics:} CR 8. SZ: H; Spd: 40 ft.; Def: 11; v/wp: 60/22; Init: +0; Atk: body/slam +12 (dmg 2d6+10 normal, error 1, threat 20), tusk/gore +12 (dmg 2d8+15 normal, error 1, threat 20); Face: 1 square; Reach: 1 square; SA: trample (see above); SQ: hardness 1/---; SV Fort +8, Ref +2, Will +4; Str 30, Dex 10, Con 24, Int 2, Wis 12, Cha 6; Skills: Listen +6, Spot +6.
+
+\phantomsection\label{veh:fieldremoteexpeditionarydevice}\textbf{Field Remote Expeditionary Device (FRED):} This self-propelled cargo transport unit is primarily used to move supplies across rough terrain. For more information, see page \hyperref[pg:core:343]{\pageref*{pg:core:343}}.
+
+\phantomsection\label{veh:goauldalkeshbomber}\textbf{Goa'uld Al-kesh Bomber:} This mid-range Goa'uld bomber is the largest of the System Lords' assault craft, capable of carrying a devastating array of weapons and featuring a powerful cloaking device that reliably shields the vehicle from proximity sensors (see \hyperref[veh:qualitydescriptions]{Quality Descriptions}). Equipped with a ring transportation system for rapid Jaffa assault and typically armed with naquadah bomb bays, laser turrets, and squadrons of death gliders, the al-kesh is one of the most formidable opponents faced by the SGC.
+
+\phantomsection\label{veh:goaulddeathglider}\textbf{Goa'uld Death Glider:} The most commonly encountered Goa'uld vehicle, this two-seat attack craft is a versatile combatant both in space and within an atmosphere. Death gliders are held aloft by ion jets, allowing them to hover and land, though they are too small to power a hyperspace window generator and therefore cannot attain interstellar flight on their own. Typically armed with twin energy weapons, death gliders are known to bombard cover to root out enemy troops and to tear apart local scenery until there's nowhere to hide. Two generations of death glider trouble SGC teams. The classic model is larger, less agile, and though better armored, a less efficient killing machine.
+
+\begin{sidebox}{Dominion Point Costs for Goa'uld Vessels}
+The \textit{System Lords} sourcebook contains rules for building a Goa'uld empire, using Dominion Points to allocate various resources. The following table details Dominion Point costs for Goa'uld vessels. Each cost includes a full complement of crew and basic resources (fuel, ammunition, etc.). Ships are generally considered Offensive Military holdings (see \textit{System Lords}, page 169 of \textit{First Steps}), and follow the same parameters as those holding types --- with the exception of cost, noted on the table below:
+
+\begin{center}\small\rowcolors{2}{white}{stargateblue}
+\begin{tabularx}{0.9\linewidth}{>{\raggedright\arraybackslash}X c}
+\textbf{Ship Type} & \textbf{Dominion Point Cost}\\
+Teltac transport ship & 1\\
+20 death gliders (either type)* & 4\\
+Pyramid cruiser & 5\\
+Al-kesh bomber & 5\\
+Ha'tak mother ship & 25\\
+Super pyramid mother ship & 35\\
+\end{tabularx}\end{center}
+
+{\footnotesize * Death gliders are purchased in flight wings of 20. Each wing must be linked to another offensive military holding --- either a fixed holding, a pyramid cruiser, a ha'tak, or a super pyramid mother ship. They receive no reduction in DP cost for this.\par}
+\end{sidebox}
+
+\phantomsection\label{veh:goauldhatakmothership}\textbf{Goa'uld, Ha'tak Mother Ship:} The dreaded Goa'uld mother ship has the most destructive complement of weaponry, the largest transport area, and the greatest resources of any within the System Lords' arsenal. Each ha'tak consists of two parts---a pyramid landing ship and a super-structure base station. The former can detach and descend to a planet's surface, often to link up with a landing platform resembling Earth's Great Pyramids. On its own, the pyramid is capable of travelling 10 times the speed of light, while the base station's power source and hyperdrive propel it or both halves much faster. He'taks used as System Lord strongholds are known to carry Stargates and sarcophagi on board.
+
+\phantomsection\label{veh:goauldteltactransportship}\textbf{Goa'uld Teltac Transport Ship:} This slow-moving cargo ship is ill-suited for interstellar travel, ard is instead limited primarily to short hops within friendly territory. The teltac's true advantage is versatility---with lots of adaptable space on board, the vehicle can accept up to dozens of improvements, and can even be equipped as a rudimentary warship when required. The Tok'ra use teltac ships as high-speed scouts. The Goa'uld use them to haul cargo, including slaves and unrefined naquadah. System Lords use them for infiltration and diversionary tactics. With the proper engineer, a teltac can do it all.
+
+Most teltacs feature low-intensity cloaking devices, limited shielding, transportation rings, escape pods, and airlocks (a rarity in Goa'uld spacecraft design),
+
+\phantomsection\label{veh:goauldsuperpyramidmothership}\textbf{Goa'uld Super Pyramid Mother Ship:} While the ha'tak mother ship is the backbone of the System Lords' interstellar warship fleets, the need sometimes arises for a vessel of truly magnificent size and power. This vessel answers that call, dwarfing all other Goa'uld craft in both scale and combat prowess. Unlike the ha'tak, this vessel cannot separate from its super-structure, and therefore cannot land.
+
+\phantomsection\label{veh:hangglider}\textbf{Hang Glider:} This vehicle must be launched off a platform---such as a building or cliff---of no less than 100 ft. in height. It can remain airborne for a maximum number of hours equal to the pilot's ranks in the Pilot skill.
+
+\phantomsection\label{veh:horsearabian}\textbf{Horse, Arabian:} When trained to attack, an Arabian horse may be directed to rear up and come down on top of, or kick at, 1 opponent per round. This requires the character to perform 1 half action attack. The rider makes an attack roll against the target with his Handle Animal skill (applying his Charisma modifier). With a successful hit, the horse inflicts 1d6+4 normal damage.
+
+\textbf{Animal Statistics:} CR 2. SZ: L; Spd: 60 ft.; Def: 14; v/wp: 30/12; Init: +5; Atk: hoof/kick +5 (dmg 1d6+4 normal, error 1, threat 20), mouth/bite +5 (dmg 1d4+2 normal, error 1, threat 20); Face: 1 square; Reach: 1 square; SA: None; SQ: None; SV Fort +5, Ref +5, Will +1; Str 16, Dex 18, Con 14, Int 3, Wis 12, Cha 8; Skills: Listen +6, Spot +6, Swim +4.
+
+\phantomsection\label{veh:horsepony}\textbf{Horse, Pony:} Much smaller than any horse, ponies cannot attack when carrying a rider.
+
+\textbf{Animal Statistics:} CR 1. SZ: M; Spd 35 ft.; Def: 12; v/wp: 10/10; Init: +1; Atk: hoof/kick +1 (dmg 1d3+1 subdual); Face: 1 square; Reach 1 square; SA None; SQ None; SV Fort +2, Ref +2, Will +0; Str 13, Dex 13, Con 12, Int 2, Wis 11, Cha 4; Skills: Listen +5, Spot +5.
+
+\phantomsection\label{veh:horseracing}\textbf{Horse, Racing:} Racing horses are bred and trained for speed, and may not be trained to attack
+
+\textbf{Animal Statistics:} CR 1, SZ: L; Spd 80 ft.; Def: 14; v/wp: 12/10; Init: +3; Atk: None; Face: 1 square; Reach: 1 square; SA None; SQ None; SV Fort +0, Ref +6, Will +1; Str 12, Dex 16, Con 10, Int 2, Wis 12, Cha 8: Skills: Listen +5, Spot +5.
+
+\phantomsection\label{veh:horseriding}\textbf{Horse, Riding:} When trained to attack, a common domesticated horse may be directed to rear up and come down on top of, or kick at, 1 opponent per round. This requires the character to perform 1 half action attack. The rider makes an attack roll against the target with his Handle Animal skill (applying his Charisma modifier). With a successful hit, the horse inflicts 1d6+2 normal damage.
+
+\textbf{Animal Statistics:} CR 1. SZ: L; Spd 40 ft.; Def: 13; v/wp: 20/12; Init: +2; Atk: hoof/kick +2 (dmg 1d6+2 normal, error 1, threat 20); Face: 1 square; Reach: 1 square; SA None; SQ None; SV Fort +4, Ref +3, Will +1; Str 14, Dex 14, Con 12, Int 2, Wis 12, Cha 6; Skills: Listen +5, Spot +5.
+
+\phantomsection\label{veh:horseunbroken}\textbf{Horse, Unbroken:} This horse may not be trained to attack, but it may be convinced to do so once per round with a successful Handle Animal check (DC 15). When convinced to attack, an unbroken horse rears up and comes down on top of, or kicks at, 1 opponent. This requires the character to perform 1 half action attack. The rider makes an attack roll against the target with his Handle Animal skill (applying his Charisma modifier). With a successful hit, the horse inflicts 1d6+2 normal damage.
+
+\textbf{Animal Statistics:} CR 1. SZ: L; Spd 40 ft.; Def: 13; v/wp: 20/12; Init: +0; Atk: hoof/kick +2 (dmg 1d6+2 normal, error 1, threat 20); Face: 1 square; Reach 1 square; SA None; SQ None; SV Fort +4, Ref +3, Will +1; Str 14, Dex 14, Con 12, Int 2, Wis 12, Cha 6; Skills: Listen +5, Spot +5.
+
+\phantomsection\label{veh:horsework}\textbf{Horse, Work:} Work horses are bred and trained for labor, and may not be trained to attack.
+
+\textbf{Animal Statistics:} CR 1. SZ: L; Spd 40 ft.; Def: 12; v/wp: 20/10; Init: +2; Atk: hoof/kick +2 (dmg 1d6+2 normal, error 1, threat 20); Face: 1 square; Reach 1 square; SA None; SQ None; SV Fort +4, Ref +3, Will +1; Str 14, Dex 14, Con 12, Int 2, Wis 12, Cha 6; Skills: Listen +5, Spot +5.
+
+\phantomsection\label{veh:hotairballoon}\textbf{Hot Air Balloon:} A hot air balloon drifts on the wind, moving according to the weather (per the GM's discretion). The vehicle's pilot may not choose maneuvers, and the vehicle automatically loses the opposed maneuver check during each round of any vehicular scene.
+
+\phantomsection\label{veh:jetski}\textbf{Jet Ski:} Unless the character is secured, any critical failure on a jet ski results in the character being thrown free, and skidding to a stop, suffering 146 points of subdual damage per 2 MPH of current velocity.
+
+\phantomsection\label{veh:muleox}\textbf{Mule/Ox:} This stable but slow pack animal is perfectly suited for prolonged travel, but not very well-equipped to attempt any attack action.
+
+\textbf{Animal Statistics:} CR 1. SZ: L; Spd 30 ft.; Def: 10; v/wp: 20/14; Init: +1; Atk: hoof/kick +2 (dmg 1d4+3 normal, threat 20); Face: : square; Reach 1 square; SA None; SQ None; SV Fort +5, Ref +3, Will +0; Str 16, Dex 13, Con 17, Int 2, Wis 11, Cha 6; Skills: Listen +5, Spot +5.
+
+\phantomsection\label{veh:parasail}\textbf{Parasail:} This vehicle must be towed into the air by an airplane (of any size). It can remain airborne for a maximum number of hours equal to the pilot's ranks in the Balance skill.
+
+\phantomsection\label{veh:probes}\textbf{Probes:} These compact space drones are designed to collect critical data and transmit it back to their home ship. Often, they are not retrieved after use, but instead left to drift in the cold waste. A probe of any caliber may be rigged to work in tandem with a vehicle's proximity sensors, granting an additional +1 gear bonus per dedicated probe with all Search checks made using the system (see \hyperref[veh:qualitydescriptions]{Quality Descriptions}). A probe dedicated to this action may not provide any other data, nor may it be used to perform any other action.
+
+\phantomsection\label{veh:submersiblesledoneman}\textbf{Submersible Sled, One-Man:} This one-man jet sled is designed to tow 1 character through any underwater environment. The character must grasp the sled's rail when towed, occupying one of his hands.
+
+\phantomsection\label{veh:submersiblesledteam}\textbf{Submersible Sled, Team:} This team-size jet sled is designed to tow up to 4 characters through any underwater environment. Each character must grasp the sled's rail when towed, occupying one of his hands. A shallow step at the sled's back end grants.a +1 circumstance bonus with Balance checks made while standing on the vehicle.
+
+\phantomsection\label{veh:x301interceptor}\textbf{X-301 Interceptor:} Built from a union of Earth technology and two crashed death gliders, the X-301 was America's first foray into Goa'uld-style combat spacecraft. Essentially a retrofitted death glider, the X-301 was altered to carry naquadah-enhanced missiles and act as a first line of space defense against Goa'uld incursion. Unfortunately, after Teal'c's betrayal lead many other Jaffa to rebel against Apophis, all death gliders were refit with a homing device to return them to their System Lord. The X-301 was abandoned after this homing device activated and nearly cost Col. O'Neill and Teal'c their lives.
+
+\phantomsection\label{veh:x302hyperspacefighter}\textbf{X-302 Hyperspace Fighter:} The second generation of Earth's space combat vessels incorporates stolen and reverse-engineered System Lord data to counter death gliders in the field. This purely human design falls short of the death glider design in many ways, the most noteworthy of which being its need to employ multiple engine burns to reach orbit. It's most noteworthy achievement was supposed to be its hyperdrive, but early tests proved incapable of generating a stable hyperspace passage. The X-302 features four different sets of engines---air-breathing jets, modified aerospikes for use at high altitudes, a rocket booster, and a naquadria-powered hyperspace window generator. The temperamental nature of the naquadria-powered hyperspace window generator remains one of the few stumbling blocks of the design.
+
+\phantomsection\label{veh:x303prometheus}\textbf{X-303 Prometheus:} The latest evolution of Earth's naturalized alien technology, the X-303 Prometheus is a much larger ship than any of its predecessors. It features a naval-like design and operation, and is entirely selfcontained, capable of taking to the stars for extended periods, even well outside the Earth's solar system. The X-303's hull consists of a trinium alloy, making it exceptionally durable and lightweight and the majority of its systems are automated, allowing it to be flown by a small crew. Even so, the Prometheus is large enough to house several times its required crew. Aring transportation system has been installed, along with a recovery/launch bay to handle vessels such as the X-302.

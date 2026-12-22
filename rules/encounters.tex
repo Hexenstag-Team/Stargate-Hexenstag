@@ -1,0 +1,125 @@
+% Encounters: encounter distance and awareness.
+% Rebuilt from the scan of the core rulebook, pages 392-394 (GM chapter).
+
+\section{Encounters}\label{sec:encounters}
+\phantomsection\label{pg:core:392}
+When an encounter begins, the GM should immediately determine two critical factors---encounter distance (the distance between two or more converging groups) and awareness (each group's knowledge of the other groups' presence and locations).
+
+\oldsubsubsection*{Encounter Distance}
+The starting distance between two groups is determined by the circumstances of the meet and whether the encounter is happening indoors or outdoors, with visibility applying a multiplier to this base distance, as follows.
+
+\begin{coltable}{Starting Encounter Distance\label{tab:encounter-distance}}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{0.42\linewidth}}
+\textbf{Condition} & \textbf{Starting Encounter Distance}\\
+Encounter happens indoors & Line of sight\\
+\multicolumn{2}{l}{\textit{Encounter happens outdoors\ldots}}\\
+\subrow Plains or desert & 6d6 $\times$ 20 ft.\\
+\subrow Scrub & 4d6 $\times$ 10 ft.\\
+\subrow Forest & 3d6 $\times$ 10 ft.\\
+\subrow Jungle, swamp, or hills & 2d6 $\times$ 10 ft.\\
+\subrow Mountains or tundra & 6d6 $\times$ 5 ft.\\
+\multicolumn{2}{l}{\textit{Visibility*\textsuperscript{\dag}}}\\
+\subrow \textonequarter{} concealment & $\times$ \textthreequarters\\
+\subrow \textonehalf{} concealment & $\times$ \textonehalf\\
+\subrow \textthreequarters{} concealment & $\times$ \sfrac{1}{3}\\
+\subrow \sfrac{9}{10} concealment & $\times$ \textonequarter\\
+\subrow Total concealment & Starting Distance = 1d6 $\times$ 5 ft.\\
+\hiderowcolors\multicolumn{2}{p{0.95\linewidth}}{\footnotesize * Apply \textit{only} the modifier for the lowest concealment from which \textit{both} groups benefit.}\\
+\multicolumn{2}{p{0.95\linewidth}}{\footnotesize \textsuperscript{\dag} All results should be rounded down to the nearest 5-ft. increment (minimum 5 ft.)}\\
+\end{coltable}
+
+An encounter's starting distance should be used to determine range penalties until one or more characters move (see page \hyperref[pg:core:372]{\pageref*{pg:core:372}}).
+
+\oldsubsubsection*{Awareness}\phantomsection\label{enc:awareness}
+When a character can see, hear, or otherwise sense a potential opponent, he is considered to be aware of that opponent. This is likewise true when an entire group of characters can see, hear, or otherwise sense a potential opponent group. The key word in both of these cases is ``opponent.'' In many cases (e.g. ambushes), one group of characters may not know that another group of characters they can see or hear intends to do them wrong, making them unaware of their opponents' motives---and therefore vulnerable to a surprise attack or action.
+
+Each encounter begins in one of the following ways, based on each group's awareness of its opponents' presence and motives.
+
+\oldsubsubsection*{No Groups Aware of Each Other}\phantomsection\label{pg:core:393}
+In this type of encounter, two or more opponent groups happen upon one another unexpectedly, offering characters in the group that becomes aware of its enemies first a chance to get the drop on them.
+
+One character within each group is designated its ``leader.'' Each leader makes an awareness check using one of two skills, based on the encounter conditions between his group and the nearest opponent group, as follows.
+
+\begin{coltable}{Awareness Check Skill}{>{\raggedright\arraybackslash}X l}
+\textbf{Condition*} & \textbf{Awareness Check Skill}\\
+Nearest opponent group is within \linkskill{Listen} range & \linkskill{Listen}\\
+Nearest opponent group is beyond \linkskill{Listen} range & \linkskill{Spot}\\
+\hiderowcolors\multicolumn{2}{p{0.95\linewidth}}{\footnotesize * Check to see if each of these conditions applies in descending order. If the nearest opponent group is within \linkskill{Listen} range, then the group's leader makes a \linkskill{Listen} check; otherwise, he makes a \linkskill{Spot} check.}\\
+\end{coltable}
+
+Each leader's awareness check DC is determined by the nearest opponent group's appearance and activities, as well as the encounter conditions, as shown on \hyperref[tab:simple-awareness]{Table: Simple Awareness Check DCs}.
+
+If one or more leaders' awareness checks are successful, each member of those leaders' groups gains 1 half action to use during a surprise round (see \hyperref[cmb:round0surpriseround]{Surprise Round}); otherwise, the encounter or combat begins per the standard rules.
+
+\begin{itemize}
+\item \textbf{Size:} Each leader's awareness check DC is increased by 4 per size category the largest character within the nearest opponent group is below Medium. Likewise, each leader's awareness check DC is decreased by 4 per size category the largest character within the nearest opponent group is above Medium.
+\item \textbf{Contrast:} Each leader's awareness check DC is increased by up to 5 when the nearest opponent group blends in with the local scenery (e.g. when they're wearing the appropriate type of camouflage). Likewise, each leader's awareness check DC is decreased when the nearest opponent group stands out against the local scenery (e.g. when they're wearing the wrong type of camouflage or carrying large, brightly colored gear). The GM may choose to increase these modifiers for particularly well-concealed or obvious groups. For more information about camouflage gear, see the \hyperref[chap:gear]{Gear} chapter.
+\item \textbf{Concealment:} Each leader's awareness check DC is increased by the best concealment Defense bonus that applies to the nearest opponent group due to lighting and intervening obstructions.
+\item \textbf{Group Engaged in Distracting Activity:} Each leader's awareness check DC is increased by 5 when his group is engaged in a distracting activity, such as making a \linkskill{Search} check or moving through any terrain that reduces their speed.
+\end{itemize}
+
+\begin{coltable}{Simple Awareness Check DCs\label{tab:simple-awareness}}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{0.38\linewidth}}
+\textbf{Condition} & \textbf{DC/DC Modifiers}\\
+Nearest opponent group is not trying to hide its presence & 20\\
+Nearest opponent group is trying to hide its presence & 25\\
+Size of largest character within nearest opponent group* & +/$-4$ per size category below/above Medium\\
+Nearest opponent group blends or contrasts with scenery* & +/$-5$ (or more)\\
+Nearest opponent group benefits from concealment* & + (Concealment Defense Bonus)\textsuperscript{\dag}\\
+Nearest group consists of 6--10 characters & $-2$\\
+Nearest group consists of 11--20 characters & $-4$\\
+Nearest group consists of 21+ characters & $-8$\\
+Leader's group engaged in distracting activity & +5\\
+\hiderowcolors\multicolumn{2}{p{0.95\linewidth}}{\footnotesize * This modifier applies only when the opposed awareness check pits the acting group's \linkskill{Hide} vs. its target groups' \linkskill{Spot} skills.}\\
+\multicolumn{2}{p{0.95\linewidth}}{\footnotesize \textsuperscript{\dag} This modifier is reduced by any applicable bonus granted by the target group's gear (see the \hyperref[chap:gear]{Gear} chapter).}\\
+\end{coltable}
+
+\oldsubsubsection*{Some Groups Aware of Each Other}
+In this type of encounter, one or more groups have typically prepared an ambush for their opponents, or happened into a situation that might be manipulated to their advantage.
+
+Each group trying to conceal its presence or a sudden action is referred to as an ``acting group.'' Further, one character within each group is designated its ``leader.''
+
+All characters make initiative checks per the standard combat rules. Thereafter, but before the first combat round, the leader of the acting group possessing the highest initiative count makes a skill check using one of three skills, based on the encounter conditions. This check is opposed by the leader of each opponent group, using a skill determined by the same conditions, as follows.
+
+\begin{coltable}{Opposed Awareness Skills}{>{\raggedright\arraybackslash}X l l}
+\textbf{Condition*} & \textbf{Acting Group's Skill} & \textbf{Opposing Skill}\\
+Acting group suddenly springing into action & \linkskill{Bluff} & \linkskill{Sense Motive}\\
+Acting group is within \linkskill{Listen} range & \linkskill{Move Silently} & \linkskill{Listen}\\
+Acting group is beyond \linkskill{Listen} range & \linkskill{Hide} & \linkskill{Spot}\\
+\hiderowcolors\multicolumn{3}{p{0.95\linewidth}}{\footnotesize * Check to see if each of these conditions applies in descending order. If the acting group attempts to suddenly spring into action, getting the drop on one or more of its opponents, then a \linkskill{Bluff} vs. \linkskill{Sense Motive} check is made. Otherwise, if the acting group is within at least one opponent group's \linkskill{Listen} range, then a \linkskill{Move Silently} vs. \linkskill{Listen} check is made. Only if neither of these conditions applies is a \linkskill{Hide} vs. \linkskill{Spot} check made.}\\
+\end{coltable}
+
+\phantomsection\label{pg:core:394}Conditional modifiers apply to the acting group's skill check, as shown on \hyperref[tab:opposed-awareness]{Table: Opposed Awareness Check Modifiers}.
+
+If the acting group \textit{wins} this opposed skill check, each member of that group gains 1 half action to use during a surprise round (see \hyperref[cmb:round0surpriseround]{Surprise Round}); otherwise, the encounter or combat begins per the standard rules.
+
+\begin{itemize}
+\item \textbf{Size:} When the acting group's leader makes a \linkskill{Hide} skill check, he gains a +4 circumstance bonus per size category the largest character within his group is below Medium. Likewise, he suffers a $-4$ circumstance penalty per size category the largest character within his group is above Medium.
+\item \textbf{Contrast:} When the acting group's leader makes a \linkskill{Hide} skill check and the acting group blends in with the local scenery (e.g. when they're wearing the appropriate type of camouflage), its leader gains a circumstance or gear bonus of up to +5. When the acting group stands out against the local scenery (e.g. when they're wearing the wrong type of camouflage or carrying large, brightly colored gear), its leader suffers a circumstance or gear penalty of up to $-5$. The GM may choose to increase these modifiers for particularly well-concealed or obvious groups. For more information about camouflage gear, see the \hyperref[chap:gear]{Gear} chapter.
+\item \textbf{Concealment:} When the acting group's leader makes a \linkskill{Hide} skill check, he gains a circumstance bonus equal to the best concealment Defense that applies to his group due to lighting and intervening obstructions.
+\item \textbf{Group Engaged in Distracting Activity:} The acting group's leader gains a +5 circumstance bonus with the nearest opponent group is engaged in a distracting activity, such as making a \linkskill{Search} check or moving through any terrain that reduces their speed.
+\end{itemize}
+
+\begin{coltable}{Opposed Awareness Check Modifiers\label{tab:opposed-awareness}}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{0.4\linewidth}}
+\textbf{Condition} & \textbf{Conceal Check Modifier}\\
+Size of largest character within acting group* & +/$-4$ per size category below/above Medium\\
+Acting group blends or contrasts with scenery* & +/$-5$ (or more)\\
+Acting group benefits from concealment* & + (Concealment Defense Bonus)\textsuperscript{\dag}\\
+Acting group consists of 6--10 characters & $-2$\\
+Acting group consists of 11--20 characters & $-4$\\
+Acting group consists of 21+ characters & $-8$\\
+Nearest opponent group engaged in distracting activity & +5\\
+Contrast* & +/$-5$ (or more)\\
+Concealment* & + (Concealment Defense Bonus)\textsuperscript{\dag}\\
+6+ members in group & $-2$\\
+\textbf{Condition} & \textbf{Awareness Check Modifier}\\
+Combined opponent groups consist of 6--10 characters & +2\\
+Combined opponent groups consist of 11--20 characters & +4\\
+Combined opponent groups consist of 21+ characters & +8\\
+\hiderowcolors\multicolumn{2}{p{0.95\linewidth}}{\footnotesize * This modifier applies only when the opposed awareness check pits the acting group's \linkskill{Hide} vs. its target groups' \linkskill{Spot} skills.}\\
+\multicolumn{2}{p{0.95\linewidth}}{\footnotesize \textsuperscript{\dag} This modifier is reduced by any applicable bonus granted by the target group's gear (see the \hyperref[chap:gear]{Gear} chapter).}\\
+\end{coltable}
+
+\oldsubsubsection*{All Groups Aware of Each Other}
+In this type of encounter, all opponent groups begin in full view or with full knowledge of their opponents' locations or intentions, and may react normally. No surprise round is possible during this type of encounter---all groups make initiative checks and combat commences per the standard rules in the \hyperref[chap:combat]{Combat} chapter.
+
+\oldsubsubsection*{Partial Group Awareness}
+In some cases, the GM may determine that only some characters within a group may participate in an awareness check. In this case, any surprise round actions granted to the group are made available only to qualified characters.

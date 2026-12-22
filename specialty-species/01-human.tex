@@ -4,101 +4,86 @@
 
 %\section{Human}
 
-\begin{table}[ht]
-\caption{Human Specialty}
-\begin{adjustbox}{width=\columnwidth,center}
-\rowcolors{1}{white}{stargateblue}
-\begin{tabular}{l l l}
-\textbf{Specialty} & \textbf{Ability Adjustments} & \textbf{Bonus Feat}\\
+\begin{specialtytable}{Human Specialty}
 
 \linkspecialty{U.S. Air Force} & +2 Intelligence, -2 any one ability & Per sub-specialty\\
-\hspace{.5cm}\linksubspecialty{Air Force Officer} & \hspace{.5cm}Per U.S. Air Force & \hspace{.5cm}Any style feat\\
-\hspace{.5cm}\linksubspecialty{Air Force Technician} & \hspace{.5cm}Per U.S. Air Force & \hspace{.5cm}Scholarly\\
-\hspace{.5cm}\linksubspecialty{Enlisted Air Force Recruit} & \hspace{.5cm}Per U.S. Air Force & \hspace{.5cm}Point Blank Shot\\
-\hspace{.5cm}\linksubspecialty{Pararescue} & \hspace{.5cm}Per Air Force & \hspace{.5cm}Bandage\\
+\subrow \linksubspecialty{Air Force Officer} & Per U.S. Air Force & Any style feat\\
+\subrow \linksubspecialty{Air Force Technician} & Per U.S. Air Force & Scholarly\\
+\subrow \linksubspecialty{Enlisted Air Force Recruit} & Per U.S. Air Force & \linkfeat{Point Blank Shot}\\
+\subrow \linksubspecialty{Pararescue} & Per Air Force & Bandage\\
 
 \linkspecialty{U.S. Army} & +2 Constitution, -2 any one ability & Per sub-specialty\\
-\hspace{.5cm}\linksubspecialty{Army Corps of Engineers} \textsuperscript{EM-SG} & \hspace{.5cm}Per U.S. Army & \hspace{.5cm}Ordinary Past\\
-\hspace{.5cm}\linksubspecialty{Army Medical Corps} \textsuperscript{S1 FF} & \hspace{.5cm}Per U.S. Army & \hspace{.5cm}World Traveler\\
-\hspace{.5cm}\linksubspecialty{Army Officer} & \hspace{.5cm}Per U.S. Army & \hspace{.5cm}Any basic combat feat\\
-\hspace{.5cm}\linksubspecialty{Army Ranger} & \hspace{.5cm}Per U.S. Army & \hspace{.5cm}Combat Instincts\\
-\hspace{.5cm}\linksubspecialty{Army Technician} & \hspace{.5cm}Per U.S. Army & \hspace{.5cm}Electronic Warfare Basics\\
-\hspace{.5cm}\linksubspecialty{Enlisted Army Recruit} & \hspace{.5cm}Per U.S. Army & \hspace{.5cm}Coolness Under Fire\\
+\subrow \linksubspecialty{Army Corps of Engineers}\booktag{EM-SG} & Per U.S. Army & \linkfeat{Ordinary Past}\\
+\subrow \linksubspecialty{Army Medical Corps}\booktag{S1} & Per U.S. Army & \linkfeat{World Traveler}\\
+\subrow \linksubspecialty{Army Officer} & Per U.S. Army & Any basic combat feat\\
+\subrow \linksubspecialty{Army Ranger} & Per U.S. Army & \linkfeat{Combat Instincts}\\
+\subrow \linksubspecialty{Army Technician} & Per U.S. Army & \linkfeat{Electronic Warfare Basics}\\
+\subrow \linksubspecialty{Enlisted Army Recruit} & Per U.S. Army & \linkfeat{Coolness Under Fire}\\
 
 \linkspecialty{U.S. Marines} & +2 Wisdom, -2 any one ability & Per sub-specialty\\
-\hspace{.5cm}\linksubspecialty{Enlisted Marines Recruit} & \hspace{.5cm}Per U.S. Marines & \hspace{.5cm}Iron Will\\
-\hspace{.5cm}\linksubspecialty{Force Reconnaissance} & \hspace{.5cm}Per U.S. Marines & \hspace{.5cm}Track\\
-\hspace{.5cm}\linksubspecialty{Marines Combat Engineer} \textsuperscript{EM-SG} & \hspace{.5cm}Per U.S. Marines & \hspace{.5cm}Explosive Basics\\
-\hspace{.5cm}\linksubspecialty{Marine Officer} & \hspace{.5cm}Per U.S. Marines & \hspace{.5cm}Any gear feat\\
-\hspace{.5cm}\linksubspecialty{Marine Technician} & \hspace{.5cm}Per U.S. Marines & \hspace{.5cm}Grease Monkey\\
+\subrow \linksubspecialty{Enlisted Marines Recruit} & Per U.S. Marines & \linkfeat{Iron Will}\\
+\subrow \linksubspecialty{Force Reconnaissance} & Per U.S. Marines & Track\\
+\subrow \linksubspecialty{Marines Combat Engineer}\booktag{EM-SG} & Per U.S. Marines & Explosive Basics\\
+\subrow \linksubspecialty{Marine Officer} & Per U.S. Marines & Any gear feat\\
+\subrow \linksubspecialty{Marine Technician} & Per U.S. Marines & \linkfeat{Grease Monkey}\\
 
 \linkspecialty{U.S. Navy} & +2 Dexterity, -2 any one ability & Per sub-specialty\\
-\hspace{.5cm}\linksubspecialty{Enlisted Navy Recruit} & \hspace{.5cm}Per U.S. Navy & \hspace{.5cm}Police Training\\
-\hspace{.5cm}\linksubspecialty{Navy Seabees} \textsuperscript{EM-SG} & \hspace{.5cm}Per U.S. Navy & \hspace{.5cm}Coolness Under fire\\
-\hspace{.5cm}\linksubspecialty{Navy Officer} & \hspace{.5cm}Per U.S. Navy & \hspace{.5cm}Any basic skill feat\\
-\hspace{.5cm}\linksubspecialty{Navy SEAL} & \hspace{.5cm}Per U.S. Navy & \hspace{.5cm}Athletic\\
-\hspace{.5cm}\linksubspecialty{Navy Technician} & \hspace{.5cm}Per U.S. Navy & \hspace{.5cm}Mathematical Genius\\
+\subrow \linksubspecialty{Enlisted Navy Recruit} & Per U.S. Navy & \linkfeat{Police Training}\\
+\subrow \linksubspecialty{Navy Seabees}\booktag{EM-SG} & Per U.S. Navy & Coolness Under fire\\
+\subrow \linksubspecialty{Navy Officer} & Per U.S. Navy & Any basic skill feat\\
+\subrow \linksubspecialty{Navy SEAL} & Per U.S. Navy & Athletic\\
+\subrow \linksubspecialty{Navy Technician} & Per U.S. Navy & \linkfeat{Mathematical Genius}\\
 
 \linkspecialty{National Intelligence Department (NID)} & +2 any one ability, -2 any one ability & Per sub-specialty\\
-\hspace{.5cm}\linksubspecialty{Area 51 Infiltrator} & \hspace{.5cm}Per NID & \hspace{.5cm}Advanced Technology\\
-\hspace{.5cm}\linksubspecialty{NID Interrogator} \textsuperscript{S1 FF} & \hspace{.5cm}Per NID & \hspace{.5cm}Mark\\
-\hspace{.5cm}\linksubspecialty{NID Officer} & \hspace{.5cm}Per NID & \hspace{.5cm}Political Favors\\
-\hspace{.5cm}\linksubspecialty{Rogue Stargate Team Member} & \hspace{.5cm}Per NID & \hspace{.5cm}Flawless Identity\\
+\subrow \linksubspecialty{Area 51 Infiltrator} & Per NID & \linkfeat{Advanced Technology}\\
+\subrow \linksubspecialty{NID Interrogator}\booktag{S1} & Per NID & Mark\\
+\subrow \linksubspecialty{NID Officer} & Per NID & \linkfeat{Political Favors}\\
+\subrow \linksubspecialty{Rogue Stargate Team Member} & Per NID & \linkfeat{Flawless Identity}\\
 
-\linkspecialty{The Fourth Estate} \textsuperscript{S2 FF} & +2 to up to two mental, -2 to a corresponding number of physical & Per sub-specialty\\
-\hspace{.5cm}\linksubspecialty{Photojournalist} \textsuperscript{S2 FF} & \hspace{.5cm}Per The Fourth Estate & \hspace{.5cm}Camera Basics\\
-\hspace{.5cm}\linksubspecialty{Print Reporter} \textsuperscript{S2 FF} & \hspace{.5cm}Per The Fourth Estate & \hspace{.5cm}The Pen is Mightier\\
-\hspace{.5cm}\linksubspecialty{Radio/Television Reporter} \textsuperscript{S2 FF} & \hspace{.5cm}Per The Fourth Estate & \hspace{.5cm}Undermine\\
+\linkspecialty{The Fourth Estate}\booktag{S2} & +2 to up to two mental, -2 to a corresponding number of physical & Per sub-specialty\\
+\subrow \linksubspecialty{Photojournalist}\booktag{S2} & Per The Fourth Estate & \linkfeat{Camera Basics}\\
+\subrow \linksubspecialty{Print Reporter}\booktag{S2} & Per The Fourth Estate & \linkfeat{The Pen is Mightier}\\
+\subrow \linksubspecialty{Radio/Television Reporter}\booktag{S2} & Per The Fourth Estate & Undermine\\
 
-\linkspecialty{Astronaut/Cosmonaut} \textsuperscript{S2 FF} & +2 any one ability, -2 any one ability & Astronaut Wings\\
+\linkspecialty{Astronaut/Cosmonaut}\booktag{S2} & +2 any one ability, -2 any one ability & \linkfeat{Astronaut Wings}\\
 \linkspecialty{Civilian Specialist} & +2 Intelligence, -2 any one ability & Any basic skill feat\\
 \linkspecialty{Diplomatic Corp} & +2 Charisma, -2 Dexterity & Persuasive\\
-\linkspecialty{Engineering Corp} & None & Ordinary Past\\
-\linkspecialty{Russian Unit} & +2 Wisdom, -2 any one ability & Stargate Explorer\\
+\linkspecialty{Engineering Corp} & None & \linkfeat{Ordinary Past}\\
+\linkspecialty{Russian Unit} & +2 Wisdom, -2 any one ability & \linkfeat{Stargate Explorer}\\
 
 \multicolumn{3}{l}{\cellcolor{white}}\\
-\multicolumn{3}{l}{\cellcolor{white}\textsuperscript{S1 FF} From Season One: Fantastic Frontiers.}\\
-\multicolumn{3}{l}{\cellcolor{white}\textsuperscript{S2 FF} From Season Two: Friends \& Foes.}\\
-\multicolumn{3}{l}{\cellcolor{white}\textsuperscript{EM-SG} From EngineerMacro-SpecalityGroupsv1.2.}\\
+\multicolumn{3}{p{0.95\linewidth}}{\cellcolor{white}Book: no tag = core rulebook; \booktagkey.}\\
+\multicolumn{3}{p{0.95\linewidth}}{\cellcolor{white}EM-SG = \textit{EngineerMacro-SpecalityGroupsv1.2}.}\\
 
-\end{tabular}
-\end{adjustbox}
-\end{table}
+\end{specialtytable}
 
 \pagebreak
 
 
-\begin{table}[ht]
-\caption{Himmel Specialty}
-\begin{adjustbox}{width=\columnwidth,center}
-\rowcolors{1}{white}{stargateblue}
-\begin{tabular}{l l l}
-\textbf{Specialty} & \textbf{Ability Adjustments} & \textbf{Bonus Feat}\\
+\begin{specialtytable}{Himmel Specialty}
 
 \linkspecialty{Heer} & +2 Constitution, -2 any one ability & Per sub-specialty\\
-\hspace{.5cm}\linksubspecialty{Enlisted Heer Recruit} & \hspace{.5cm}Per Heer & \hspace{.5cm}By the Book\\
-\hspace{.5cm}\linksubspecialty{Heer Führer} & \hspace{.5cm}Per Heer & \hspace{.5cm}Fortunate\\
-\hspace{.5cm}\linksubspecialty{Heer Schütze} & \hspace{.5cm}Per Heer & \hspace{.5cm}Precise Shot\\
+\subrow \linksubspecialty{Enlisted Heer Recruit} & Per Heer & \linkfeat{By the Book}\\
+\subrow \linksubspecialty{Heer Führer} & Per Heer & Fortunate\\
+\subrow \linksubspecialty{Heer Schütze} & Per Heer & \linkfeat{Precise Shot}\\
 
 \linkspecialty{Luftwaffe} & +2 Dexterity, -2 any one ability & Per sub-specialty\\
-\hspace{.5cm}\linksubspecialty{Enlisted Luftwaffe Recrult} & \hspace{.5cm}Per Luftwaffe & \hspace{.5cm}Clean and Polished\\
-\hspace{.5cm}\linksubspecialty{Luftwaffe Führer} & \hspace{.5cm}Per Luftwaffe & \hspace{.5cm}Iron Will\\
-\hspace{.5cm}\linksubspecialty{Luftwaffe Researcher} & \hspace{.5cm}Per Luftwaffe & \hspace{.5cm}Extra Support\\
+\subrow \linksubspecialty{Enlisted Luftwaffe Recruit} & Per Luftwaffe & \linkfeat{Clean and Polished}\\
+\subrow \linksubspecialty{Luftwaffe Führer} & Per Luftwaffe & \linkfeat{Iron Will}\\
+\subrow \linksubspecialty{Luftwaffe Researcher} & Per Luftwaffe & \linkfeat{Extra Support}\\
 
 \linkspecialty{Schutzstaffel} (SS) & Per sub-specialty & Per sub-specialty\\
-\hspace{.5cm}\linksubspecialty{Allgemeine SS} & \hspace{.5cm}+2 Wisdom, -2 any one ability & \hspace{.5cm}Ordinary Past\\
-\hspace{.5cm}\linksubspecialty{Totenkopfverbände SS} & \hspace{.5cm}+2 Charisma, -2 any one ability & \hspace{.5cm}Glint of Madness\\
-\hspace{.5cm}\linksubspecialty{Waffen SS} & \hspace{.5cm}+2 Dexterity, -2 any one ability & \hspace{.5cm}Any basic combat feat\\
+\subrow \linksubspecialty{Allgemeine SS} & +2 Wisdom, -2 any one ability & \linkfeat{Ordinary Past}\\
+\subrow \linksubspecialty{Totenkopfverbände SS} & +2 Charisma, -2 any one ability & \linkfeat{Glint of Madness}\\
+\subrow \linksubspecialty{Waffen SS} & +2 Dexterity, -2 any one ability & Any basic combat feat\\
 
-\linkspecialty{Nazi Party Official} & +2 Charisma, -2 Dexterity & Political Favors\\
-\linkspecialty{Sturmabteilungen} (SA) & +2 Wisdom, -2 Charisma & Stone Cold\\
+\linkspecialty{Nazi Party Official} & +2 Charisma, -2 Dexterity & \linkfeat{Political Favors}\\
+\linkspecialty{Sturmabteilungen} (SA) & +2 Wisdom, -2 Charisma & \linkfeat{Stone Cold}\\
 
 \multicolumn{3}{l}{\cellcolor{white}}\\
-\multicolumn{3}{l}{\cellcolor{white}\textsuperscript{FS} All Himmel Specialty are in First Steps.}\\
+\multicolumn{3}{l}{\cellcolor{white}All Himmel specialties are from \textit{First Steps}.}\\
 
-\end{tabular}
-\end{adjustbox}
-\end{table}
+\end{specialtytable}
 
 \pagebreak
 
@@ -111,27 +96,32 @@ The Stargate Command is directly under the control of the United States Air forc
 \item The character may choose 2 cross-class skills to become class skills. He may choose one additional cross-class skill to become a class skill at 4th level and for every 4 character levels gained thereafter.
 \end{itemize*}
 
+\begin{keepentry}
 \subspecialtyentry{Air Force Officer}
 Air Force officers possess a degree of political pull that most other Air Force personnel are without, and the Air Force's jurisdiction over the Stargate Program offers several benefits as well. Air Force officers are the most common members (and in fact the most common leaders) of SG field teams. Both Colonel Jack O'Neill and Captain Samantha Carter are drawn from this specialty.
 
 \textbf{Special Talents:}
 \begin{itemize*}
 \item Pilot is always a class skill for the character.
-\item +1 Specialty bonus with Bureaucracy and Pilot checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item +1 Specialty bonus with \linkskill{Bureaucracy} and \linkskill{Pilot} checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade: The character is paid as an officer.
 \item Bonus Feat: Any style feat. The character must meet all the prerequisites for this feat before choosing it.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Air Force Technician}
 Air Force technicians are recruited into the SG program as the primary experts on both the Stargate and the astrophysics involved with its use. Air Force technicians also work with the SGC's scientists to study alien technology and are involved in the research and development in the new Tauri. spacecraft. The SGC relies heavily upon Air Force technicians when facing unexpected problems with the Stargate.
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item +1 Specialty bonus with Knowledge and Electronics checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item +1 Specialty bonus with \linkskill{Knowledge} and \linkskill{Electronics} checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade: The character may choose to be paid as either an enlisted soldier or a specialist.
-\item Bonus Feat: Scholarly. All prerequisites for this feat - including minimum skilI ranks - are waived.
+\item Bonus Feat: Scholarly. All prerequisites for this feat - including minimum skill ranks - are waived.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Enlisted Air Force Recruit}
 Air Force enlisted soldiers have seen some combat and historically perform admirably under dangerous conditions. The most common enlisted USAF recruits to enter the Stargate Program are pilots and general security personnel. Though the SG program has little call for aircraft, pilots are still recruited to study Goa'uld death gliders and fly prototype spacecraft like the X-301.
 
@@ -139,15 +129,17 @@ Air Force enlisted soldiers have seen some combat and historically perform admir
 \begin{itemize*}
 \item +1 Specialty bonus with Reflex saves. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade: The character is paid as an enlisted soldier.
-\item Bonus Feat: Point Blank Shot. All prerequisites for this feat - including minimum ability scores - are waived.
+\item Bonus Feat: \linkfeat{Point Blank Shot}. All prerequisites for this feat - including minimum ability scores - are waived.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Pararescue}
 An elite corps of Air Force medics, Pararescue Special Operations teams are among the most reliable and selfless soldiers in the entire U.S. military. Pararescue soldiers parachute into dangerous areas to supply medical attention to wounded pilots and Special Forces units, and on occasion act as scouts and guides to lead soldiers out from behind enemy lines.
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item +1 Specialty bonus with First Aid and Sport checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item +1 Specialty bonus with \linkskill{First Aid} and \linkskill{Sport} checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade: The character may choose to be paid as either an officer or an enlisted soldier.
 \item Bonus Feat: Bandage. All prerequisites for this feat - including minimum ability scores - are waived.
 \end{itemize*}
@@ -160,27 +152,33 @@ Despite being one of the most common military forces on Earth, the Army has a re
 \item +2 Constitution, -2 to any one ability.
 \item +1 Specialty bonus to damage rolls made as a result of a successful ready action. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Army Corps of Engineers}
 The US Army Corps of Engineers have a long history of building structures that stand the test of time.  They are specialists in infrastructure design and  environmental impact studies.  The Corps of Engineers will oversee the development of the Alpha Site in conjunction with the Navy’s Sea-Bee unit recently assigned to the SGC.
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item +1 Specialty bonuses in Profession (Civil Engineer) and Computers. This bonus increases by an addition +1 at 4th level and every additional four character levels gained thereafter.
+\item +1 Specialty bonuses in \linkskill{Profession} (Civil Engineer) and Computers. This bonus increases by an addition +1 at 4th level and every additional four character levels gained thereafter.
 \item Pay Grade: The character may choose to be paid as either an officer or a specialist.
-\item Bonus Feat: Ordinary Past. All prerequisites for this feat are waived.
+\item Bonus Feat: \linkfeat{Ordinary Past}. All prerequisites for this feat are waived.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Army Medical Corps}
-The US Army Medical Research Institute for Infectious Diseases (USAMRIID). located at Fort Detrick, MD, is one of the foremost research institutes in the world for hight-risk biological material. Accordingly, medical specialists from it and similar facilities are at the forefront of the SGC's efforts to identify, contain, and investigate outbreaks of infectious diseases both at the base and on the other worlds. While seldom assigned to initial exploration missions, Army Medical Corps personnel are oftten called into help clean up problems that occur and to prevent recurring outbreaks in the futuure. Their foremost priority is to ensure that no biohazard returns to Earth, or failing that, escapes the SGC. Army Medical Corps personnel also serve the SGC in a variety of the other life sciences and medical assignments.
+The US Army Medical Research Institute for Infectious Diseases (USAMRIID). located at Fort Detrick, MD, is one of the foremost research institutes in the world for hight-risk biological material. Accordingly, medical specialists from it and similar facilities are at the forefront of the SGC's efforts to identify, contain, and investigate outbreaks of infectious diseases both at the base and on the other worlds. While seldom assigned to initial exploration missions, Army Medical Corps personnel are often called into help clean up problems that occur and to prevent recurring outbreaks in the future. Their foremost priority is to ensure that no biohazard returns to Earth, or failing that, escapes the SGC. Army Medical Corps personnel also serve the SGC in a variety of the other life sciences and medical assignments.
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item +1 Specialty bonus with Knowledge (Biology) and Profession (Doctor) skill checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item +1 Specialty bonus with \linkskill{Knowledge} (Biology) and \linkskill{Profession} (Doctor) skill checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade: The character may choose to be paid as either an officer or a specialist.
-\item Bonus Feat: World Traveler. All prerequisites for this feat - including skill ranks - are waived.
+\item Bonus Feat: \linkfeat{World Traveler}. All prerequisites for this feat - including skill ranks - are waived.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Army Officer}
 Army officers are involved in the SGC to coordinate major ground offenses against the Goa'uld. With incursions into enemy territory becoming more and more frequent, Army officers are integral in the SGC's planning process.
 
@@ -190,27 +188,33 @@ Army officers are involved in the SGC to coordinate major ground offenses agains
 \item Pay Grade: The character is paid as an officer.
 \item Bonus Feat: Any basic combat feat. The character must meet all the prerequisites for this feat before choosing it.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Army Ranger}
 Army Rangers are among the most recognizable of the world's Special Forces. As members of the foremost U.S. commando unit, Army Rangers serve as forward troops in the hottest and most dangerous combat zones. The SGC employs characters drawn from this elite task force to supplement its SG teams when extra firepower and combat training are required for a dangerous mission. Experts in survival and tactical deployment, Army Rangers also serve deep in combat zones occupied by the Goa'uld.
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item +1 Specialty bonus with Move Silently and Survival checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item +1 Specialty bonus with \linkskill{Move Silently} and \linkskill{Survival} checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade: The character may choose to be paid as either an officer or an enlisted soldier.
-\item Bonus Feat: Combat Instincts.
+\item Bonus Feat: \linkfeat{Combat Instincts}.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Army Technician}
 Army technicians are responsible for making sure all the heavy machinery used during off-world missions functions at peak efficiency. Additionally, it's their domain to engineer effective means of transporting supplies and weaponry to SG teams that come under enemy fire. Suspicion abounds that squads of Army technicians are also covertly assigned to deploy heavy artillery to other planets.
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item +1 Specialty bonus with Electronics and Survival checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item +1 Specialty bonus with \linkskill{Electronics} and \linkskill{Survival} checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade: The character may choose to be paid as either an enlisted soldier or a specialist.
-\item Bonus feat: Electronic Warfare Basics. All prerequisites for this feat - including minimum skill ranks - are waived.
+\item Bonus feat: \linkfeat{Electronic Warfare Basics}. All prerequisites for this feat - including minimum skill ranks --- are waived.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Enlisted Army Recruit}
 Affectionately nicknamed grunts and "ground pounders," enlisted Army soldiers work with their Marine counterparts as the main combat component of SGC off-world campaigns. Heavily involved with security at the Alpha Site and other Tauri installations, enlisted Army soldiers are the SGC's brute force arm and see a good deal of combat against the Goa'uld and other alien threats.
 
@@ -218,18 +222,20 @@ Affectionately nicknamed grunts and "ground pounders," enlisted Army soldiers wo
 \begin{itemize*}
 \item +1 Specialty bonus with Will saves. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade: The character is paid as an enlisted soldier.
-\item Bonus Feat: Coolness Under Fire.
+\item Bonus Feat: \linkfeat{Coolness Under Fire}.
 \end{itemize*}
 
 \specialtyentry{U.S. Marines}
-When it became apparent that many SG missions would involve highly dangerous encounters with enemies armed with unknown technology, the SGC began drawing resources from the U.S. Marine Corps. Today. Marine units are commonly used as rescue teams and backup squads inserted into heavy combat zones and missions where Goa'uld intervention is anticipated.Like the Navy, these hardy soldiers are mainly trained at the U.S. Naval Academy in Annapolis, MD.
+When it became apparent that many SG missions would involve highly dangerous encounters with enemies armed with unknown technology, the SGC began drawing resources from the U.S. Marine Corps. Today. Marine units are commonly used as rescue teams and backup squads inserted into heavy combat zones and missions where Goa'uld intervention is anticipated. Like the Navy, these hardy soldiers are mainly trained at the U.S. Naval Academy in Annapolis, MD.
 
 \textbf{Shared Special Talents:}
 \begin{itemize*}
 \item +2 Wisdom, -2 to any one ability.
-\item The character gains 1 extra wound point at 1st level.The character receives 1 additional wound point at 4th level, and for every 4 character levels gained thereafter.
+\item The character gains 1 extra wound point at 1st level. The character receives 1 additional wound point at 4th level, and for every 4 character levels gained thereafter.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Enlisted Marines Recruit}
 The SGC generally calls upon enlisted Marines to fill the ranks of its defensive forces, though highly valued soldiers amongst them are recruited for frontal assaults against encroaching alien forces. A small number of SG teams are composed entirely of Marines and serve as strike forces against well defended locations.
 
@@ -237,29 +243,35 @@ The SGC generally calls upon enlisted Marines to fill the ranks of its defensive
 \begin{itemize*}
 \item The character receives 4 extra vitality points at 1st level and 1 additional vitality point for every character level gained thereafter.
 \item Pay Grade: The character is paid as an enlisted soldier.
-\item Bonus Feat: lron Will.
+\item Bonus Feat: \linkfeat{Iron Will}.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Force Reconnaissance}
 Swift, efficient, and deadly, Marine force Recon troops are tasked with amphibious and special terrain scouting, as well as precision strikes against enemy targets. Though first and foremost an elite surveillance unit, Force Recon is often called upon to eliminate enemy outposts and sensing stations, to plant SGC beacons and sensors. and to control and shape a battlefield (before or during an encounter).
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item +1 Specialty bonus with Surveillance and Swim checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item +1 Specialty bonus with \linkskill{Surveillance} and \linkskill{Swim} checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade: The character may choose to be paid as either an officer or an enlisted soldier.
 \item Bonus Feat: Track.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Marines Combat Engineer}
 Combat Engineers have a wide range of skills from building and maintaining potential field bases, to assisting in the breaching of a fortified enemy position.  They are excellent team players and can handle their own on any terrain in the hottest of combat zones.  Combat Engineers can also un-build as good as they build.  They are exceptionally skilled in the use of explosives such as setting mines, traps and just generally blowing stuff up.
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item +1 Specialty bonuses in Profession (Combat Engineer) and Demolitions.  This bonus increases by an additional +1 at 4th level and every four character levels gained thereafter.
+\item +1 Specialty bonuses in \linkskill{Profession} (Combat Engineer) and Demolitions.  This bonus increases by an additional +1 at 4th level and every four character levels gained thereafter.
 \item Pay Grade: The character is paid as an enlisted soldier.
 \item Bonus Feat: Explosive Basics.  All prerequisites for this feat are waived.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Marine Officer}
 Marine officers - such as Colonel Makepeace and Major Castleman - are usually in charge of Marine-based SG teams. These officers receive special field training, and are notoriously prepared for all eventualities. Most Marine officers are amazingly in tune with the tide of battle and are called upon to anticipate upcoming enemy maneuvers and lead units during critical battles.
 
@@ -269,15 +281,17 @@ Marine officers - such as Colonel Makepeace and Major Castleman - are usually in
 \item Pay Grade: The character is paid as an officer.
 \item Bonus Feat: Any gear feat. The character must meet all the prerequisites for this feat before choosing it.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Marine Technician}
 Marine technicians are frequently tasked with evaluating alien weaponry. Like the SGC's civilian scientists, Marine technicians constantly seek out new technologies and ways to counter them or adapt them for use by the U.S. government. Marine technicians are called in to determine the urgency of new threats when the enemy's weapons technology becomes a deciding factor.
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item +1 Specialty bonus with Craft and Mechanics checks.This bonus increases by an additional +1. at 4th leveland for every 4 character levels gained thereafter.
+\item +1 Specialty bonus with \linkskill{Craft} and \linkskill{Mechanics} checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade; The character may choose to be paid as either an enlisted soldier or a specialist.
-\item Bonus Feat: Grease Monkey. All prerequisites for this feat - including minimum skill ranks - are waived.
+\item Bonus Feat: \linkfeat{Grease Monkey}. All prerequisites for this feat - including minimum skill ranks --- are waived.
 \end{itemize*}
 
 \specialtyentry{U.S. Navy}
@@ -286,29 +300,35 @@ Though the Navy isn't as frequently called upon to serve the SGC as other divisi
 \textbf{Shared Special Talents:}
 \begin{itemize*}
 \item +2 Dexterity, -2 to any one ability.
-\item +1 Specialty bonus with Profession (Military) and Swim skill checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item +1 Specialty bonus with \linkskill{Profession} (Military) and \linkskill{Swim} skill checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Enlisted Navy Recruit}
-Enlisted Navy personnel are extremely uncommon amongst SG teams, though certain missions requiring specific Naval expertise do necessitate their presence. Such missions generally involve worlds where dry land is scarce,and even then these soldiers are typically relegated to a support role. Despite all this, a few enlisted Naval personnel train for actions aboard spacegoing vessels and rumors of their ilk training aboard Asgard warships periodically surface as well.
+Enlisted Navy personnel are extremely uncommon amongst SG teams, though certain missions requiring specific Naval expertise do necessitate their presence. Such missions generally involve worlds where dry land is scarce, and even then these soldiers are typically relegated to a support role. Despite all this, a few enlisted Naval personnel train for actions aboard spacegoing vessels and rumors of their ilk training aboard Asgard warships periodically surface as well.
 
 \textbf{Special Talents:}
 \begin{itemize*}
 \item +1 Specialty bonus with Fortitude saves. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade: The character is paid as an enlisted soldier.
-\item Bonus Feat: Police Training. All prerequisites for this feat - including minimum skill ranks - are waived.
+\item Bonus Feat: \linkfeat{Police Training}. All prerequisites for this feat - including minimum skill ranks --- are waived.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Navy Seabees}
 “We build, We fight.”  Their motto says it all. They have been a mainstay in the US Navy since World War II. They are the combat engineers of the navy specializing in the rapid construction of airfields, bridges, bunkers and field hospitals. Their expertise has been sought out in the further development of the Alpha Site as well as the possible construction of other off world sites.
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item +1 Specialty bonus to Concentration and Profession (Combat Engineer).  This bonus increases by an addition +1 at 4th level and every additional four character levels gained thereafter.
+\item +1 Specialty bonus to \linkskill{Concentration} and \linkskill{Profession} (Combat Engineer).  This bonus increases by an addition +1 at 4th level and every additional four character levels gained thereafter.
 \item Pay Grade: The character may choose to be paid as either an officer or an enlisted soldier.
 \item Bonus Feat: Coolness Under fire.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Navy Officer}
 Accustomed to coordinating large numbers of soldiers aboard warships, Naval officers are reallocated to the SGC when appropriate command positions become available. With the SG program sending the Tauri deeper and deeper into space, Naval officers are slowly bracing for a time when their sea-going roots are little more than a distant memory.
 
@@ -318,26 +338,137 @@ Accustomed to coordinating large numbers of soldiers aboard warships, Naval offi
 \item Pay Grade: The character is paid as an officer.
 \item Bonus Feat: Any basic skill feat. The character must meet all the prerequisites for this feat before choosing it.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Navy SEAL}
-The U.S. Navy SEAL program evolved from the Navy's Underwater Demolitions Team as a means of efficiently deploying divers and underwater units into combat zones.They are emulated by similar groups all around the world, but no others have managed to duplicate their ferocious dedication and skill, and none of their counterparts can yet lay claim to the stars. Like other Naval personnel, SEALs are somewhat under-utilized within the SGC, but their talents are nonetheless appreciated when submerged explosions are the flavor of the day.
+The U.S. Navy SEAL program evolved from the Navy's Underwater Demolitions Team as a means of efficiently deploying divers and underwater units into combat zones. They are emulated by similar groups all around the world, but no others have managed to duplicate their ferocious dedication and skill, and none of their counterparts can yet lay claim to the stars. Like other Naval personnel, SEALs are somewhat under-utilized within the SGC, but their talents are nonetheless appreciated when submerged explosions are the flavor of the day.
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item +1 Specialty bonus with Demolitions and Move Silently checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item +1 Specialty bonus with \linkskill{Demolitions} and \linkskill{Move Silently} checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade: The character may choose to be paid as either an officer or an enlisted soldier.
-\item Bonus feat: Athletic. All prerequisites for this feat - including minimum skill ranks - are waived.
+\item Bonus feat: Athletic. All prerequisites for this feat - including minimum skill ranks --- are waived.
 \end{itemize*}
+\end{keepentry}
 
+\begin{keepentry}
 \subspecialtyentry{Navy Technician}
 Naval technicians maintain SG team computers and much of their other gear, as well as the necessary power supplies required for extended off-world missions. They also work as SGC cryptographers, analyzing new languages and alien message traffic.
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item +1 Specialty bonus with Computers and Electronics checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item +1 Specialty bonus with \linkskill{Computers} and \linkskill{Electronics} checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade: The character may choose to be paid as either an enlisted soldier or a specialist.
-\item Bonus Feat: Mathematical Genius. All prerequisites for this feat -including minimum skill ranks - are waived.
+\item Bonus Feat: \linkfeat{Mathematical Genius}. All prerequisites for this feat --- including minimum skill ranks ----- are waived.
 \end{itemize*}
+
+\end{keepentry}
+
+\specialtyentry{National Intelligence Department (NID)}
+The National Intelligence Department (NID) is a civilian-run organization similar to the CIA or NSA. Its interest in the SG program is primarily the seizure and dissection of alien technology that might prove useful when developing weapons, or the basis for warfare technology. Every time the NID becomes involved in SGC business, it's almost certain that some form of weaponry or potentially dangerous technology is at stake, and a bitter distrust has risen betweén the NID and the SGC as a direct result of the two organizations' often violent conflicts.
+
+\textbf{Shared Special Talents:}
+\begin{itemize*}
+\item +2 to any one ability, -2 to any one ability. The character may apply the bonus and penalty to the same ability.
+\item +1 Specialty bonus to Defense. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\end{itemize*}
+
+\begin{keepentry}
+\subspecialtyentry{Area 51 Infiltrator}
+Stargate teams return to Earth with many alien wonders. These items are inspected, catalogued, and eventually transported out of the Cheyenne Mountain Complex to one of the most infamous locales in the entire world - Area 51. At this ultra-secure site, alien technology is put `under the microscope' and tested for possible use here on Earth and by SG teams.
+
+Unfortunately, a small number of NID agents have infiltrated Area 51 and now work toward the secondary agenda of using these alien technologies to secure Earth's supremacy in the universe. Area 51 infiltrators are primarily interested in alien weapons and don't shy away from unethical actions to acquire them.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item +1 Specialty bonus with \linkskill{Knowledge} and \linkskill{Mechanics} checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item Pay Grade: The character may choose to be paid as either an officer or a specialist.
+\item Bonus Feat: \linkfeat{Advanced Technology}. All prerequisites for this feat --- including species --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\begin{keepentry}
+\subspecialtyentry{NID Interrogator}
+The National Intelligence Department has as its mission (among other things) the acquisition of as much knowledge about the enemies of the United States as possible. Such knowledge is obtained in many ways, including tried and true methods of interrogation, as well as more sophisticated techniques that some would say border on the unethical. To the NID, such concerns are of no consequence; the defense and continued survival of the United States of America trumps all other considerations. For that reason, NID interrogators are not well regarded by other characters of the US government. Even within the NID, interrogators have an unsavory reputation as necessary evils. Interrogators rarely acknowledge the true nature of their mission, lest their reputations interfere with their ability to do their jobs.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item +1 specialty bonus to \linkskill{Gather Information} and \linkskill{Intimidate} checks. This bonus increases by +1 every 4 character levels gained thereafter.
+\item Pay Grade: The character is paid as an officer.
+\item Bonus Feat: Mark. All prerequisites for this feat --- including skill ranks --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\begin{keepentry}
+\subspecialtyentry{NID Officer}
+The National Intelligence Department is run much like a branch of the U.S. military, and as such has its own officers with rank designations similar to those in the armed forces. These officers direct the NID's operations and coordinate with other government programs in order to ensure that their goals are met efficiently and quickly. Unfortunately for interstellar relations, the NID Officer Corps shares the same unethical approach toward procuring alien technology as the rest of the organization, and is all too willing to authorize illegal operations in the process. NID officers are highly connected in Washington and often exhibit a surprising amount of political pull.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item The character's maximum rank with 3 different class skills of his choice is increased by 1. The character's maximum rank with 1 additional class skill of his choice is increased by 1 at 4th level, and for every 4 character levels gained thereafter. The character may choose any class skill after character creation, including a class skill he's chosen before. If the character chooses the same class skill more than once, this talent's effects stack.
+\item Pay Grade: The character is paid as an officer.
+\item Bonus Feat: \linkfeat{Political Favors}. All prerequisites for this feat --- including minimum character level --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\begin{keepentry}
+\subspecialtyentry{Rogue Stargate Team Member}
+Using the second Stargate found in the Arctic, the NID sent exploration teams to alien worlds to retrieve alien technology, artifacts, and other information by whatever means possible. Where the SGC operates using strict diplomatic and military protocols, these rogue Stargate teams were little more than privately sponsored, well-equipped criminals who both stole from and wreaked havoc upon peaceful and hostile worlds alike.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item +1 Specialty bonus with \linkskill{Bluff} and \linkskill{Disguise} checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item Pay Grade: The character may choose to be paid as either an enlisted soldier or a specialist.
+\item Bonus Feat: \linkfeat{Flawless Identity}.
+\end{itemize*}
+\end{keepentry}
+
+\specialtyentry{The Fourth Estate}
+The SGC's very existence falls under top secret classification, but security leaks do happen, and the program has occasionally come under the scrutiny of the news media. Media characters are more likely to appear as adversaries than as SG team members, but it is theoretically possible that such an individual might have sufficient qualifications in other areas to be brought on board as a civilian specialist.
+
+\textbf{Shared Special Talents:}
+\begin{itemize*}
+\item +2 to up to two mental abilities (Intelligence, Wisdom, or Charisma). For each mental ability that receives this bonus, one physical ability (Strength, Dexterity, or Constitution) receives a -2 penalty. The same ability may only receive one such bonus (i.e. no ability may receive a +4 bonus or a -4 penalty).
+\item +1 specialty bonus with \linkskill{Gather Information} and \linkskill{Profession} (Journalism) skill checks. This bonus increases by an additional +1 at 4th level and every 4 levels thereafter.
+\item Pay Grade: The character is paid as a civilian specialist.
+\item Special Note: The US military has a limited number of journalists within its own ranks, acting as both internal news media and liaisons with the civilian media. A character in such a position may select one of the specialties presented below, replacing the Fourth Estate's shared special talents with the shared special talents of his branch of service (Air Force, Army, Marine Corps, or Navy). In such an event, the character is paid as an officer rather than as a civilian specialist.
+\end{itemize*}
+
+\begin{keepentry}
+\subspecialtyentry{Photojournalist}
+Able to capture only finite slices of an event as it occurs, the photojournalist must possess catlike reflexes and impeccable timing to master his craft.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item +1 specialty bonus to initiative checks and \linkskill{Surveillance} skill checks. This bonus increases by an additional +1 at 4th level and every 4 levels thereafter.
+\item Bonus Feat: \linkfeat{Camera Basics}. All prerequisites for this feat --- including minimum skill ranks --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\begin{keepentry}
+\subspecialtyentry{Print Reporter}
+The classic ``pavement pounder'' seen in books and movies, the print journalist is the consummate master of refined razor-sharp commentary and thought-provoking accounts of major world events. He wields perhaps the most power of any of his brethren, as his work allows for much more detailed and expanded analysis than do the fleeting sound bites of television and radio.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item +1 specialty bonus to the threat ranges of all \linkskill{Cultures} and \linkskill{Gather Information} checks (e.g. a threat range of 19-20 becomes 18-20). This bonus increases by an additional +1 at 5th level and every 5 levels thereafter.
+\item Bonus Feat: \linkfeat{The Pen is Mightier}. All prerequisites for this feat --- including minimum ability scores --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\begin{keepentry}
+\subspecialtyentry{Radio/Television Reporter}
+Capturing the immediacy of the news as it happens, television reporters are the modern counterparts to the classic print journalist.
+
+Note: this specialty also includes radio reporters, which may be labeled as such. Their talents and other abilities are identical.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item +1 specialty bonus to \linkskill{Bluff} and \linkskill{Intimidate} skill checks. This bonus increases by an additional +1 at 4th level and every 4 levels thereafter.
+\item Bonus Feat: Undermine. All prerequisites for this feat --- including minimum ability scores and skill ranks --- are waived.
+\end{itemize*}
+\end{keepentry}
 
 \specialtyentry{Astronaut/Cosmonaut}
 At present, only two nations on Earth maintain full training facilities for space explorers: the United States, through NASA, and Russia, through the Russian Space Agency (RKA) and its companion Military Space Forces (VKS). Despite having a Space Command component, the US Air Force does not train its own astronauts - yet. The personnel demands of the SGC may change this in the coming years, however, as NASA's astronaut corps is largely unsuited to support SGC operations.
@@ -346,22 +477,22 @@ At present, only two nations on Earth maintain full training facilities for spac
 \begin{itemize*}
 \item +2 to any one ability, - 2 to any ability. This penalty may be applied to the same ability that receives the bonus, if desired.
 \item +1 specialty bonus with Fortitude saves. This bonus increases by an additional +1 at 4th level and every 4 levels thereafter.
-\item +1 specialty bonus with two of the following skills, chosen at character creation: Electronics, Pilot, Knowledge (any one focus), or Spot. This bonus increases by an addit ional +1 at 4th level and every 4 levels thereafter.
+\item +1 specialty bonus with two of the following skills, chosen at character creation: Electronics, Pilot, \linkskill{Knowledge} (any one focus), or Spot. This bonus increases by an additional +1 at 4th level and every 4 levels thereafter.
 \item Pay Grade: If the character is a pilot astronaut (e.g. selected Pilot to receive a specialty bonus), he is paid as an officer. If the character is a mission specialist (e.g. did not select Pilot to receive a specialty bonus), he is paid as a civilian specialist.
-\item Bonus Feat: Astronaut Wings. All prerequisites for this feat are waived.
+\item Bonus Feat: \linkfeat{Astronaut Wings}. All prerequisites for this feat are waived.
 \end{itemize*}
 
 %%Special Note: At the GM's discretion, a near-human character from a modern or advanced society with an active space program may select this specialty in lieu of his default near-human specialty.
 
 \specialtyentry{Civilian Specialist}
-While most of the SGC is a strictly military operation, civillans are often recruited for their unique knowledge or experience - resources not bred into the rigid structure of most military branches. Civilians are added to SG teams only after passing triple-verified background screens and a series of intense interviews. Civilian specialtsts often are exceptionally talented in one or two narrow scientific or academic Fields, and rarely possess any true combat acumen.
+While most of the SGC is a strictly military operation, civilians are often recruited for their unique knowledge or experience - resources not bred into the rigid structure of most military branches. Civilians are added to SG teams only after passing triple-verified background screens and a series of intense interviews. Civilian specialists often are exceptionally talented in one or two narrow scientific or academic Fields, and rarely possess any true combat acumen.
 
 \textbf{Special Talents:}
 \begin{itemize*}
 \item +2 Intelligence, -2 Strength.
-\item The character chooses any 2 Craft, Knowledge, or Profession skill focuses. These skill focuses are always considered class skills for the character.
-\item The character may take 10 with one Craft, Knowledge, or Profession skill focus of his choice, even when stress and distraction would typically interfere. He may choose one additional Craft, knowledge, or Profession focus with which he may take 10 at 5th level and for every 5 character levels gained thereafter.
-\item +1 Specialty bonus with education checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained therafter.
+\item The character chooses any 2 Craft, Knowledge, or \linkskill{Profession} skill focuses. These skill focuses are always considered class skills for the character.
+\item The character may take 10 with one Craft, Knowledge, or \linkskill{Profession} skill focus of his choice, even when stress and distraction would typically interfere. He may choose one additional Craft, knowledge, or Profession focus with which he may take 10 at 5th level and for every 5 character levels gained thereafter.
+\item +1 Specialty bonus with education checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item Pay Grade: The character is paid as a specialist.
 \item Bonus Feat: Any basic skill feat. The character must meet all the prerequisites for this feat before choosing it.
 \end{itemize*}
@@ -373,10 +504,10 @@ The Diplomatic Corps is one of two special SGC divisions that are specifically n
 \begin{itemize*}
 \item +2 Charisma, -2 Dexterity.
 \item Diplomacy is always a class skill. for the character.
-\item The threat ranges of Cultures and Diplomacy checks made by the character are increased by 1 (i.e. a threat range of 20 becomes 19-20). These threat ranges are increased by an additional 1 at 5th level and for every 5 character levels gained thereafter.
-\item The character receives 4 extra skill points at 1st level and 1 additional skill point for every character level gained thereafter. The 4 extra skill points gained at 1st level are counted as a bonus after the character's starting skill points are calculated; they are not included 1n the skill points multiplied by 4.
+\item The threat ranges of \linkskill{Cultures} and \linkskill{Diplomacy} checks made by the character are increased by 1 (i.e. a threat range of 20 becomes 19-20). These threat ranges are increased by an additional 1 at 5th level and for every 5 character levels gained thereafter.
+\item The character receives 4 extra skill points at 1st level and 1 additional skill point for every character level gained thereafter. The 4 extra skill points gained at 1st level are counted as a bonus after the character's starting skill points are calculated; they are not included in the skill points multiplied by 4.
 \item Pay Grade: The character is paid as a specialist.
-\item Bonus Feat: Persuasive. All prerequisites for this feat - including minimum skill ranks - are waived.
+\item Bonus Feat: Persuasive. All prerequisites for this feat - including minimum skill ranks --- are waived.
 \end{itemize*}
 
 \specialtyentry{Engineering Corp}
@@ -384,11 +515,11 @@ Like the Diplomatic Corps, this SGC division isn't intimately military in design
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item Profession (Engineer) is always a class skill for the character.
-\item The character chooses any 2 Craft skill focuses. He gains a +1 Specialty bonus with skill checks made with these focuses. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item \linkskill{Profession} (Engineer) is always a class skill for the character.
+\item The character chooses any 2 \linkskill{Craft} skill focuses. He gains a +1 Specialty bonus with skill checks made with these focuses. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
 \item The threat ranges of skill checks made with the character's chosen Craft focuses are increased by 1 (i.e. a threat range of 20 becomes 19-20). These threat ranges are increased by an additional 1 at 5th level, and for every 5 character levels gained thereafter.
 \item Pay Grade: The character is paid as a specialist.
-\item Bonus Feat: Ordinary Past. All prerequisites for this feat- including minimum skill ranks - are waived.
+\item Bonus Feat: \linkfeat{Ordinary Past}. All prerequisites for this feat --- including minimum skill ranks --- are waived.
 \end{itemize*}
 
 \specialtyentry{Russian Unit}
@@ -396,12 +527,193 @@ As a part of the compromise that allowed the Stargate Program to continue follow
 
 \textbf{Special Talents:}
 \begin{itemize*}
-\item +2 Wisdorn,-2 to any one ability.
-\item Profession (Military) is always a class skill for the character.
+\item +2 Wisdom,-2 to any one ability.
+\item \linkskill{Profession} (Military) is always a class skill for the character.
 \item The character receives 4 extra skill points at 1st level and 1 additional skill point for every character level gained thereafter. The 4 extra skill points gained at 1st level are counted as a bonus after the character's starting skill points are calculated; they are not included in the skill points multiplied by 4.
 \item Pay Grade: The character may choose to be paid as either an officer or a specialist.
-\item Bonus Feat: Stargate Explorer. All prerequisites for this feat -including minimum character level -are waived.
+\item Bonus Feat: \linkfeat{Stargate Explorer}. All prerequisites for this feat -including minimum character level -are waived.
 \end{itemize*}
+
+\pagebreak
+
+\noindent\textbf{A Brief Word on Nazi Characters:} \textit{Some of the specialties and other rules in this section are provided for the creation of Himmel colonists; in other words, Nazis. Because of their appalling morals and connection to one of the most evil regimes in history, Nazi characters are not recommended as PCs. The rules here are intended to help the GM develop complex foes for the SGC --- bad guys --- and should be used as such. However, it is possible that someone trained in a Nazi specialty will have a change of heart, and turn his back on his former ideology. Such characters should be approved by the GM and handled with appropriate care.}
+
+\specialtyentry{Heer}
+The German Army built up under the Nazis, challenged the entire world during World War II. The remnant of that fearsome force combines the most advanced, human technologies from.the era with those of the Goa'uld to create a truly formidable soldier.
+
+\textbf{Shared Special Talents:}
+\begin{itemize*}
+\item +2 Constitution, -2 to any one ability (except Constitution).
+\item \linkskill{Profession} (Military) is always a class skill for the character.
+\item +1 species bonus to Will saves. This bonus increases by an additional +1 at 4th level and every 4 levels thereafter.
+\item Languages: German is a native language for the character.
+\end{itemize*}
+
+\begin{keepentry}
+\subspecialtyentry{Enlisted Heer Recruit}
+All male citizens of Himmel must serve in either the military, SS, or SA for a period not less than five years. Most enter into the army as a means to fulfill this requirement.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item +1 department bonus to cover and concealment Defense bonuses. This bonus increases by an additional +1 at 4th level and every 4 levels thereafter. The character only gains this bonus when he's already receiving a cover or concealment Defense bonus granted by true cover (as opposed to an ability such as the \linkclass{Soldier}{soldier} class's portable cover).
+\item Pay Grade: While working with the SGC, the character is paid as an enlisted soldier. Off-world characters are often paid in commensurate non-monetary concessions and favors.
+\item Bonus Feat: \linkfeat{By the Book}. All prerequisites for this feat --- including minimum ability scores --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\begin{keepentry}
+\subspecialtyentry{Heer Führer}
+Picked from the best and brightest among the German army for colonization, the original officers passed their gifts down to their children, who now hold 'the majority of the military might of Himmel in their hands.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item +1 species bonus to \linkskill{Diplomacy} and \linkskill{Intimidate} skill checks. This bonus increases by an additional +1 at 4th level and every 4 levels thereafter:
+\item Pay Grade: While working with the SGC, the character is paid as an officer. Off-world characters are often paid in commensurate non-monetary concessions and favors.
+\item Bonus Feat: Fortunate. All prerequisites for this feat --- including minimum ability scores --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\begin{keepentry}
+\subspecialtyentry{Heer Schütze}
+The Himmel Army has always recognized the tactical advantage that a trained sharpshooter corps can provide on the battlefield --- or in riot control. Accordingly, the elite of this military force are its marksmen, who are subject to rigorous selection procedures and merciless training in pursuit of excellence in their chosen field.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item \linkskill{Craft} (Gunsmithing) and Surveillance are always class skills for this character.
+\item +1 species bonus to \linkskill{Hide} skill checks. This bonus increases by an additional +1 at 4th level and every 4 levels thereafter.
+\item Pay Grade: While working with the SGC, the character may choose to be paid as an officer or an enlisted soldier. Off-world characters are often paid in commensurate non-monetary concessions and favors.
+\item Bonus Feat: \linkfeat{Precise Shot}. All prerequisites for this feat --- including minimum ability scores --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\specialtyentry{Luftwaffe}
+The Himmel Air Force (Luftwaffe) is responsible for the protection of the city of
+
+Neuberlin as well as its outlying command posts. While it is highly efficient and well-armed, it has not met an enemy in air combat in over 50 years.
+
+\textbf{Shared Special Talents:}
+\begin{itemize*}
+\item +2 Dexterity, -2 to any one ability (except Dexterity).
+\item \linkskill{Profession} (Military) is always considered a class skill for the character.
+\item The character receives 4 extra vitality points at 1st level and 1 extra vitality point each level thereafter.
+\item Languages: German is a native language for the character.
+\end{itemize*}
+
+\begin{keepentry}
+\subspecialtyentry{Enlisted Luftwaffe Recruit}
+These days many Himmel colonists who do not like the thought of engaging a dedicated enemy in ground combat look to the air force as a safe way to serve the Reich. Military service is mandatory for all able-bodied male citizens, and while those who try to find a way out of serving often disappear in the night, those who serve in the Luftwaffe nonetheless fulfill the state's requirement.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item +1 Specialty bonus with \linkskill{Bureaucracy} and \linkskill{Mechanics} skill checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item Pay Grade: While working with the SGC, the character is paid as an enlisted soldier. Off-world characters are often paid in commensurate non-monetary concessions and favors.
+\item Bonus Feat: \linkfeat{Clean and Polished}. All prerequisites for this feat --- including minimum ability scores --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\begin{keepentry}
+\subspecialtyentry{Luftwaffe Führer}
+Originally the German Air Force on Himmel was seen as a way to distinguish oneself in daring aerial combat. Since such combat has not occurred in decades (and very few planes still exist regardless), the Himmel Air Force is seen as nothing more than support for the army. Many Air Force Officers resent this perception and would eagerly jump at the chance to prove themselves and their subordinates in actual aerial combat.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item Pilot is always a class skill for the character.
+\item +1 Specialty bonus with \linkskill{Concentration} and \linkskill{Spot} skill checks. This bonus increases by an additional +1 at 4th level and for every 4 character levels gained thereafter.
+\item Pay Grade: While working with the SGC, the character is paid as an officer. Off-world characters are often paid in commensurate non-monetary concessions and favors.
+\item Bonus Feat: \linkfeat{Iron Will}. All prerequisites for this feat --- including minimum ability scores --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\begin{keepentry}
+\subspecialtyentry{Luftwaffe Researcher}
+With the Himmel Air Force's small size and limited budget, research is kept to a minimum. Nevertheless, a small corps of dedicated officers and scientists continues to experiment with alternate methods of propulsion in the hopes of achieving manned space flight. This same think-tank is also responsible for the develop in high-energy physics and materials science that enabled the Himmel forces to adapt some items of Goa'uld technology to their own use.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item At 1st level, the character may make one inspiration check per session without spending an action die. He gains an extra such free inspiration check at 5th level and every 5 levels thereafter.
+\item Pay Grade: While working with the SGC, the character may choose to be paid as an officer or a civilian specialist. Off-world characters are often paid in commensurate non-monetary concessions and favors.
+\item Bonus Feat: \linkfeat{Extra Support}. All prerequisites for this feat --- including minimum ability scores --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\specialtyentry{Schutzstaffel}
+The original function of the Schutzstaffel, or SS, was guarding Nazi Party leaders. It soon evolved into a far-flung organization to protect the entire Nazi movement against all internal enemies. It extended its influence and power into every conceivable aspect of German national life and eventually acquired considerable power over the army itself. It was more than a state within a state; it was superior to both the Nazi Party and the German government.
+
+The SS were charged with guarding the High Command and Governor assigned to the colony on Himmel. It also had orders to ferret out any possible dissenters among the colonists. Over the years the SS has caught a few such traitors, usually sympathizers to the Himmelites
+
+\textbf{Shared Special Talents:}
+\begin{itemize*}
+\item -2 to any one ability. The character may not apply the penalty to the same ability as the bonus gained from his chosen sub-specialty.
+\item The character may choose 2 cross-class skills to become class skills. He may choose one additional cross-class skill to become a class skill at 4th level, and for every 4 character levels gained thereafter.
+\end{itemize*}
+
+\begin{keepentry}
+\subspecialtyentry{Allgemeine SS}
+The General SS is composed of ordinary citizens who act as the organization's eyes and ears. More often than not, members of the General SS do not wear the distinctive uniforms of the SS. Instead they serve the SS ``part-time'' while pursuing a different vocation, whether that be as an enlisted serviceman, a technician, a scientist, or even a Nazi Party official. All the while they watch their supposed colleagues for any signs of disloyalty to the cause or the ideals of the Nazi Party.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item +2 Wisdom.
+\item +1 specialty bonus to all \linkskill{Bureaucracy} and \linkskill{Profession} (one focus, chosen at character creation) skill checks. This bonus increases by an additional +1 at 4th level and every 4 levels thereafter.
+\item Pay Grade: While working with the SGC, the character is paid as a civilian specialist. Off-world characters are often paid in commensurate non-monetary concessions and favors.
+\item Bonus Feat: \linkfeat{Ordinary Past}. All prerequisites for this feat --- including minimum character level --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\begin{keepentry}
+\subspecialtyentry{Totenkopfverbände SS}
+Commonly called the Gestapo (as they grew in Himmel to supplant all of that group's duties), Death's Head SS are interrogators of persons arrested by the SA. They occasionally form special operations police units when an especially dangerous suspect must be dealt with by the SA.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item +2 Charisma.
+\item +1 Specialty bonus with all \linkskill{Intimidate} and \linkskill{Sense Motive} skill checks. This bonus increases by +1 at 4th level and every 4 character levels gained thereafter.
+\item Pay Grade: While working with the SGC, the character may choose to be paid as an officer or a civilian specialist. Off-world characters are often paid in commensurate non-monetary concessions and favors.
+\item Bonus Feat: \linkfeat{Glint of Madness}. All prerequisites for this feat --- including minimum character level --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\begin{keepentry}
+\subspecialtyentry{Waffen SS}
+The bodyguards assigned to the military officers, Nazi Party officials, and other important government functionaries come from the ranks of the Waffen SS. In combat, the Waffen SS also form the elite fighting units of the military during battles against the natives of Himmel.
+
+\textbf{Special Talents:}
+\begin{itemize*}
+\item +2 Dexterity.
+\item +1 Specialty bonus to awareness checks. This bonus increases by +1 at 4th level, and for every 4 character levels gained thereafter.
+\item Pay Grade: While working with the SGC, the character may choose to be paid as an officer or an enlisted soldier. Off-world characters are often paid in commensurate non-monetary concessions and favors.
+\item Bonus Feat: Any basic combat feat. The character must still satisfy all prerequisites for the selected feat.
+\end{itemize*}
+\end{keepentry}
+
+\begin{keepentry}
+\specialtyentry{Nazi Party Official}
+Party officials are the rank-and-file of the governing body on Himmel.
+
+\textbf{Shared Special Talents:}
+\begin{itemize*}
+\item +2 Charisma, -2 Dexterity.
+\item Bureaucracy is always considered a class skill for the character.
+\item The threat ranges of \linkskill{Diplomacy} and \linkskill{Intimidate} checks made by the character are increased by 1 (ie. a threat range of 20 becomes 19-20). These threat ranges are increased by an additional 1 at 5th level, and for every 5 character levels gained thereafter.
+\item The character receives 4 additional skill points at 1st level and 1 additional skill point every character level gained thereafter. The 4 extra skill points gained at 1st level are counted as a bonus after the character's starting skill points are calculated; they are not included in the skill points multiplied by 4 (see the Player's Handbook\texttrademark{} for more information).
+\item Pay Grade: While working with the SGC, the character is paid as a specialist. Off-world characters are often paid in commensurate non-monetary concessions and favors.
+\item Bonus Feat: \linkfeat{Political Favors}. All prerequisites for this feat --- including minimum skill ranks --- are waived.
+\end{itemize*}
+\end{keepentry}
+
+\begin{keepentry}
+\specialtyentry{Sturmabteilungen}
+The Sturmabteilungen, or SA, are the general police force on Himmel. While their mission is to keep the peace among the citizens of Neuberlin, they often use tactics which those on Earth would find brutal.
+
+\textbf{Shared Special Talents:}
+\begin{itemize*}
+\item +2 Wisdom, -2 Charisma.
+\item +1 Specialty bonus to all \linkskill{Intimidate} and \linkskill{Surveillance} skill checks. This bonus increases by +1 at 4th level, and by an additional +1 every 4 character levels gained thereafter.
+\item +1 specialty bonus to unarmed and melee attack checks made against unarmed opponents. This bonus increases by an additional +1 at 5th level and every 5 levels thereafter.
+\item Pay Grade: While working with the SGC, the character is paid as an enlisted soldier. Off-world characters are often paid in commensurate non-monetary concessions and favors.
+\item Bonus Feat: \linkfeat{Stone Cold}. All requirements for this feat --- including minimum skill ranks --- are waived.
+\end{itemize*}
+\end{keepentry}
 
 %%%%%
 

@@ -13,29 +13,6 @@ SG teams are by nature small and tightly coordinated self-reliant squads. To max
 
 \end{multicols}
 
-\begin{table}[htb]
-\rowcolors{1}{white}{stargateblue}
-\raggedright
-\begin{tabular}{l c}
-\textbf{Class Skill} & \textbf{Key Ability}\\
-
-Bluff & Cha\\
-Bureaucracy & Cha\\
-Craft & Int\\
-Diplomacy & Cha\\
-Driver & Dex\\
-First Aid & Wis\\
-Knowledge & Int\\
-Profession & Wis\\
-Sense Moptive & Wis\\
-Sport & Str/Dex\\
-
-\multicolumn{2}{l}{\cellcolor{white}}\\
-\multicolumn{2}{l}{\cellcolor{white}\textbf{Skills/Level:} 6 + Intelligence Bonus}\\
-\end{tabular}
-\end{table}
-
-\pagebreak
 
 \modebab{}
 \modefor{}
@@ -46,13 +23,7 @@ Sport & Str/Dex\\
 \goodgear{}
 \moderes{}
 
-\begin{table}[ht]
-\caption{The \currentclassname}
-\begin{adjustbox}{width=\columnwidth,center}
-\rowcolors{1}{white}{stargateblue}
-\begin{tabular}{l c c c c c c c c l}
-
-\textbf{Level} & \textbf{BAB} & \textbf{Fort} & \textbf{Reflex} & \textbf{Will} & \textbf{Defense} & \textbf{Initiative} & \textbf{Gear Picks} & \textbf{Res Pts} & \textbf{Special}\\
+\begin{baseclasstable}
 \levelone{Starting Feats, Generous \textsuperscript{*}, Versatility (6 Skills)}
 \leveltwo{Assistance (1/2)}
 \levelthree{Lead 1/Session, Versatility (7 Skills)}
@@ -73,26 +44,36 @@ Sport & Str/Dex\\
 \leveleighteen{Cross-Class Ability, Versatility (12 Skills)}
 \levelnineteen{Assistance (1/10), Lead 9/Session}
 \leveltwenty{Serendipity 2/Session, Tactics 5/Session}
+\end{baseclasstable}
 
-\multicolumn{10}{l}{\cellcolor{white}}\\
-\multicolumn{10}{l}{\cellcolor{white}\textbf{\textsuperscript{*} Core Ability} - A character only ever gains the core abilities of the first base dass and the first prestige class he chooses.}\\
-\end{tabular}
-\end{adjustbox}
-\end{table}
-
+% keep Class Features and the skills table on the same page
+\needspace{15\baselineskip}
 \classfeatures
 
+\classskills{
+\linkskill{Bluff} & Cha\\
+\linkskill{Bureaucracy} & Cha\\
+\linkskill{Craft} & Int\\
+\linkskill{Diplomacy} & Cha\\
+\linkskill{Driver} & Dex\\
+\linkskill{First Aid} & Wis\\
+\linkskill{Knowledge} & Int\\
+\linkskill{Profession} & Wis\\
+\linkskill{Sense Motive} & Wis\\
+\linkskill{Sport} & Str/Dex\\
+\skillsperlevel{6 + Intelligence Bonus}
+}
 \textbf{Starting Feats:} The Pointman begins play with the following feats:
 
-Armor Group Proficiency (Light)
+\linkfeat{Armor Group Proficiency} (Light)
 
-Armor Group Proficiency (Medium)
+\linkfeat{Armor Group Proficiency} (Medium)
 
-Weapon Group Proficiency (Melee)
+\linkfeat{Weapon Group Proficiency} (Melee)
 
-Weapon Group Proficiency (Handgun)
+\linkfeat{Weapon Group Proficiency} (Handgun)
 
-Weapon Group Proficiency (Rifle)
+\linkfeat{Weapon Group Proficiency} (Rifle)
 
 \textbf{Generous:} A pointman may spend (and roll) action dice to increase the rolls of teammates and allies within verbal or visual contact just as if increasing his own rolls, so long as he's within line of sight or can speak directly to them throughout their action (radio communication is acceptable). When this ability is used, the pointman's class abilities, modifiers, and other character options that affect action die use supersede those of the target.
 
@@ -121,19 +102,19 @@ The pointman's assistance only affects activities that would otherwise take 1 ho
 
 \textbf{Lead:} Starting at 3rd level, once per session, any or all of the pointman's teammates within his line of sight may use his result from one skill check for one action they're performing as a group, such as climbing, sneaking, or setting explosives.
 
-Example: A team is sneaking past some sleepy guards, and its pointman uses this ability. Only the pointman must make a Move Silently check, using his skill bonus. If the pointman succeeds, then the entire team succeeds, but if he fails, the entire team fails.
+Example: A team is sneaking past some sleepy guards, and its pointman uses this ability. Only the pointman must make a \linkskill{Move Silently} check, using his skill bonus. If the pointman succeeds, then the entire team succeeds, but if he fails, the entire team fails.
 
 This ability may not be used in conjunction with any check prompted by a species feat.
 
 At 5th level, and for every 2 class levels gained thereafter, the pointman may use this ability one additional time per session.
 
-\textbf{Tactics:} At 4th level, once per session as a free action, the pointman may issue an order to a number of teammates or allies equal to his Charisma modifier +1 (minimum 1). This order must be specific, such as "Cover Sam while she gets the door open!" as opposed to "Help Sam!" While the pointman's teammates or allies carry out this order, they gain a +1 morale bonus with all skill checks made to carry out the order (at the GM's discretion). The pointman may be one of the characters targeted to benefit from this ability. If the pointman is the only character benefiting from this ability, he need not speak in order to advise himself.
+\phantomsection\label{cls:tactics}\textbf{Tactics:} At 4th level, once per session as a free action, the pointman may issue an order to a number of teammates or allies equal to his Charisma modifier +1 (minimum 1). This order must be specific, such as "Cover Sam while she gets the door open!" as opposed to "Help Sam!" While the pointman's teammates or allies carry out this order, they gain a +1 morale bonus with all skill checks made to carry out the order (at the GM's discretion). The pointman may be one of the characters targeted to benefit from this ability. If the pointman is the only character benefiting from this ability, he need not speak in order to advise himself.
 
 At 8th level, this bonus increases to +2, and at 16th level, this bonus increases to +3.
 
 Finally, at 8th level and for every 4 class levels gained thereafter, the pointman may use this ability one additional time per session.
 
-If the pointman also possesses this ability from levels gained with another class (such as officer), the number of uses per session stack, but the abiIity's effects do not stack- the pointman applies only the highest bonus gained from any one class to all uses of this ability.
+If the pointman also possesses this ability from levels gained with another class (such as officer), the number of uses per session stack, but the ability's effects do not stack --- the pointman applies only the highest bonus gained from any one class to all uses of this ability.
 
 \textbf{Cross-Class Ability:} At 6th level, the pointman gains one ability from one base class listed below. An ability followed by text such as “1/session, 2/session" may be taken multiple times, gaining the improvements listed after each comma with each successive "upgrade."
 
@@ -151,7 +132,7 @@ Explorer: All over the world; bonus basic combat or basic skill feat x1, x.2; bo
 
 \textbf{Serendipity:} At 10th level, once per session, an item, person, lucky break, or bout of inspiration comes to the team's rescue, just when they need it most. During times of crisis, the GM may, without a prompt from the pointman, introduce an element to help the team. Some examples are a contact (with information equal to that gained from a successful education check with a DC of 20 or less), a hint (as if the pointman had succeeded with an inspiration check against a DC of 20 or less), a piece of gear (with a gear pick cost equal to 1/2 the pointman's class level or less, rounded down, an alien device (with an RP cost equal to 1/3, the pointman's class level or less, rounded down), or a successful skill check (even if the pointman didn't make one).
 
-Regardless of the effect, this ability implies sudden and unexpected fortune, and the GM should strive to keep his serendipitous assistance fresh and inventive. The pointman may ask for his lucky break at any time, though the GM may refuse by offering the pointman 2 action dice instead, This ability is considered to have been used if the pointman accepts the dice, and the pointman does not earn XP for gaining these action dice.
+Regardless of the effect, this ability implies sudden and unexpected fortune, and the GM should strive to keep his serendipitous assistance fresh and inventive. The pointman may ask for his lucky break at any time, though the GM may refuse by offering the pointman 2 action dice instead. This ability is considered to have been used if the pointman accepts the dice, and the pointman does not earn XP for gaining these action dice.
 
 At 20th level, the GM may introduce up to two lucky breaks per session.
 
